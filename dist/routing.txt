@@ -1,8 +1,8 @@
 # AWG Rules — NDMS / DNS-маршруты AWG Manager
 # Источник: тот же проверенный набор, что routing.srs.
-# Сборка UTC: 2026-11-30T01:58:07.749115+00:00
+# Сборка UTC: 2026-12-01T09:24:54.824122+00:00
 # Один домен или CIDR на строку. Все домены включают поддомены; * не нужен.
-# Домены: 4454; IPv4: 1145; IPv6: 791.
+# Домены: 4458; IPv4: 1145; IPv6: 791.
 # Точных правил, преобразованных в суффиксы: 90.
 # Исключены правила с протоколами/портами: 4; keyword/regexp не исполняются.
 # Сети Meta общие для компании, не только для WhatsApp.
@@ -752,6 +752,9 @@ chatglm.cn
 chatgpt.com
 chatgpt.livekit.cloud
 chatgpt.site
+chatterfly.cn
+chatterfly.tencent.com
+chatterflycdn.com
 chaturbate.com
 cherta.media
 chess.com
@@ -4186,6 +4189,7 @@ womenwill.in
 womenwill.mx
 wonderzine.com
 workbuddy.cn
+workbuddy.host
 workplace.com
 workplaceusecases.com
 worldhack.com
