@@ -1,13 +1,13 @@
 {
-  "built_at": "2026-12-01T09:24:54.824122+00:00",
+  "built_at": "2026-12-02T16:13:42.454367+00:00",
   "warnings": [],
   "sources": {
     "itdog": 1181,
     "v2fly:anthropic": 21,
     "v2fly:autodesk": 558,
     "v2fly:canva": 6,
-    "v2fly:category-ai-!cn": 220,
-    "v2fly:category-ai-chat-!cn": 220,
+    "v2fly:category-ai-!cn": 224,
+    "v2fly:category-ai-chat-!cn": 224,
     "v2fly:category-ai-cn": 133,
     "v2fly:category-ai-ru": 13,
     "v2fly:deepseek": 2,
@@ -23,7 +23,7 @@
     "v2fly:instagram": 74,
     "v2fly:jetbrains": 25,
     "v2fly:mega": 7,
-    "v2fly:meta": 556,
+    "v2fly:meta": 559,
     "v2fly:microsoft": 765,
     "v2fly:microsoft-dev": 80,
     "v2fly:netflix": 28,
@@ -64,14 +64,14 @@
     "BGP:AS62041": 6,
     "BGP:AS63293": 85,
     "BGP:AS211157": 3,
-    "Meta:geofeed": 361,
+    "Meta:geofeed": 360,
     "Meta:geofeed-corp": 153,
     "Meta:ITDog-IPv4": 81,
     "Meta:ITDog-IPv6": 43,
     "Meta:MetaCubeX": 122,
     "Meta:Loyalsoldier": 122,
     "WhatsApp:cdn-hosts": 2269,
-    "WhatsApp:cdn-dns": 1881,
+    "WhatsApp:cdn-dns": 1893,
     "telegram:official-cidr": 11,
     "custom-ip-cidrs.txt": 23,
     "ITDog:discord:scoped-udp": 2,
@@ -4203,7 +4203,7 @@
       "ip_cidr:51.39.190.33/32",
       "ip_cidr:51.39.191.161/32",
       "ip_cidr:57.141.0.0/19",
-      "ip_cidr:57.141.32.0/23",
+      "ip_cidr:57.141.32.0/22",
       "ip_cidr:57.144.0.0/14",
       "ip_cidr:58.145.190.96/32",
       "ip_cidr:58.27.171.35/32",
@@ -4340,19 +4340,19 @@
   },
   "whatsapp_dns": {
     "hosts": 2269,
-    "resolved_hosts": 1462,
-    "ips": 1885,
-    "ipv4": 1179,
-    "ipv6": 706,
+    "resolved_hosts": 1461,
+    "ips": 1896,
+    "ipv4": 1183,
+    "ipv6": 713,
     "resolver": "https://dns.google/resolve",
     "transport": "DoH",
     "failed_questions": 0,
     "questions": 4538,
-    "fallback_answers": 0,
-    "checked_at": "2026-12-01T09:25:30.362569+00:00"
+    "fallback_answers": 394,
+    "checked_at": "2026-12-02T16:15:03.685820+00:00"
   },
   "discord_https": {
-    "checked_at": "2026-12-01T09:25:32.540116+00:00",
+    "checked_at": "2026-12-02T16:15:15.447428+00:00",
     "resolver": "https://dns.google/resolve",
     "transport": "DoH",
     "ips": 10,
@@ -4396,7 +4396,7 @@
           "status": 0,
           "ips": [],
           "ttl": null,
-          "resolver": "https://dns.google/resolve"
+          "resolver": "https://cloudflare-dns.com/dns-query"
         }
       },
       "images-ext-2.discordapp.net": {
@@ -4410,13 +4410,13 @@
             "162.159.134.232"
           ],
           "ttl": 300,
-          "resolver": "https://dns.google/resolve"
+          "resolver": "https://cloudflare-dns.com/dns-query"
         },
         "AAAA": {
           "status": 0,
           "ips": [],
           "ttl": null,
-          "resolver": "https://dns.google/resolve"
+          "resolver": "https://cloudflare-dns.com/dns-query"
         }
       },
       "media.discordapp.net": {
@@ -4429,14 +4429,14 @@
             "162.159.133.232",
             "162.159.134.232"
           ],
-          "ttl": 300,
-          "resolver": "https://dns.google/resolve"
+          "ttl": 260,
+          "resolver": "https://cloudflare-dns.com/dns-query"
         },
         "AAAA": {
           "status": 0,
           "ips": [],
           "ttl": null,
-          "resolver": "https://dns.google/resolve"
+          "resolver": "https://cloudflare-dns.com/dns-query"
         }
       }
     }
@@ -4523,7 +4523,7 @@
     "Discord: голосовые IP меняются; покрытие IPv6 для UDP 19000–20000 не подтверждено. Общие подсети ограничены UDP-портами. Точные DNS-адреса CDN ограничены TCP/UDP 443, но тоже могут обслуживать другие сайты. ECH скрывает имя; DNS при сборке не гарантирует все региональные IP."
   ],
   "ndms": {
-    "domains": 4458,
+    "domains": 4459,
     "ipv4": 1145,
     "ipv6": 791,
     "exact_to_suffix": 90,
@@ -4533,7 +4533,7 @@
       "domain_regex": 8
     }
   },
-  "domains": 4460,
+  "domains": 4461,
   "prefixes": 1936,
   "ipv4": 1145,
   "ipv6": 791,
@@ -4546,7 +4546,7 @@
         "2620:10b:b000::/44"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-01T09:25:10.470351+00:00"
+      "fetched_at": "2026-12-02T16:13:59.035555+00:00"
     },
     "32934": {
       "prefixes": [
@@ -4588,7 +4588,7 @@
         "2a03:2880::/32"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-01T09:25:11.701182+00:00"
+      "fetched_at": "2026-12-02T16:14:01.794148+00:00"
     },
     "44907": {
       "prefixes": [
@@ -4596,7 +4596,7 @@
         "2001:b28:f23c::/48"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-01T09:25:12.127349+00:00"
+      "fetched_at": "2026-12-02T16:14:02.238677+00:00"
     },
     "54115": {
       "prefixes": [
@@ -4605,7 +4605,7 @@
         "2620:10d:c090::/44"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-01T09:25:12.568770+00:00"
+      "fetched_at": "2026-12-02T16:14:02.767021+00:00"
     },
     "59930": {
       "prefixes": [
@@ -4614,7 +4614,7 @@
         "2001:b28:f23d::/48"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-01T09:25:12.919172+00:00"
+      "fetched_at": "2026-12-02T16:14:03.186599+00:00"
     },
     "62014": {
       "prefixes": [
@@ -4624,7 +4624,7 @@
         "2001:b28:f23f::/48"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-01T09:25:13.267614+00:00"
+      "fetched_at": "2026-12-02T16:14:39.365514+00:00"
     },
     "62041": {
       "prefixes": [
@@ -4636,7 +4636,7 @@
         "2001:67c:4e8::/48"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-01T09:25:13.598586+00:00"
+      "fetched_at": "2026-12-02T16:14:39.800883+00:00"
     },
     "63293": {
       "prefixes": [
@@ -4727,7 +4727,7 @@
         "2c0f:ef78:12::/48"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-01T09:25:14.192267+00:00"
+      "fetched_at": "2026-12-02T16:14:40.551570+00:00"
     },
     "211157": {
       "prefixes": [
@@ -4736,31 +4736,28 @@
         "2a0a:f280:203::/48"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-01T09:25:14.558855+00:00"
+      "fetched_at": "2026-12-02T16:14:40.985359+00:00"
     }
   },
   "matchers": {
-    "domain_suffix": 4370,
+    "domain_suffix": 4371,
     "domain": 90,
     "domain_regex": 8,
     "ip_cidr": 1936
   },
   "sha256": {
-    "routing.json": "3762c0eeafdb452e536bb17cdbab10354df3c69a42cca1eea7d5a5479b4508e6",
-    "routing.srs": "d3b1ea4c5bdfea0abbf1823f2640aa775604a809e581a433df4405fc9dbb3243",
-    "routing.txt": "c2b6d84a94a0de3b70ea5506e38b5197f1885af65fbbd6154513712d5584528e"
+    "routing.json": "46ce0ae21ea61f10138baa680af43342c389fb637564b2c11039197df0e26245",
+    "routing.srs": "96a5fabba235318121f9088917ef8710021e073ff7922be2735c7da052fd15ce",
+    "routing.txt": "ee0ed80b9510ec72221c6119221ff3495f29a730c621bd7430f59728029c4c07"
   },
   "changes": {
     "domains": {
       "baseline": true,
       "added": [
-        "domain_suffix:chatterfly.cn",
-        "domain_suffix:chatterfly.tencent.com",
-        "domain_suffix:chatterflycdn.com",
-        "domain_suffix:workbuddy.host"
+        "domain_suffix:vibes.ai"
       ],
       "removed": [],
-      "added_count": 4,
+      "added_count": 1,
       "removed_count": 0
     },
     "scoped_udp": {
@@ -4779,10 +4776,14 @@
     },
     "ipv4": {
       "baseline": true,
-      "added": [],
-      "removed": [],
-      "added_count": 0,
-      "removed_count": 0
+      "added": [
+        "57.141.32.0/22"
+      ],
+      "removed": [
+        "57.141.32.0/23"
+      ],
+      "added_count": 1,
+      "removed_count": 1
     },
     "ipv6": {
       "baseline": true,
@@ -4823,28 +4824,33 @@
     },
     "v2fly:category-ai-!cn": {
       "baseline": true,
-      "added": [],
+      "added": [
+        "domain_suffix:ai.meta.com",
+        "domain_suffix:aidemos.meta.com",
+        "domain_suffix:llama.com",
+        "domain_suffix:vibes.ai"
+      ],
       "removed": [],
-      "added_count": 0,
+      "added_count": 4,
       "removed_count": 0
     },
     "v2fly:category-ai-chat-!cn": {
       "baseline": true,
-      "added": [],
+      "added": [
+        "domain_suffix:ai.meta.com",
+        "domain_suffix:aidemos.meta.com",
+        "domain_suffix:llama.com",
+        "domain_suffix:vibes.ai"
+      ],
       "removed": [],
-      "added_count": 0,
+      "added_count": 4,
       "removed_count": 0
     },
     "v2fly:category-ai-cn": {
       "baseline": true,
-      "added": [
-        "domain_suffix:chatterfly.cn",
-        "domain_suffix:chatterfly.tencent.com",
-        "domain_suffix:chatterflycdn.com",
-        "domain_suffix:workbuddy.host"
-      ],
+      "added": [],
       "removed": [],
-      "added_count": 4,
+      "added_count": 0,
       "removed_count": 0
     },
     "v2fly:category-ai-ru": {
@@ -4947,9 +4953,13 @@
     },
     "v2fly:meta": {
       "baseline": true,
-      "added": [],
+      "added": [
+        "domain_suffix:ai.meta.com",
+        "domain_suffix:aidemos.meta.com",
+        "domain_suffix:vibes.ai"
+      ],
       "removed": [],
-      "added_count": 0,
+      "added_count": 3,
       "removed_count": 0
     },
     "v2fly:microsoft": {
@@ -5234,10 +5244,17 @@
     },
     "Meta:geofeed": {
       "baseline": true,
-      "added": [],
-      "removed": [],
-      "added_count": 0,
-      "removed_count": 0
+      "added": [
+        "2a03:2880:f820::/46",
+        "57.141.32.0/22"
+      ],
+      "removed": [
+        "157.240.234.0/24",
+        "2a03:2880:f820::/47",
+        "57.141.32.0/23"
+      ],
+      "added_count": 2,
+      "removed_count": 3
     },
     "Meta:geofeed-corp": {
       "baseline": true,
@@ -5255,11 +5272,9 @@
     },
     "Meta:ITDog-IPv6": {
       "baseline": true,
-      "added": [
-        "2a03:2887:ff1d::/48"
-      ],
+      "added": [],
       "removed": [],
-      "added_count": 1,
+      "added_count": 0,
       "removed_count": 0
     },
     "Meta:MetaCubeX": {
@@ -5286,7 +5301,64 @@
     "WhatsApp:cdn-dns": {
       "baseline": true,
       "added": [
+        "157.240.24.60/32",
+        "157.240.254.60/32",
+        "163.70.151.60/32",
+        "2a03:2880:f012:1:face:b00c:0:1/128",
+        "2a03:2880:f012:8:face:b00c:0:1/128",
+        "2a03:2880:f012:c6:face:b00c:0:69e0/128",
+        "2a03:2880:f012:ce:face:b00c:0:4619/128",
+        "2a03:2880:f112:83:face:b00c:0:25de/128",
+        "2a03:2880:f212:c6:face:b00c:0:7260/128",
+        "2a03:2880:f262:c3:face:b00c:0:167/128",
+        "2a03:2880:f31e:120:face:b00c:0:167/128",
+        "2a03:2880:f34d:120:face:b00c:0:167/128",
+        "2a03:2880:f34f:120:face:b00c:0:167/128",
+        "2a03:2880:f361:120:face:b00c:0:167/128",
+        "2a03:2880:f364:120:face:b00c:0:167/128",
+        "2a03:2880:f36d:121:face:b00c:0:7260/128",
+        "2a03:2880:f36d:196:face:b00c:0:69e0/128",
+        "2a03:2880:f36d:80:face:b00c:0:3/128",
+        "2a03:2880:f36d:8d:face:b00c:0:2/128",
+        "2a03:2880:f374:120:face:b00c:0:167/128",
+        "2a03:2880:f37a:120:face:b00c:0:167/128",
+        "2a03:2880:f37e:120:face:b00c:0:167/128",
+        "2a03:2880:f386:120:face:b00c:0:167/128",
+        "2a03:2880:f389:120:face:b00c:0:167/128",
+        "2a03:2880:f38a:120:face:b00c:0:167/128",
+        "2a03:2880:f38e:120:face:b00c:0:167/128",
+        "31.13.71.1/32",
+        "31.13.71.198/32",
+        "31.13.71.205/32",
+        "31.13.71.36/32",
+        "31.13.71.50/32",
+        "31.13.71.7/32",
+        "57.144.183.32/32",
+        "57.144.195.32/31",
+        "57.144.201.32/32",
+        "57.144.207.32/32",
+        "57.144.21.32/32",
+        "57.144.215.32/32",
+        "57.144.218.128/32",
+        "57.144.218.141/32",
+        "57.144.219.150/32",
+        "57.144.219.32/31",
+        "57.144.221.32/32",
+        "57.144.227.32/32",
+        "57.144.63.32/32",
+        "57.144.67.32/32",
+        "57.144.79.32/32",
+        "57.144.85.32/32",
+        "57.144.87.32/32",
+        "57.145.20.141/32",
+        "57.145.21.32/32"
+      ],
+      "removed": [
+        "157.240.169.163/32",
         "157.240.243.60/32",
+        "157.240.254.60/31",
+        "2a03:2880:f23b:c7:face:b00c:0:167/128",
+        "2a03:2880:f307:120:face:b00c:0:167/128",
         "2a03:2880:f309:120:face:b00c:0:167/128",
         "2a03:2880:f309:121:face:b00c:0:7260/128",
         "2a03:2880:f309:196:face:b00c:0:69e0/128",
@@ -5295,48 +5367,35 @@
         "2a03:2880:f321:120:face:b00c:0:167/128",
         "2a03:2880:f325:120:face:b00c:0:167/128",
         "2a03:2880:f346:120:face:b00c:0:167/128",
+        "2a03:2880:f366:121:face:b00c:0:7260/128",
+        "2a03:2880:f366:195:face:b00c:0:4619/128",
+        "2a03:2880:f366:196:face:b00c:0:69e0/128",
+        "2a03:2880:f366:1:face:b00c:0:25de/128",
+        "2a03:2880:f366:80:face:b00c:0:3/128",
+        "2a03:2880:f366:8d:face:b00c:0:2/128",
         "57.144.103.32/32",
         "57.144.117.32/32",
         "57.144.143.32/32",
         "57.144.155.32/32",
         "57.144.189.32/32",
         "57.144.195.32/32",
-        "57.144.199.32/32",
         "57.144.20.128/32",
         "57.144.200.141/32",
+        "57.144.204.1/32",
+        "57.144.204.128/32",
+        "57.144.204.141/32",
+        "57.144.205.149/32",
+        "57.144.205.150/32",
+        "57.144.205.32/31",
         "57.144.21.150/32",
         "57.144.21.32/31",
+        "57.144.219.32/32",
         "57.144.239.32/32",
         "57.145.29.32/32",
         "57.145.9.32/32"
       ],
-      "removed": [
-        "163.70.151.60/32",
-        "2a03:2880:f347:120:face:b00c:0:167/128",
-        "2a03:2880:f361:120:face:b00c:0:167/128",
-        "2a03:2880:f361:121:face:b00c:0:7260/128",
-        "2a03:2880:f361:196:face:b00c:0:69e0/128",
-        "2a03:2880:f361:80:face:b00c:0:3/128",
-        "2a03:2880:f37a:120:face:b00c:0:167/128",
-        "2a03:2880:f386:120:face:b00c:0:167/128",
-        "2a03:2880:f38e:120:face:b00c:0:167/128",
-        "57.144.141.32/32",
-        "57.144.183.32/32",
-        "57.144.194.128/32",
-        "57.144.195.150/32",
-        "57.144.195.32/31",
-        "57.144.207.32/32",
-        "57.144.21.32/32",
-        "57.144.221.32/32",
-        "57.144.227.32/32",
-        "57.144.255.32/32",
-        "57.144.63.32/32",
-        "57.144.85.32/32",
-        "57.144.93.32/32",
-        "57.145.21.32/32"
-      ],
-      "added_count": 23,
-      "removed_count": 23
+      "added_count": 51,
+      "removed_count": 39
     },
     "telegram:official-cidr": {
       "baseline": true,
@@ -5374,20 +5433,20 @@
       "removed_count": 0
     }
   },
-  "compared_to": "2026-11-30T01:58:07.749115+00:00",
+  "compared_to": "2026-12-01T09:24:54.824122+00:00",
   "trend": {
     "runs": 7,
     "metrics": {
       "domains": {
-        "average": 4456.1,
-        "delta": 4
+        "average": 4457.1,
+        "delta": 1
       },
       "ipv4": {
         "average": 1145.0,
         "delta": 0
       },
       "ipv6": {
-        "average": 790.7,
+        "average": 790.9,
         "delta": 0
       }
     }
