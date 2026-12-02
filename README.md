@@ -82,7 +82,7 @@
 | [src/build.py](src/build.py), [src/routing_rules.py](src/routing_rules.py) | Загрузка, проверка и объединение входов. Формирование SRS, JSON, TXT и наборов сервисов. |
 | [src/meta_sources.py](src/meta_sources.py), [src/discord_https.py](src/discord_https.py), [src/check_itdog.py](src/check_itdog.py) | Списки Meta, сбои DoH и резерв, адреса CDN Discord, состояние публикаций ITDog. |
 | [src/check_service_coverage.py](src/check_service_coverage.py), [tests](tests) | Проверка обязательного покрытия и тесты форматов, маршрутизации, DNS и отказов. |
-| [Workflow](.github/workflows/build.yml) | Порядок проверок, публикация в `main` и запуск Telegram. Расписание задано на 23:17 МСК. Фактический старт может задержаться. |
+| [Workflow](.github/workflows/build.yml) | Порядок проверок, публикация в `main` и запуск Telegram. Расписание задано на 04:30 МСК. Фактический старт может задержаться. |
 | [src/report.py](src/report.py), [src/build_failure.py](src/build_failure.py), [src/notify.py](src/notify.py) | Отчёт, описание причины сбоя и проверка того, какой список опубликован. |
 | [Отчёт](dist/report.md), [снимок источников](dist/source-snapshot.json), [DNS WhatsApp](dist/whatsapp-dns.json) | Результат конкретной публикации, происхождение правил и ответы DNS. `dist/` формируется сборщиком. |
 

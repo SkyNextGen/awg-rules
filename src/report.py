@@ -64,7 +64,7 @@ def write_report(report, payload, source_records, staging, dist, old):
         f"> 🕒 **Сборка:** {moscow_time(report['built_at'])}  ",
         '> 📦 **Репозиторий:** SkyNextGen/awg-rules  ',
         '> 📄 **Файлы:** `dist/routing.json`, `dist/routing.srs` и `dist/routing.txt`  ',
-        '> 🗓 **Расписание:** ежедневно, 23:17 МСК; также вручную и после изменения кода/настроек  ',
+        '> 🗓 **Расписание:** ежедневно, 04:30 МСК; также вручную и после изменения кода/настроек  ',
         f"> 🔄 **Сравнение со сборкой:** {moscow_time(report['compared_to']) if report['compared_to'] else 'первый запуск'}", '',
         '---', '', '## 🧮 Итог сборки', '',
         '| Показатель | Всего | Добавлено / удалено |', '|---|---:|---|',
