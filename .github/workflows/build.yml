@@ -1,8 +1,8 @@
 name: Build routing rules
 on:
   schedule:
-    # Daily refresh at 23:17 MSK; Monday follows the ITDog weekly publication.
-    - cron: '17 20 * * *'
+    - cron: '30 4 * * *'
+      timezone: Europe/Moscow
   workflow_dispatch:
   push:
     branches: [main]
