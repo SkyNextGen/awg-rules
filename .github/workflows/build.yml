@@ -1,8 +1,7 @@
 name: Build routing rules
 on:
   schedule:
-    - cron: '30 4 * * *'
-      timezone: Europe/Moscow
+    - cron: '30 1 * * *' # 04:30 MSK
   workflow_dispatch:
   push:
     branches: [main]
