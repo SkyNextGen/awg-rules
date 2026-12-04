@@ -1,7 +1,8 @@
 name: Build routing rules
 on:
   schedule:
-    - cron: '30 1 * * *' # 04:30 MSK
+    # Daily refresh at 23:17 MSK; Monday follows the ITDog weekly publication.
+    - cron: '17 20 * * *'
   workflow_dispatch:
   push:
     branches: [main]
