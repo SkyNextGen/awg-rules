@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-05T02:31:42.573775+00:00",
+  "built_at": "2026-12-06T01:46:37.442759+00:00",
   "warnings": [],
   "sources": {
     "itdog": 1181,
@@ -71,7 +71,7 @@
     "Meta:MetaCubeX": 124,
     "Meta:Loyalsoldier": 124,
     "WhatsApp:cdn-hosts": 2269,
-    "WhatsApp:cdn-dns": 1883,
+    "WhatsApp:cdn-dns": 1894,
     "telegram:official-cidr": 11,
     "custom-ip-cidrs.txt": 23,
     "ITDog:discord:scoped-udp": 2,
@@ -4341,18 +4341,18 @@
   "whatsapp_dns": {
     "hosts": 2269,
     "resolved_hosts": 1462,
-    "ips": 1887,
-    "ipv4": 1180,
-    "ipv6": 707,
+    "ips": 1897,
+    "ipv4": 1183,
+    "ipv6": 714,
     "resolver": "https://dns.google/resolve",
     "transport": "DoH",
     "failed_questions": 0,
     "questions": 4538,
-    "fallback_answers": 0,
-    "checked_at": "2026-12-05T02:33:16.888239+00:00"
+    "fallback_answers": 417,
+    "checked_at": "2026-12-06T01:47:20.898752+00:00"
   },
   "discord_https": {
-    "checked_at": "2026-12-05T02:33:18.555149+00:00",
+    "checked_at": "2026-12-06T01:47:31.925779+00:00",
     "resolver": "https://dns.google/resolve",
     "transport": "DoH",
     "ips": 10,
@@ -4376,7 +4376,7 @@
           "status": 0,
           "ips": [],
           "ttl": null,
-          "resolver": "https://dns.google/resolve"
+          "resolver": "https://cloudflare-dns.com/dns-query"
         }
       },
       "images-ext-1.discordapp.net": {
@@ -4389,14 +4389,14 @@
             "162.159.133.232",
             "162.159.134.232"
           ],
-          "ttl": 300,
-          "resolver": "https://dns.google/resolve"
+          "ttl": 212,
+          "resolver": "https://cloudflare-dns.com/dns-query"
         },
         "AAAA": {
           "status": 0,
           "ips": [],
           "ttl": null,
-          "resolver": "https://dns.google/resolve"
+          "resolver": "https://cloudflare-dns.com/dns-query"
         }
       },
       "images-ext-2.discordapp.net": {
@@ -4410,13 +4410,13 @@
             "162.159.134.232"
           ],
           "ttl": 300,
-          "resolver": "https://dns.google/resolve"
+          "resolver": "https://cloudflare-dns.com/dns-query"
         },
         "AAAA": {
           "status": 0,
           "ips": [],
           "ttl": null,
-          "resolver": "https://dns.google/resolve"
+          "resolver": "https://cloudflare-dns.com/dns-query"
         }
       },
       "media.discordapp.net": {
@@ -4429,14 +4429,14 @@
             "162.159.133.232",
             "162.159.134.232"
           ],
-          "ttl": 300,
-          "resolver": "https://dns.google/resolve"
+          "ttl": 233,
+          "resolver": "https://cloudflare-dns.com/dns-query"
         },
         "AAAA": {
           "status": 0,
           "ips": [],
           "ttl": null,
-          "resolver": "https://dns.google/resolve"
+          "resolver": "https://cloudflare-dns.com/dns-query"
         }
       }
     }
@@ -4546,7 +4546,7 @@
         "2620:10b:b000::/44"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-05T02:31:52.096071+00:00"
+      "fetched_at": "2026-12-06T01:46:51.922530+00:00"
     },
     "32934": {
       "prefixes": [
@@ -4588,7 +4588,7 @@
         "2a03:2880::/32"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-05T02:31:56.957647+00:00"
+      "fetched_at": "2026-12-06T01:46:53.254133+00:00"
     },
     "44907": {
       "prefixes": [
@@ -4596,7 +4596,7 @@
         "2001:b28:f23c::/48"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-05T02:31:57.298774+00:00"
+      "fetched_at": "2026-12-06T01:46:53.708850+00:00"
     },
     "54115": {
       "prefixes": [
@@ -4605,7 +4605,7 @@
         "2620:10d:c090::/44"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-05T02:31:58.557692+00:00"
+      "fetched_at": "2026-12-06T01:46:54.245034+00:00"
     },
     "59930": {
       "prefixes": [
@@ -4614,7 +4614,7 @@
         "2001:b28:f23d::/48"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-05T02:33:00.783765+00:00"
+      "fetched_at": "2026-12-06T01:46:54.664169+00:00"
     },
     "62014": {
       "prefixes": [
@@ -4624,7 +4624,7 @@
         "2001:b28:f23f::/48"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-05T02:33:01.111679+00:00"
+      "fetched_at": "2026-12-06T01:46:55.097338+00:00"
     },
     "62041": {
       "prefixes": [
@@ -4636,7 +4636,7 @@
         "2001:67c:4e8::/48"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-05T02:33:01.432620+00:00"
+      "fetched_at": "2026-12-06T01:46:55.523626+00:00"
     },
     "63293": {
       "prefixes": [
@@ -4727,7 +4727,7 @@
         "2c0f:ef78:12::/48"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-05T02:33:02.422185+00:00"
+      "fetched_at": "2026-12-06T01:46:56.520839+00:00"
     },
     "211157": {
       "prefixes": [
@@ -4736,7 +4736,7 @@
         "2a0a:f280:203::/48"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-05T02:33:08.956376+00:00"
+      "fetched_at": "2026-12-06T01:46:56.950944+00:00"
     }
   },
   "matchers": {
@@ -4748,17 +4748,14 @@
   "sha256": {
     "routing.json": "bed9da55af70fe446bfcbebf507a5bafa9c5fed71748d39346adabb13dbe37d9",
     "routing.srs": "5d9c4711b3a5557b6ff1794419a3600a44033e34d2520b250a475d43b5df095f",
-    "routing.txt": "4ceb7ef44d42ebe0ae59866f75b11fa2e374504bc9a69a77ce6b1f17a1ab8d66"
+    "routing.txt": "15fd633e15cf4c31712062388f536e267c231cc5a6baaeded2d30dcedeb174bb"
   },
   "changes": {
     "domains": {
       "baseline": true,
-      "added": [
-        "domain_suffix:openaimerge.com",
-        "domain_suffix:searchgpt.com"
-      ],
+      "added": [],
       "removed": [],
-      "added_count": 2,
+      "added_count": 0,
       "removed_count": 0
     },
     "scoped_udp": {
@@ -4821,26 +4818,16 @@
     },
     "v2fly:category-ai-!cn": {
       "baseline": true,
-      "added": [
-        "domain:o207216.ingest.sentry.io",
-        "domain:o207216.ingest.us.sentry.io",
-        "domain_suffix:openaimerge.com",
-        "domain_suffix:searchgpt.com"
-      ],
+      "added": [],
       "removed": [],
-      "added_count": 4,
+      "added_count": 0,
       "removed_count": 0
     },
     "v2fly:category-ai-chat-!cn": {
       "baseline": true,
-      "added": [
-        "domain:o207216.ingest.sentry.io",
-        "domain:o207216.ingest.us.sentry.io",
-        "domain_suffix:openaimerge.com",
-        "domain_suffix:searchgpt.com"
-      ],
+      "added": [],
       "removed": [],
-      "added_count": 4,
+      "added_count": 0,
       "removed_count": 0
     },
     "v2fly:category-ai-cn": {
@@ -4999,14 +4986,9 @@
     },
     "v2fly:openai": {
       "baseline": true,
-      "added": [
-        "domain:o207216.ingest.sentry.io",
-        "domain:o207216.ingest.us.sentry.io",
-        "domain_suffix:openaimerge.com",
-        "domain_suffix:searchgpt.com"
-      ],
+      "added": [],
       "removed": [],
-      "added_count": 4,
+      "added_count": 0,
       "removed_count": 0
     },
     "v2fly:patreon": {
@@ -5292,40 +5274,72 @@
     "WhatsApp:cdn-dns": {
       "baseline": true,
       "added": [
-        "157.240.169.163/32",
+        "157.240.24.60/32",
+        "2a03:2880:f309:120:face:b00c:0:167/128",
+        "2a03:2880:f31e:120:face:b00c:0:167/128",
+        "2a03:2880:f321:120:face:b00c:0:167/128",
+        "2a03:2880:f34d:120:face:b00c:0:167/128",
+        "2a03:2880:f34f:120:face:b00c:0:167/128",
+        "2a03:2880:f361:120:face:b00c:0:167/128",
+        "2a03:2880:f364:120:face:b00c:0:167/128",
+        "2a03:2880:f364:8d:face:b00c:0:2/128",
+        "2a03:2880:f366:120:face:b00c:0:167/128",
+        "2a03:2880:f366:121:face:b00c:0:7260/128",
+        "2a03:2880:f366:196:face:b00c:0:69e0/128",
+        "2a03:2880:f366:80:face:b00c:0:3/128",
+        "2a03:2880:f374:120:face:b00c:0:167/128",
+        "2a03:2880:f37a:120:face:b00c:0:167/128",
+        "2a03:2880:f37e:195:face:b00c:0:4619/128",
+        "2a03:2880:f37e:1:face:b00c:0:25de/128",
+        "2a03:2880:f37e:8d:face:b00c:0:2/128",
+        "2a03:2880:f386:120:face:b00c:0:167/128",
+        "2a03:2880:f38a:120:face:b00c:0:167/128",
+        "57.144.103.32/32",
+        "57.144.117.32/32",
+        "57.144.143.32/32",
+        "57.144.200.141/32",
+        "57.144.201.32/32",
+        "57.144.204.128/32",
+        "57.144.205.150/32",
+        "57.144.205.32/31",
+        "57.144.215.32/32",
+        "57.144.221.32/32",
+        "57.144.225.32/32",
+        "57.144.231.32/32",
+        "57.144.252.1/32",
+        "57.144.252.141/32",
+        "57.144.253.149/32",
+        "57.144.51.32/32",
+        "57.144.75.32/32",
+        "57.144.79.32/32",
+        "57.144.81.32/32",
+        "57.144.85.32/32",
+        "57.145.19.32/32"
+      ],
+      "removed": [
         "157.240.196.60/32",
-        "163.70.131.60/32",
-        "2a03:2880:f325:120:face:b00c:0:167/128",
+        "2a03:2880:f31a:120:face:b00c:0:167/128",
         "2a03:2880:f333:120:face:b00c:0:167/128",
         "2a03:2880:f346:120:face:b00c:0:167/128",
-        "2a03:2880:f367:120:face:b00c:0:167/128",
         "2a03:2880:f373:121:face:b00c:0:7260/128",
         "2a03:2880:f373:195:face:b00c:0:4619/128",
         "2a03:2880:f373:196:face:b00c:0:69e0/128",
         "2a03:2880:f373:1:face:b00c:0:25de/128",
         "2a03:2880:f373:80:face:b00c:0:3/128",
         "2a03:2880:f373:8d:face:b00c:0:2/128",
-        "2a03:2880:f37e:120:face:b00c:0:167/128",
-        "2a03:2880:f37e:121:face:b00c:0:7260/128",
-        "2a03:2880:f37e:196:face:b00c:0:69e0/128",
-        "2a03:2880:f37e:80:face:b00c:0:3/128",
+        "2a03:2880:f37f:120:face:b00c:0:167/128",
         "2a03:2880:f388:120:face:b00c:0:167/128",
-        "2a03:2880:f389:120:face:b00c:0:167/128",
+        "2a03:2880:f38e:120:face:b00c:0:167/128",
         "57.144.141.32/32",
         "57.144.155.32/32",
         "57.144.169.32/32",
-        "57.144.199.32/32",
         "57.144.207.32/32",
-        "57.144.21.32/32",
         "57.144.230.1/32",
         "57.144.230.128/32",
         "57.144.230.141/32",
         "57.144.231.149/32",
         "57.144.231.150/32",
         "57.144.231.32/31",
-        "57.144.252.128/32",
-        "57.144.253.150/32",
-        "57.144.253.32/31",
         "57.144.255.32/32",
         "57.144.35.32/32",
         "57.144.75.32/31",
@@ -5334,49 +5348,8 @@
         "57.145.29.32/32",
         "57.145.3.32/32"
       ],
-      "removed": [
-        "157.240.169.162/32",
-        "2a03:2880:f23b:c7:face:b00c:0:167/128",
-        "2a03:2880:f309:120:face:b00c:0:167/128",
-        "2a03:2880:f309:121:face:b00c:0:7260/128",
-        "2a03:2880:f309:196:face:b00c:0:69e0/128",
-        "2a03:2880:f309:80:face:b00c:0:3/128",
-        "2a03:2880:f32a:120:face:b00c:0:167/128",
-        "2a03:2880:f337:120:face:b00c:0:167/128",
-        "2a03:2880:f347:120:face:b00c:0:167/128",
-        "2a03:2880:f366:120:face:b00c:0:167/128",
-        "2a03:2880:f366:121:face:b00c:0:7260/128",
-        "2a03:2880:f366:195:face:b00c:0:4619/128",
-        "2a03:2880:f366:196:face:b00c:0:69e0/128",
-        "2a03:2880:f366:1:face:b00c:0:25de/128",
-        "2a03:2880:f366:80:face:b00c:0:3/128",
-        "2a03:2880:f366:8d:face:b00c:0:2/128",
-        "57.144.103.32/32",
-        "57.144.117.32/32",
-        "57.144.143.32/32",
-        "57.144.157.32/32",
-        "57.144.183.32/32",
-        "57.144.20.128/32",
-        "57.144.204.1/32",
-        "57.144.204.128/32",
-        "57.144.204.141/32",
-        "57.144.205.149/32",
-        "57.144.205.150/32",
-        "57.144.205.32/31",
-        "57.144.21.150/32",
-        "57.144.21.32/31",
-        "57.144.215.32/32",
-        "57.144.218.141/32",
-        "57.144.221.32/32",
-        "57.144.227.32/32",
-        "57.144.231.32/32",
-        "57.144.253.32/32",
-        "57.144.75.32/32",
-        "57.144.85.32/32",
-        "57.145.19.32/32"
-      ],
       "added_count": 41,
-      "removed_count": 39
+      "removed_count": 30
     },
     "telegram:official-cidr": {
       "baseline": true,
@@ -5414,13 +5387,13 @@
       "removed_count": 0
     }
   },
-  "compared_to": "2026-12-04T09:19:22.744321+00:00",
+  "compared_to": "2026-12-05T02:31:42.573775+00:00",
   "trend": {
     "runs": 7,
     "metrics": {
       "domains": {
-        "average": 4460.4,
-        "delta": 2
+        "average": 4461.4,
+        "delta": 0
       },
       "ipv4": {
         "average": 1145.0,
