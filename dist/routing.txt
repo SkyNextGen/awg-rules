@@ -1,8 +1,8 @@
 # AWG Rules — NDMS / DNS-маршруты AWG Manager
 # Источник: тот же проверенный набор, что routing.srs.
-# Сборка UTC: 2026-12-06T01:46:37.442759+00:00
+# Сборка UTC: 2026-12-06T12:46:46.349593+00:00
 # Один домен или CIDR на строку. Все домены включают поддомены; * не нужен.
-# Домены: 4461; IPv4: 1145; IPv6: 791.
+# Домены: 4462; IPv4: 1145; IPv6: 791.
 # Точных правил, преобразованных в суффиксы: 90.
 # Исключены правила с протоколами/портами: 4; keyword/regexp не исполняются.
 # Сети Meta общие для компании, не только для WhatsApp.
@@ -3038,6 +3038,7 @@ openspec.dev
 openthread.io
 opentrackr.org
 opentranslatorstothings.org
+openuncensored.com
 openweave.io
 openxla.org
 opposition-news.com
