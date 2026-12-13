@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-12T10:36:14.956378+00:00",
+  "built_at": "2026-12-13T08:43:29.701236+00:00",
   "warnings": [],
   "sources": {
     "itdog": 1181,
@@ -71,7 +71,7 @@
     "Meta:MetaCubeX": 123,
     "Meta:Loyalsoldier": 123,
     "WhatsApp:cdn-hosts": 2269,
-    "WhatsApp:cdn-dns": 1892,
+    "WhatsApp:cdn-dns": 1886,
     "telegram:official-cidr": 11,
     "custom-ip-cidrs.txt": 23,
     "ITDog:discord:scoped-udp": 2,
@@ -4345,18 +4345,18 @@
   "whatsapp_dns": {
     "hosts": 2269,
     "resolved_hosts": 1465,
-    "ips": 1895,
-    "ipv4": 1185,
-    "ipv6": 710,
+    "ips": 1889,
+    "ipv4": 1181,
+    "ipv6": 708,
     "resolver": "https://dns.google/resolve",
     "transport": "DoH",
     "failed_questions": 0,
     "questions": 4538,
     "fallback_answers": 0,
-    "checked_at": "2026-12-12T10:36:31.979529+00:00"
+    "checked_at": "2026-12-13T08:43:59.231264+00:00"
   },
   "discord_https": {
-    "checked_at": "2026-12-12T10:36:33.526274+00:00",
+    "checked_at": "2026-12-13T08:44:01.415976+00:00",
     "resolver": "https://dns.google/resolve",
     "transport": "DoH",
     "ips": 10,
@@ -4550,7 +4550,7 @@
         "2620:10b:b000::/44"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-12T10:36:21.679037+00:00"
+      "fetched_at": "2026-12-13T08:43:42.570052+00:00"
     },
     "32934": {
       "prefixes": [
@@ -4592,7 +4592,7 @@
         "2a03:2880::/32"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-12T10:36:22.690651+00:00"
+      "fetched_at": "2026-12-13T08:43:43.868679+00:00"
     },
     "44907": {
       "prefixes": [
@@ -4600,7 +4600,7 @@
         "2001:b28:f23c::/48"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-12T10:36:23.005075+00:00"
+      "fetched_at": "2026-12-13T08:43:44.894057+00:00"
     },
     "54115": {
       "prefixes": [
@@ -4609,7 +4609,7 @@
         "2620:10d:c090::/44"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-12T10:36:23.393588+00:00"
+      "fetched_at": "2026-12-13T08:43:45.471819+00:00"
     },
     "59930": {
       "prefixes": [
@@ -4618,7 +4618,7 @@
         "2001:b28:f23d::/48"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-12T10:36:23.679105+00:00"
+      "fetched_at": "2026-12-13T08:43:45.940100+00:00"
     },
     "62014": {
       "prefixes": [
@@ -4628,7 +4628,7 @@
         "2001:b28:f23f::/48"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-12T10:36:23.984060+00:00"
+      "fetched_at": "2026-12-13T08:43:46.440820+00:00"
     },
     "62041": {
       "prefixes": [
@@ -4640,7 +4640,7 @@
         "2001:67c:4e8::/48"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-12T10:36:24.261651+00:00"
+      "fetched_at": "2026-12-13T08:43:46.919646+00:00"
     },
     "63293": {
       "prefixes": [
@@ -4732,7 +4732,7 @@
         "2c0f:ef78:12::/48"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-12T10:36:24.775746+00:00"
+      "fetched_at": "2026-12-13T08:43:47.624138+00:00"
     },
     "211157": {
       "prefixes": [
@@ -4741,7 +4741,7 @@
         "2a0a:f280:203::/48"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-12T10:36:25.380488+00:00"
+      "fetched_at": "2026-12-13T08:43:48.184383+00:00"
     }
   },
   "matchers": {
@@ -4753,16 +4753,14 @@
   "sha256": {
     "routing.json": "8cf032eb0ab18e6687d3e79c71a7fe4d46778db4f30a6ab16165d70de3b14c93",
     "routing.srs": "f326f961e0224807ae17467fd5887fe2314f07b1f0522c3b93aa4d2c8cfc8599",
-    "routing.txt": "db480a8a7f574c57d29b83c4334ad54155eba00ee46ee6e4d9f15a55420842cd"
+    "routing.txt": "3302ebd6997e260babe758751db32288b2e37f1a93fe3ce7cf88bee45c350826"
   },
   "changes": {
     "domains": {
       "baseline": true,
-      "added": [
-        "domain_suffix:qwen.com"
-      ],
+      "added": [],
       "removed": [],
-      "added_count": 1,
+      "added_count": 0,
       "removed_count": 0
     },
     "scoped_udp": {
@@ -4825,34 +4823,16 @@
     },
     "v2fly:category-ai-!cn": {
       "baseline": true,
-      "added": [
-        "domain:aicode.clients.google.com",
-        "domain:aicode.clients6.google.com",
-        "domain:alkalicore-pa.clients.google.com",
-        "domain:alkalimakersuite-pa.clients.google.com",
-        "domain:antigravity.static.usercontent.goog",
-        "domain:webchannel-alkalimakersuite-pa.clients.google.com",
-        "domain_suffix:antigravity.google.com",
-        "domain_suffix:qwen.com"
-      ],
+      "added": [],
       "removed": [],
-      "added_count": 8,
+      "added_count": 0,
       "removed_count": 0
     },
     "v2fly:category-ai-chat-!cn": {
       "baseline": true,
-      "added": [
-        "domain:aicode.clients.google.com",
-        "domain:aicode.clients6.google.com",
-        "domain:alkalicore-pa.clients.google.com",
-        "domain:alkalimakersuite-pa.clients.google.com",
-        "domain:antigravity.static.usercontent.goog",
-        "domain:webchannel-alkalimakersuite-pa.clients.google.com",
-        "domain_suffix:antigravity.google.com",
-        "domain_suffix:qwen.com"
-      ],
+      "added": [],
       "removed": [],
-      "added_count": 8,
+      "added_count": 0,
       "removed_count": 0
     },
     "v2fly:category-ai-cn": {
@@ -4899,47 +4879,23 @@
     },
     "v2fly:google": {
       "baseline": true,
-      "added": [
-        "domain:aicode.clients.google.com",
-        "domain:aicode.clients6.google.com",
-        "domain:alkalicore-pa.clients.google.com",
-        "domain:alkalimakersuite-pa.clients.google.com",
-        "domain:antigravity.static.usercontent.goog",
-        "domain:webchannel-alkalimakersuite-pa.clients.google.com",
-        "domain_suffix:antigravity.google.com"
-      ],
+      "added": [],
       "removed": [],
-      "added_count": 7,
+      "added_count": 0,
       "removed_count": 0
     },
     "v2fly:google-deepmind": {
       "baseline": true,
-      "added": [
-        "domain:aicode.clients.google.com",
-        "domain:aicode.clients6.google.com",
-        "domain:alkalicore-pa.clients.google.com",
-        "domain:alkalimakersuite-pa.clients.google.com",
-        "domain:antigravity.static.usercontent.goog",
-        "domain:webchannel-alkalimakersuite-pa.clients.google.com",
-        "domain_suffix:antigravity.google.com"
-      ],
+      "added": [],
       "removed": [],
-      "added_count": 7,
+      "added_count": 0,
       "removed_count": 0
     },
     "v2fly:google-gemini": {
       "baseline": true,
-      "added": [
-        "domain:aicode.clients.google.com",
-        "domain:aicode.clients6.google.com",
-        "domain:alkalicore-pa.clients.google.com",
-        "domain:alkalimakersuite-pa.clients.google.com",
-        "domain:antigravity.static.usercontent.goog",
-        "domain:webchannel-alkalimakersuite-pa.clients.google.com",
-        "domain_suffix:antigravity.google.com"
-      ],
+      "added": [],
       "removed": [],
-      "added_count": 7,
+      "added_count": 0,
       "removed_count": 0
     },
     "v2fly:google-play": {
@@ -5323,12 +5279,48 @@
     "WhatsApp:cdn-dns": {
       "baseline": true,
       "added": [
-        "157.240.169.164/32",
+        "2a03:2880:f307:120:face:b00c:0:167/128",
+        "2a03:2880:f32a:120:face:b00c:0:167/128",
+        "2a03:2880:f347:120:face:b00c:0:167/128",
+        "2a03:2880:f36c:120:face:b00c:0:167/128",
+        "2a03:2880:f36c:121:face:b00c:0:7260/128",
+        "2a03:2880:f36c:195:face:b00c:0:4619/128",
+        "2a03:2880:f36c:196:face:b00c:0:69e0/128",
+        "2a03:2880:f36c:1:face:b00c:0:25de/128",
+        "2a03:2880:f36c:80:face:b00c:0:3/128",
+        "2a03:2880:f36c:8d:face:b00c:0:2/128",
+        "2a03:2880:f37a:120:face:b00c:0:167/128",
+        "2a03:2880:f386:120:face:b00c:0:167/128",
+        "2a03:2880:f388:120:face:b00c:0:167/128",
+        "2a03:2880:f38c:121:face:b00c:0:7260/128",
+        "2a03:2880:f38c:196:face:b00c:0:69e0/128",
+        "2a03:2880:f38c:80:face:b00c:0:3/128",
+        "57.144.141.32/32",
+        "57.144.205.32/32",
+        "57.144.207.32/32",
+        "57.144.216.1/32",
+        "57.144.216.128/32",
+        "57.144.216.141/32",
+        "57.144.217.149/32",
+        "57.144.217.150/32",
+        "57.144.217.32/31",
+        "57.144.221.32/32",
+        "57.144.227.32/32",
+        "57.144.37.32/32",
+        "57.144.63.32/32",
+        "57.145.24.128/32",
+        "57.145.25.150/32",
+        "57.145.25.32/31",
+        "57.145.29.32/32"
+      ],
+      "removed": [
+        "163.70.151.60/32",
         "2a03:2880:f23b:c7:face:b00c:0:167/128",
         "2a03:2880:f31a:120:face:b00c:0:167/128",
-        "2a03:2880:f321:120:face:b00c:0:167/128",
         "2a03:2880:f322:120:face:b00c:0:167/128",
+        "2a03:2880:f325:120:face:b00c:0:167/128",
         "2a03:2880:f333:120:face:b00c:0:167/128",
+        "2a03:2880:f354:120:face:b00c:0:167/128",
         "2a03:2880:f35a:120:face:b00c:0:167/128",
         "2a03:2880:f35a:121:face:b00c:0:7260/128",
         "2a03:2880:f35a:195:face:b00c:0:4619/128",
@@ -5336,14 +5328,11 @@
         "2a03:2880:f35a:1:face:b00c:0:25de/128",
         "2a03:2880:f35a:80:face:b00c:0:3/128",
         "2a03:2880:f35a:8d:face:b00c:0:2/128",
-        "2a03:2880:f366:120:face:b00c:0:167/128",
         "2a03:2880:f366:121:face:b00c:0:7260/128",
         "2a03:2880:f366:196:face:b00c:0:69e0/128",
         "2a03:2880:f366:80:face:b00c:0:3/128",
         "2a03:2880:f367:120:face:b00c:0:167/128",
         "2a03:2880:f36b:120:face:b00c:0:167/128",
-        "2a03:2880:f374:120:face:b00c:0:167/128",
-        "57.144.103.32/32",
         "57.144.117.32/32",
         "57.144.145.32/32",
         "57.144.180.1/32",
@@ -5356,51 +5345,17 @@
         "57.144.204.128/32",
         "57.144.205.150/32",
         "57.144.205.32/31",
-        "57.144.215.32/32",
-        "57.144.229.32/32",
         "57.144.51.32/32",
+        "57.144.85.32/32",
+        "57.144.87.32/32",
         "57.144.93.32/32",
         "57.145.19.32/32",
+        "57.145.2.141/32",
+        "57.145.25.32/32",
         "57.145.3.33/32"
       ],
-      "removed": [
-        "157.240.169.161/32",
-        "157.240.17.60/32",
-        "157.240.241.1/32",
-        "157.240.241.200/32",
-        "157.240.241.60/31",
-        "2a03:2880:f012:10c:face:b00c:0:3/128",
-        "2a03:2880:f012:1d2:face:b00c:0:69e0/128",
-        "2a03:2880:f212:1c4:face:b00c:0:7260/128",
-        "2a03:2880:f212:1d1:face:b00c:0:167/128",
-        "2a03:2880:f32a:120:face:b00c:0:167/128",
-        "2a03:2880:f337:120:face:b00c:0:167/128",
-        "2a03:2880:f347:120:face:b00c:0:167/128",
-        "2a03:2880:f34d:120:face:b00c:0:167/128",
-        "2a03:2880:f37a:120:face:b00c:0:167/128",
-        "2a03:2880:f381:120:face:b00c:0:167/128",
-        "2a03:2880:f381:121:face:b00c:0:7260/128",
-        "2a03:2880:f381:195:face:b00c:0:4619/128",
-        "2a03:2880:f381:196:face:b00c:0:69e0/128",
-        "2a03:2880:f381:1:face:b00c:0:25de/128",
-        "2a03:2880:f381:80:face:b00c:0:3/128",
-        "2a03:2880:f381:8d:face:b00c:0:2/128",
-        "2a03:2880:f386:120:face:b00c:0:167/128",
-        "2a03:2880:f38e:120:face:b00c:0:167/128",
-        "57.144.155.32/32",
-        "57.144.207.32/32",
-        "57.144.221.32/32",
-        "57.144.227.32/32",
-        "57.144.67.32/32",
-        "57.144.73.32/32",
-        "57.145.2.1/32",
-        "57.145.2.128/32",
-        "57.145.3.149/32",
-        "57.145.3.150/32",
-        "57.145.3.32/31"
-      ],
-      "added_count": 39,
-      "removed_count": 34
+      "added_count": 33,
+      "removed_count": 39
     },
     "telegram:official-cidr": {
       "baseline": true,
@@ -5438,20 +5393,20 @@
       "removed_count": 0
     }
   },
-  "compared_to": "2026-12-11T10:23:22.297328+00:00",
+  "compared_to": "2026-12-12T10:36:14.956378+00:00",
   "trend": {
     "runs": 7,
     "metrics": {
       "domains": {
-        "average": 4465.1,
-        "delta": 1
+        "average": 4465.3,
+        "delta": 0
       },
       "ipv4": {
-        "average": 1146.0,
+        "average": 1146.3,
         "delta": 0
       },
       "ipv6": {
-        "average": 792.4,
+        "average": 792.7,
         "delta": 0
       }
     }
