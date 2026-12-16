@@ -1,7 +1,7 @@
 {
   "geofeed": {
     "url": "https://www.meta.com/peering/geofeed/",
-    "fetched_at": "2026-12-16T09:14:59.900258+00:00",
+    "fetched_at": "2026-12-16T10:42:59.904870+00:00",
     "expires_at": "2026-12-23T00:00:00+00:00",
     "prefixes": [
       "31.13.69.0/24",
@@ -372,7 +372,7 @@
   },
   "geofeed-corp": {
     "url": "https://www.meta.com/peering/geofeed_corp/",
-    "fetched_at": "2026-12-16T09:15:00.334171+00:00",
+    "fetched_at": "2026-12-16T10:43:00.058403+00:00",
     "expires_at": "2026-12-23T00:00:00+00:00",
     "prefixes": [
       "163.114.128.0/21",
@@ -532,8 +532,8 @@
   },
   "ITDog-IPv4": {
     "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Subnets/IPv4/meta.lst",
-    "fetched_at": "2026-12-16T09:15:00.431699+00:00",
-    "expires_at": "2026-12-24T09:15:00.431699+00:00",
+    "fetched_at": "2026-12-16T10:43:00.095619+00:00",
+    "expires_at": "2026-12-24T10:43:00.095619+00:00",
     "prefixes": [
       "31.13.24.0/21",
       "31.13.64.0/18",
@@ -620,8 +620,8 @@
   },
   "ITDog-IPv6": {
     "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Subnets/IPv6/meta.lst",
-    "fetched_at": "2026-12-16T09:15:00.575612+00:00",
-    "expires_at": "2026-12-24T09:15:00.575612+00:00",
+    "fetched_at": "2026-12-16T10:43:00.158604+00:00",
+    "expires_at": "2026-12-24T10:43:00.158604+00:00",
     "prefixes": [
       "2620:0:1c00::/40",
       "2620:10d:c090::/44",
@@ -672,8 +672,8 @@
   },
   "MetaCubeX": {
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/facebook.list",
-    "fetched_at": "2026-12-16T09:15:00.646623+00:00",
-    "expires_at": "2026-12-24T09:15:00.646623+00:00",
+    "fetched_at": "2026-12-16T10:43:00.251138+00:00",
+    "expires_at": "2026-12-24T10:43:00.251138+00:00",
     "prefixes": [
       "31.13.24.0/21",
       "31.13.64.0/18",
@@ -802,8 +802,8 @@
   },
   "Loyalsoldier": {
     "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/text/facebook.txt",
-    "fetched_at": "2026-12-16T09:15:00.783872+00:00",
-    "expires_at": "2026-12-24T09:15:00.783872+00:00",
+    "fetched_at": "2026-12-16T10:43:00.299778+00:00",
+    "expires_at": "2026-12-24T10:43:00.299778+00:00",
     "prefixes": [
       "31.13.24.0/21",
       "31.13.64.0/18",
