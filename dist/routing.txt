@@ -1,8 +1,8 @@
 # AWG Rules — NDMS / DNS-маршруты AWG Manager
 # Источник: тот же проверенный набор, что routing.srs.
-# Сборка UTC: 2026-12-16T10:42:43.605532+00:00
+# Сборка UTC: 2026-12-17T01:27:45.365829+00:00
 # Один домен или CIDR на строку. Все домены включают поддомены; * не нужен.
-# Домены: 4468; IPv4: 1147; IPv6: 793.
+# Домены: 4472; IPv4: 1145; IPv6: 791.
 # Точных правил, преобразованных в суффиксы: 90.
 # Исключены правила с протоколами/портами: 4; keyword/regexp не исполняются.
 # Сети Meta общие для компании, не только для WhatsApp.
@@ -216,6 +216,7 @@ appbridge.it
 appcenter.ms
 applicationinsights.io
 applicationinsights.net
+appmiaoda.com
 apps5.oingo.com
 appserviceenvironment.cn
 appspot.com
@@ -3022,6 +3023,7 @@ openai.com.cdn.cloudflare.net
 openai.org
 openai.qualtrics.com
 openaicom.imgix.net
+openaifoundation.org
 openaimerge.com
 openart.ai
 openclaw.ai
@@ -3739,6 +3741,8 @@ t-ru.org
 t-splines.com
 t.co
 t.me
+tabbit.ai
+tabbit.com
 tableau.com
 tailwindtraders.com
 talkai.info
@@ -4988,7 +4992,6 @@ zukunftswerkstatt.de
 168.90.1.98/32
 168.90.89.162/32
 168.90.226.97/32
-168.121.53.162/32
 168.121.87.34/32
 168.181.115.98/32
 168.194.99.98/32
@@ -5220,7 +5223,6 @@ zukunftswerkstatt.de
 187.3.242.34/32
 187.7.117.225/32
 187.17.195.226/32
-187.18.241.34/32
 187.21.78.34/32
 187.23.143.162/32
 187.23.191.162/32
@@ -6028,7 +6030,6 @@ zukunftswerkstatt.de
 2804:4bc:5000:1:face:b00c:3333:7020/128
 2804:4e4:0:f:face:b00c:3333:7020/128
 2804:554:0:10:face:b00c:3333:7020/128
-2804:558:0:7:face:b00c:3333:7020/128
 2804:5dc:80:1:face:b00c:3333:7020/128
 2804:6c8:22c:0:face:b00c:3333:7020/128
 2804:71c:0:7:face:b00c:3333:7020/128
@@ -6036,7 +6037,6 @@ zukunftswerkstatt.de
 2804:7f4:4000:2:face:b00c:3333:7020/128
 2804:7f7:f005:cacc:face:b00c:3333:7020/128
 2804:858:bac2:face:face:b00c:3333:7020/128
-2804:880:0:6:face:b00c:3333:7020/128
 2804:908:301:102:face:b00c:3333:7020/128
 2804:910:face:0:face:b00c:3333:7020/128
 2804:a14:0:2:face:b00c:3333:7020/128
