@@ -1,8 +1,8 @@
 {
   "geofeed": {
     "url": "https://www.meta.com/peering/geofeed/",
-    "fetched_at": "2026-12-17T01:28:07.407802+00:00",
-    "expires_at": "2026-12-24T00:00:00+00:00",
+    "fetched_at": "2026-12-17T23:41:20.096307+00:00",
+    "expires_at": "2026-12-25T00:00:00+00:00",
     "prefixes": [
       "31.13.69.0/24",
       "31.13.72.0/23",
@@ -367,8 +367,8 @@
   },
   "geofeed-corp": {
     "url": "https://www.meta.com/peering/geofeed_corp/",
-    "fetched_at": "2026-12-17T01:28:07.562855+00:00",
-    "expires_at": "2026-12-24T00:00:00+00:00",
+    "fetched_at": "2026-12-17T23:41:20.270679+00:00",
+    "expires_at": "2026-12-25T00:00:00+00:00",
     "prefixes": [
       "163.114.128.0/21",
       "163.114.136.0/23",
@@ -527,8 +527,8 @@
   },
   "ITDog-IPv4": {
     "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Subnets/IPv4/meta.lst",
-    "fetched_at": "2026-12-17T01:28:07.666789+00:00",
-    "expires_at": "2026-12-25T01:28:07.666789+00:00",
+    "fetched_at": "2026-12-17T23:41:20.357310+00:00",
+    "expires_at": "2026-12-25T23:41:20.357310+00:00",
     "prefixes": [
       "31.13.24.0/21",
       "31.13.64.0/18",
@@ -615,8 +615,8 @@
   },
   "ITDog-IPv6": {
     "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Subnets/IPv6/meta.lst",
-    "fetched_at": "2026-12-17T01:28:07.765798+00:00",
-    "expires_at": "2026-12-25T01:28:07.765798+00:00",
+    "fetched_at": "2026-12-17T23:41:20.450034+00:00",
+    "expires_at": "2026-12-25T23:41:20.450034+00:00",
     "prefixes": [
       "2620:0:1c00::/40",
       "2620:10d:c090::/44",
@@ -667,8 +667,8 @@
   },
   "MetaCubeX": {
     "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/facebook.list",
-    "fetched_at": "2026-12-17T01:28:07.892949+00:00",
-    "expires_at": "2026-12-25T01:28:07.892949+00:00",
+    "fetched_at": "2026-12-17T23:41:20.534539+00:00",
+    "expires_at": "2026-12-25T23:41:20.534539+00:00",
     "prefixes": [
       "31.13.24.0/21",
       "31.13.64.0/18",
@@ -769,7 +769,8 @@
       "2a03:2887:ff37::/48",
       "2a03:2887:ff38::/46",
       "2a03:2887:ff3e::/47",
-      "2a03:2887:ff40::/46",
+      "2a03:2887:ff41::/48",
+      "2a03:2887:ff42::/47",
       "2a03:2887:ff44::/47",
       "2a03:2887:ff48::/46",
       "2a03:2887:ff4d::/48",
@@ -791,14 +792,15 @@
       "2c0f:ef78:5::/48",
       "2c0f:ef78:9::/48",
       "2c0f:ef78:c::/47",
+      "2c0f:ef78:e::/48",
       "2c0f:ef78:10::/47",
       "2c0f:ef78:12::/48"
     ]
   },
   "Loyalsoldier": {
     "url": "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/text/facebook.txt",
-    "fetched_at": "2026-12-17T01:28:08.009076+00:00",
-    "expires_at": "2026-12-25T01:28:08.009076+00:00",
+    "fetched_at": "2026-12-17T23:41:20.625828+00:00",
+    "expires_at": "2026-12-25T23:41:20.625828+00:00",
     "prefixes": [
       "31.13.24.0/21",
       "31.13.64.0/18",
