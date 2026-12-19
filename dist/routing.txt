@@ -1,8 +1,8 @@
 # AWG Rules — NDMS / DNS-маршруты AWG Manager
 # Источник: тот же проверенный набор, что routing.srs.
-# Сборка UTC: 2026-12-18T23:45:22.898142+00:00
+# Сборка UTC: 2026-12-19T20:46:06.892019+00:00
 # Один домен или CIDR на строку. Все домены включают поддомены; * не нужен.
-# Домены: 4472; IPv4: 1145; IPv6: 791.
+# Домены: 4482; IPv4: 1145; IPv6: 791.
 # Точных правил, преобразованных в суффиксы: 90.
 # Исключены правила с протоколами/портами: 4; keyword/regexp не исполняются.
 # Сети Meta общие для компании, не только для WhatsApp.
@@ -648,6 +648,7 @@ bluecloudprod.com
 bluehatil.com
 bluehatnights.com
 bluehost.com
+bolt.new
 bookstagram.com
 booktracker.org
 booktracker.work
@@ -2409,6 +2410,9 @@ lostfilm.tv
 lostfilm.tw
 lostfilm.uno
 lostfilmtv2.site
+lovable.app
+lovable.dev
+lovableproject.com
 lovart.ai
 lpsnmedia.net
 lrfdsoftware.com
@@ -3044,7 +3048,9 @@ openspec.dev
 openthread.io
 opentrackr.org
 opentranslatorstothings.org
+openuncensored.com
 openweave.io
+openwebui.com
 openxla.org
 opposition-news.com
 opticore.com
@@ -3704,6 +3710,8 @@ stxmosquitoproject.net
 stxmosquitoproject.org
 submittal-log.com
 successwithteams.com
+suno.ai
+suno.com
 supercell.com
 supersliv.biz
 support-kp.com
@@ -4049,6 +4057,8 @@ usvimosquito.com
 usvimosquitoproject.com
 uwpcommunitytoolkit.com
 v.vrv.co
+v0.app
+v0.dev
 v8.dev
 v8project.org
 vagrantcloud.com
