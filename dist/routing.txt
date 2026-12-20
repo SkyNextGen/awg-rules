@@ -1,8 +1,8 @@
 # AWG Rules — NDMS / DNS-маршруты AWG Manager
 # Источник: тот же проверенный набор, что routing.srs.
-# Сборка UTC: 2026-12-19T23:10:35.885144+00:00
+# Сборка UTC: 2026-12-20T23:40:55.955837+00:00
 # Один домен или CIDR на строку. Все домены включают поддомены; * не нужен.
-# Домены: 4482; IPv4: 1145; IPv6: 791.
+# Домены: 4490; IPv4: 1145; IPv6: 791.
 # Точных правил, преобразованных в суффиксы: 90.
 # Исключены правила с протоколами/портами: 4; keyword/regexp не исполняются.
 # Сети Meta общие для компании, не только для WhatsApp.
@@ -2082,6 +2082,7 @@ hi-butterfly.cn
 hifacebook.info
 hindiweb.com
 hitomi.la
+hivoice.cn
 hmsxpress.com
 hogwartslegacy.com
 hollisterco.com
@@ -2328,6 +2329,7 @@ kiro.dev
 klarna.com
 klik.me
 kling-ai.com
+kling.ai
 klingai.com
 kmail-lists.com
 knews.kg
@@ -2467,6 +2469,7 @@ marscode.cn
 marscode.com
 marscode.com.cn
 marvelsnap.com
+marvis.qq.com
 masalladeloslimites.com
 mashable.com
 matchmover.com
@@ -2668,6 +2671,8 @@ midjourney.com
 mignews.com
 mimistudio.com
 mimistyler.com
+mimo.mi.com
+mimo.xiaomi.com
 minecraft-services.net
 minecraft.net
 minecraftservices.com
@@ -3693,6 +3698,7 @@ stcroixmosquito.com
 stcroixmosquitoproject.com
 stealth.si
 steamstat.info
+stepfun.com
 stingrayengine.com
 strana.news
 strana.today
@@ -4034,6 +4040,7 @@ ukrtelcdn.net
 undetectable.ai
 unfiltered.news
 unian.ua
+unisound.com
 unity.com
 unity3d.com
 unlocklimitlesslearning.com
@@ -4157,6 +4164,7 @@ webtoons.com
 weebly.com
 welt.de
 weltweitwachsen.de
+wenxin.baidu.com
 wetransfer.com
 what-fan.net
 whatbrowser.org
@@ -4291,7 +4299,6 @@ xvideos.com
 yammer.com
 yande.re
 yeggi.com
-yiyan.baidu.com
 yle.fi
 yogalayout.com
 yoma.cn
@@ -4473,6 +4480,7 @@ yting.com
 yuanbao.tencent.com
 yuanqi.tencent.com
 yummyani.me
+yunzhisheng.cn
 yzsgo.com
 z.ai
 zahav.ru

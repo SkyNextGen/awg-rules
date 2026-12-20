@@ -1,14 +1,14 @@
 {
-  "built_at": "2026-12-19T23:10:35.885144+00:00",
+  "built_at": "2026-12-20T23:40:55.955837+00:00",
   "warnings": [],
   "sources": {
     "itdog": 1181,
     "v2fly:anthropic": 21,
     "v2fly:autodesk": 558,
     "v2fly:canva": 6,
-    "v2fly:category-ai-!cn": 250,
-    "v2fly:category-ai-chat-!cn": 250,
-    "v2fly:category-ai-cn": 133,
+    "v2fly:category-ai-!cn": 251,
+    "v2fly:category-ai-chat-!cn": 251,
+    "v2fly:category-ai-cn": 140,
     "v2fly:category-ai-ru": 14,
     "v2fly:deepseek": 2,
     "v2fly:discord": 28,
@@ -64,14 +64,14 @@
     "BGP:AS62041": 6,
     "BGP:AS63293": 86,
     "BGP:AS211157": 3,
-    "Meta:geofeed": 359,
+    "Meta:geofeed": 351,
     "Meta:geofeed-corp": 153,
     "Meta:ITDog-IPv4": 81,
     "Meta:ITDog-IPv6": 45,
     "Meta:MetaCubeX": 125,
     "Meta:Loyalsoldier": 125,
     "WhatsApp:cdn-hosts": 2269,
-    "WhatsApp:cdn-dns": 1887,
+    "WhatsApp:cdn-dns": 1892,
     "telegram:official-cidr": 11,
     "custom-ip-cidrs.txt": 23,
     "ITDog:discord:scoped-udp": 2,
@@ -4341,18 +4341,18 @@
   "whatsapp_dns": {
     "hosts": 2269,
     "resolved_hosts": 1460,
-    "ips": 1891,
-    "ipv4": 1184,
-    "ipv6": 707,
+    "ips": 1895,
+    "ipv4": 1185,
+    "ipv6": 710,
     "resolver": "https://dns.google/resolve",
     "transport": "DoH",
     "failed_questions": 0,
     "questions": 4538,
-    "fallback_answers": 0,
-    "checked_at": "2026-12-19T23:11:04.812638+00:00"
+    "fallback_answers": 1041,
+    "checked_at": "2026-12-20T23:41:50.716362+00:00"
   },
   "discord_https": {
-    "checked_at": "2026-12-19T23:11:06.473816+00:00",
+    "checked_at": "2026-12-20T23:41:52.844561+00:00",
     "resolver": "https://dns.google/resolve",
     "transport": "DoH",
     "ips": 10,
@@ -4523,7 +4523,7 @@
     "Discord: голосовые IP меняются; покрытие IPv6 для UDP 19000–20000 не подтверждено. Общие подсети ограничены UDP-портами. Точные DNS-адреса CDN ограничены TCP/UDP 443, но тоже могут обслуживать другие сайты. ECH скрывает имя; DNS при сборке не гарантирует все региональные IP."
   ],
   "ndms": {
-    "domains": 4482,
+    "domains": 4490,
     "ipv4": 1145,
     "ipv6": 791,
     "exact_to_suffix": 90,
@@ -4533,7 +4533,7 @@
       "domain_regex": 8
     }
   },
-  "domains": 4484,
+  "domains": 4492,
   "prefixes": 1936,
   "ipv4": 1145,
   "ipv6": 791,
@@ -4546,7 +4546,7 @@
         "2620:10b:b000::/44"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-19T23:10:45.484581+00:00"
+      "fetched_at": "2026-12-20T23:41:09.246359+00:00"
     },
     "32934": {
       "prefixes": [
@@ -4588,7 +4588,7 @@
         "2a03:2880::/32"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-19T23:10:46.610996+00:00"
+      "fetched_at": "2026-12-20T23:41:12.735228+00:00"
     },
     "44907": {
       "prefixes": [
@@ -4596,7 +4596,7 @@
         "2001:b28:f23c::/48"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-19T23:10:49.832960+00:00"
+      "fetched_at": "2026-12-20T23:41:13.313335+00:00"
     },
     "54115": {
       "prefixes": [
@@ -4605,7 +4605,7 @@
         "2620:10d:c090::/44"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-19T23:10:50.571888+00:00"
+      "fetched_at": "2026-12-20T23:41:13.862142+00:00"
     },
     "59930": {
       "prefixes": [
@@ -4614,7 +4614,7 @@
         "2001:b28:f23d::/48"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-19T23:10:50.905685+00:00"
+      "fetched_at": "2026-12-20T23:41:14.317134+00:00"
     },
     "62014": {
       "prefixes": [
@@ -4624,7 +4624,7 @@
         "2001:b28:f23f::/48"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-19T23:10:58.091584+00:00"
+      "fetched_at": "2026-12-20T23:41:14.757385+00:00"
     },
     "62041": {
       "prefixes": [
@@ -4636,7 +4636,7 @@
         "2001:67c:4e8::/48"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-19T23:10:58.424212+00:00"
+      "fetched_at": "2026-12-20T23:41:15.215578+00:00"
     },
     "63293": {
       "prefixes": [
@@ -4728,7 +4728,7 @@
         "2c0f:ef78:12::/48"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-19T23:10:58.985657+00:00"
+      "fetched_at": "2026-12-20T23:41:39.803397+00:00"
     },
     "211157": {
       "prefixes": [
@@ -4737,27 +4737,39 @@
         "2a0a:f280:203::/48"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-19T23:10:59.344924+00:00"
+      "fetched_at": "2026-12-20T23:41:40.260695+00:00"
     }
   },
   "matchers": {
-    "domain_suffix": 4394,
+    "domain_suffix": 4402,
     "domain": 90,
     "domain_regex": 8,
     "ip_cidr": 1936
   },
   "sha256": {
-    "routing.json": "fa1e50a4f5c25b7470abbffc277751119b200080925189288e7ce3e4d77b968b",
-    "routing.srs": "bc7dac8528d40970b3ea6e8cc0ee4be9516a6f619f437423a7a670e1fa1d3c14",
-    "routing.txt": "491c846392d7fac45b209c5b7b69e799c144615ca5a618cdfebcc14a055454ce"
+    "routing.json": "4d3b1d5949a470ab8aab972042e579bced8911858220f1c4394ecffffab69e48",
+    "routing.srs": "b459ad59e6008c9ff6e3ac926ebf0eb169de2671bb6d33308ce15c07cda16e8d",
+    "routing.txt": "f572d2a98fced9a5f771476c2332827cd9c377f22b2434ff08ee2234c1b6ef53"
   },
   "changes": {
     "domains": {
       "baseline": true,
-      "added": [],
-      "removed": [],
-      "added_count": 0,
-      "removed_count": 0
+      "added": [
+        "domain_suffix:hivoice.cn",
+        "domain_suffix:kling.ai",
+        "domain_suffix:marvis.qq.com",
+        "domain_suffix:mimo.mi.com",
+        "domain_suffix:mimo.xiaomi.com",
+        "domain_suffix:stepfun.com",
+        "domain_suffix:unisound.com",
+        "domain_suffix:wenxin.baidu.com",
+        "domain_suffix:yunzhisheng.cn"
+      ],
+      "removed": [
+        "domain_suffix:yiyan.baidu.com"
+      ],
+      "added_count": 9,
+      "removed_count": 1
     },
     "scoped_udp": {
       "baseline": true,
@@ -4819,24 +4831,39 @@
     },
     "v2fly:category-ai-!cn": {
       "baseline": true,
-      "added": [],
+      "added": [
+        "domain_suffix:kling.ai"
+      ],
       "removed": [],
-      "added_count": 0,
+      "added_count": 1,
       "removed_count": 0
     },
     "v2fly:category-ai-chat-!cn": {
       "baseline": true,
-      "added": [],
+      "added": [
+        "domain_suffix:kling.ai"
+      ],
       "removed": [],
-      "added_count": 0,
+      "added_count": 1,
       "removed_count": 0
     },
     "v2fly:category-ai-cn": {
       "baseline": true,
-      "added": [],
-      "removed": [],
-      "added_count": 0,
-      "removed_count": 0
+      "added": [
+        "domain_suffix:hivoice.cn",
+        "domain_suffix:marvis.qq.com",
+        "domain_suffix:mimo.mi.com",
+        "domain_suffix:mimo.xiaomi.com",
+        "domain_suffix:stepfun.com",
+        "domain_suffix:unisound.com",
+        "domain_suffix:wenxin.baidu.com",
+        "domain_suffix:yunzhisheng.cn"
+      ],
+      "removed": [
+        "domain_suffix:yiyan.baidu.com"
+      ],
+      "added_count": 8,
+      "removed_count": 1
     },
     "v2fly:category-ai-ru": {
       "baseline": true,
@@ -5225,10 +5252,24 @@
     },
     "Meta:geofeed": {
       "baseline": true,
-      "added": [],
-      "removed": [],
-      "added_count": 0,
-      "removed_count": 0
+      "added": [
+        "2a03:2880:f300::/43",
+        "57.144.0.0/18"
+      ],
+      "removed": [
+        "2a03:2880:f300::/47",
+        "2a03:2880:f302::/48",
+        "2a03:2880:f304::/46",
+        "2a03:2880:f308::/45",
+        "2a03:2880:f310::/44",
+        "57.144.0.0/22",
+        "57.144.16.0/20",
+        "57.144.32.0/19",
+        "57.144.4.0/23",
+        "57.144.8.0/21"
+      ],
+      "added_count": 2,
+      "removed_count": 10
     },
     "Meta:geofeed-corp": {
       "baseline": true,
@@ -5275,9 +5316,43 @@
     "WhatsApp:cdn-dns": {
       "baseline": true,
       "added": [
+        "157.240.11.54/32",
+        "157.240.169.161/32",
+        "163.70.131.60/32",
+        "163.70.151.60/32",
+        "2a03:2880:f23b:c7:face:b00c:0:167/128",
+        "2a03:2880:f347:120:face:b00c:0:167/128",
+        "2a03:2880:f354:120:face:b00c:0:167/128",
+        "2a03:2880:f35a:120:face:b00c:0:167/128",
+        "2a03:2880:f35a:121:face:b00c:0:7260/128",
+        "2a03:2880:f35a:196:face:b00c:0:69e0/128",
+        "2a03:2880:f35a:80:face:b00c:0:3/128",
+        "2a03:2880:f365:120:face:b00c:0:167/128",
+        "2a03:2880:f36b:120:face:b00c:0:167/128",
+        "2a03:2880:f36e:120:face:b00c:0:167/128",
+        "2a03:2880:f36e:8d:face:b00c:0:2/128",
+        "2a03:2880:f381:195:face:b00c:0:4619/128",
+        "2a03:2880:f381:1:face:b00c:0:25de/128",
+        "2a03:2880:f381:8d:face:b00c:0:2/128",
+        "2a03:2880:f38f:120:face:b00c:0:167/128",
+        "57.144.105.32/32",
+        "57.144.159.32/32",
+        "57.144.180.128/32",
+        "57.144.181.150/32",
+        "57.144.181.32/31",
+        "57.144.199.32/32",
+        "57.144.220.141/32",
+        "57.145.1.32/32",
+        "57.145.17.32/32",
+        "57.145.19.32/32",
+        "57.145.2.1/32",
+        "57.145.2.141/32",
+        "57.145.3.149/32"
+      ],
+      "removed": [
+        "157.240.169.162/32",
         "157.240.210.60/32",
         "2a03:2880:f307:120:face:b00c:0:167/128",
-        "2a03:2880:f31a:120:face:b00c:0:167/128",
         "2a03:2880:f31e:120:face:b00c:0:167/128",
         "2a03:2880:f31e:121:face:b00c:0:7260/128",
         "2a03:2880:f31e:195:face:b00c:0:4619/128",
@@ -5285,76 +5360,26 @@
         "2a03:2880:f31e:1:face:b00c:0:25de/128",
         "2a03:2880:f31e:80:face:b00c:0:3/128",
         "2a03:2880:f31e:8d:face:b00c:0:2/128",
-        "2a03:2880:f325:120:face:b00c:0:167/128",
-        "2a03:2880:f32a:120:face:b00c:0:167/128",
-        "2a03:2880:f333:120:face:b00c:0:167/128",
         "2a03:2880:f346:120:face:b00c:0:167/128",
+        "2a03:2880:f366:120:face:b00c:0:167/128",
         "2a03:2880:f374:120:face:b00c:0:167/128",
-        "2a03:2880:f381:120:face:b00c:0:167/128",
-        "2a03:2880:f381:121:face:b00c:0:7260/128",
-        "2a03:2880:f381:196:face:b00c:0:69e0/128",
-        "2a03:2880:f381:80:face:b00c:0:3/128",
         "2a03:2880:f388:120:face:b00c:0:167/128",
-        "57.144.103.32/32",
-        "57.144.117.32/32",
-        "57.144.169.32/32",
+        "57.144.183.32/32",
         "57.144.196.141/32",
         "57.144.197.32/31",
-        "57.144.203.32/32",
-        "57.144.205.32/32",
-        "57.144.253.32/32",
-        "57.144.255.32/32",
+        "57.144.239.32/32",
         "57.144.78.1/32",
         "57.144.78.128/32",
         "57.144.78.141/32",
         "57.144.79.149/32",
         "57.144.79.150/32",
         "57.144.79.32/31",
+        "57.144.87.32/32",
         "57.144.89.32/32",
-        "57.145.2.128/32",
-        "57.145.21.32/32",
-        "57.145.3.150/32",
-        "57.145.3.32/31"
+        "57.145.21.32/32"
       ],
-      "removed": [
-        "2a03:2880:f322:120:face:b00c:0:167/128",
-        "2a03:2880:f323:120:face:b00c:0:167/128",
-        "2a03:2880:f354:120:face:b00c:0:167/128",
-        "2a03:2880:f366:121:face:b00c:0:7260/128",
-        "2a03:2880:f366:195:face:b00c:0:4619/128",
-        "2a03:2880:f366:196:face:b00c:0:69e0/128",
-        "2a03:2880:f366:1:face:b00c:0:25de/128",
-        "2a03:2880:f366:80:face:b00c:0:3/128",
-        "2a03:2880:f366:8d:face:b00c:0:2/128",
-        "2a03:2880:f367:120:face:b00c:0:167/128",
-        "2a03:2880:f37c:120:face:b00c:0:167/128",
-        "2a03:2880:f37e:120:face:b00c:0:167/128",
-        "2a03:2880:f37e:121:face:b00c:0:7260/128",
-        "2a03:2880:f37e:196:face:b00c:0:69e0/128",
-        "2a03:2880:f37e:80:face:b00c:0:3/128",
-        "2a03:2880:f37f:120:face:b00c:0:167/128",
-        "2a03:2880:f386:120:face:b00c:0:167/128",
-        "57.144.1.32/32",
-        "57.144.127.32/32",
-        "57.144.17.32/32",
-        "57.144.204.1/32",
-        "57.144.204.128/32",
-        "57.144.204.141/32",
-        "57.144.205.149/32",
-        "57.144.205.150/32",
-        "57.144.205.32/31",
-        "57.144.207.32/32",
-        "57.144.230.141/32",
-        "57.144.252.128/32",
-        "57.144.253.150/32",
-        "57.144.253.32/31",
-        "57.144.61.32/32",
-        "57.144.81.32/32",
-        "57.145.19.32/32",
-        "57.145.3.33/32"
-      ],
-      "added_count": 40,
-      "removed_count": 35
+      "added_count": 32,
+      "removed_count": 27
     },
     "telegram:official-cidr": {
       "baseline": true,
@@ -5392,20 +5417,20 @@
       "removed_count": 0
     }
   },
-  "compared_to": "2026-12-19T20:46:06.892019+00:00",
+  "compared_to": "2026-12-19T23:10:35.885144+00:00",
   "trend": {
     "runs": 7,
     "metrics": {
       "domains": {
-        "average": 4475.9,
-        "delta": 0
+        "average": 4478.9,
+        "delta": 8
       },
       "ipv4": {
-        "average": 1145.4,
+        "average": 1145.1,
         "delta": 0
       },
       "ipv6": {
-        "average": 791.6,
+        "average": 791.3,
         "delta": 0
       }
     }
