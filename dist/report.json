@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-25T00:21:24.418276+00:00",
+  "built_at": "2026-12-26T00:12:43.937833+00:00",
   "warnings": [
-    "У ITDog успешная сборка IP-подсетей №49456711806 завершилась 15.12.2026, 06:39 МСК (9 дней 20 ч 41 мин назад). Последняя попытка завершилась ошибкой. Сами списки проверяются отдельно."
+    "У ITDog успешная сборка IP-подсетей №49456711806 завершилась 15.12.2026, 06:39 МСК (10 дней 20 ч 33 мин назад). Последняя попытка завершилась ошибкой. Сами списки проверяются отдельно."
   ],
   "sources": {
     "itdog": 1181,
@@ -73,7 +73,7 @@
     "Meta:MetaCubeX": 125,
     "Meta:Loyalsoldier": 125,
     "WhatsApp:cdn-hosts": 2269,
-    "WhatsApp:cdn-dns": 1879,
+    "WhatsApp:cdn-dns": 1882,
     "telegram:official-cidr": 11,
     "custom-ip-cidrs.txt": 23,
     "ITDog:discord:scoped-udp": 2,
@@ -4343,18 +4343,18 @@
   "whatsapp_dns": {
     "hosts": 2269,
     "resolved_hosts": 1460,
-    "ips": 1882,
-    "ipv4": 1181,
-    "ipv6": 701,
+    "ips": 1885,
+    "ipv4": 1180,
+    "ipv6": 705,
     "resolver": "https://dns.google/resolve",
     "transport": "DoH",
     "failed_questions": 0,
     "questions": 4538,
     "fallback_answers": 0,
-    "checked_at": "2026-12-25T00:21:58.635345+00:00"
+    "checked_at": "2026-12-26T00:13:03.575020+00:00"
   },
   "discord_https": {
-    "checked_at": "2026-12-25T00:22:00.507167+00:00",
+    "checked_at": "2026-12-26T00:13:04.737849+00:00",
     "resolver": "https://dns.google/resolve",
     "transport": "DoH",
     "ips": 10,
@@ -4548,7 +4548,7 @@
         "2620:10b:b000::/44"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-25T00:21:37.656130+00:00"
+      "fetched_at": "2026-12-26T00:12:51.606232+00:00"
     },
     "32934": {
       "prefixes": [
@@ -4590,7 +4590,7 @@
         "2a03:2880::/32"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-25T00:21:38.204054+00:00"
+      "fetched_at": "2026-12-26T00:12:52.630090+00:00"
     },
     "44907": {
       "prefixes": [
@@ -4598,7 +4598,7 @@
         "2001:b28:f23c::/48"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-25T00:21:38.629467+00:00"
+      "fetched_at": "2026-12-26T00:12:54.252699+00:00"
     },
     "54115": {
       "prefixes": [
@@ -4607,7 +4607,7 @@
         "2620:10d:c090::/44"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-25T00:21:39.190373+00:00"
+      "fetched_at": "2026-12-26T00:12:56.142387+00:00"
     },
     "59930": {
       "prefixes": [
@@ -4616,7 +4616,7 @@
         "2001:b28:f23d::/48"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-25T00:21:39.518743+00:00"
+      "fetched_at": "2026-12-26T00:12:56.734848+00:00"
     },
     "62014": {
       "prefixes": [
@@ -4626,7 +4626,7 @@
         "2001:b28:f23f::/48"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-25T00:21:39.881829+00:00"
+      "fetched_at": "2026-12-26T00:12:57.015161+00:00"
     },
     "62041": {
       "prefixes": [
@@ -4638,7 +4638,7 @@
         "2001:67c:4e8::/48"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-25T00:21:40.240707+00:00"
+      "fetched_at": "2026-12-26T00:12:57.311070+00:00"
     },
     "63293": {
       "prefixes": [
@@ -4730,7 +4730,7 @@
         "2c0f:ef78:12::/48"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-25T00:21:41.550777+00:00"
+      "fetched_at": "2026-12-26T00:12:57.842118+00:00"
     },
     "211157": {
       "prefixes": [
@@ -4739,7 +4739,7 @@
         "2a0a:f280:203::/48"
       ],
       "source": "RIPEstat",
-      "fetched_at": "2026-12-25T00:21:44.150811+00:00"
+      "fetched_at": "2026-12-26T00:12:58.122407+00:00"
     }
   },
   "matchers": {
@@ -4751,16 +4751,14 @@
   "sha256": {
     "routing.json": "daaa7c0b8ca45cefac348d18f62bd6e833f5936f35dd4f740ff4a9c7f1cbc805",
     "routing.srs": "629efe5d40cb1be759cf342530117b5668796e11c8250825f977fdd438b36b31",
-    "routing.txt": "eda71d361fbc484b8160558e6ad9e3e14223d867916c768db6d21dc8ab1302f2"
+    "routing.txt": "a66e28d68d13a6a48dafd93d2ce77b4cd5b7914c503ad612d5c5dcf8575a9700"
   },
   "changes": {
     "domains": {
       "baseline": true,
-      "added": [
-        "domain_suffix:ai.dev"
-      ],
+      "added": [],
       "removed": [],
-      "added_count": 1,
+      "added_count": 0,
       "removed_count": 0
     },
     "scoped_udp": {
@@ -4823,63 +4821,17 @@
     },
     "v2fly:category-ai-!cn": {
       "baseline": true,
-      "added": [
-        "domain:aicode.googleapis.com",
-        "domain:aida.googleapis.com",
-        "domain:aisandbox-pa.googleapis.com",
-        "domain:alkalimakersuiteapplets.pa.clients.google.com",
-        "domain:alkalimakersuiteapplets.pa.clients6.google.com",
-        "domain:geller-pa.googleapis.com",
-        "domain:generativelanguage.googleapis.com",
-        "domain:labstailwind.pa.googleapis.com",
-        "domain:proactivebackend-pa.googleapis.com",
-        "domain:robinfrontend-pa.googleapis.com",
-        "domain_suffix:ai.dev",
-        "domain_suffix:ai.google.dev"
-      ],
-      "removed": [
-        "domain:ai.google.dev",
-        "domain_suffix:aicode.googleapis.com",
-        "domain_suffix:aida.googleapis.com",
-        "domain_suffix:aisandbox-pa.googleapis.com",
-        "domain_suffix:geller-pa.googleapis.com",
-        "domain_suffix:generativelanguage.googleapis.com",
-        "domain_suffix:labstailwind.pa.googleapis.com",
-        "domain_suffix:proactivebackend-pa.googleapis.com",
-        "domain_suffix:robinfrontend-pa.googleapis.com"
-      ],
-      "added_count": 12,
-      "removed_count": 9
+      "added": [],
+      "removed": [],
+      "added_count": 0,
+      "removed_count": 0
     },
     "v2fly:category-ai-chat-!cn": {
       "baseline": true,
-      "added": [
-        "domain:aicode.googleapis.com",
-        "domain:aida.googleapis.com",
-        "domain:aisandbox-pa.googleapis.com",
-        "domain:alkalimakersuiteapplets.pa.clients.google.com",
-        "domain:alkalimakersuiteapplets.pa.clients6.google.com",
-        "domain:geller-pa.googleapis.com",
-        "domain:generativelanguage.googleapis.com",
-        "domain:labstailwind.pa.googleapis.com",
-        "domain:proactivebackend-pa.googleapis.com",
-        "domain:robinfrontend-pa.googleapis.com",
-        "domain_suffix:ai.dev",
-        "domain_suffix:ai.google.dev"
-      ],
-      "removed": [
-        "domain:ai.google.dev",
-        "domain_suffix:aicode.googleapis.com",
-        "domain_suffix:aida.googleapis.com",
-        "domain_suffix:aisandbox-pa.googleapis.com",
-        "domain_suffix:geller-pa.googleapis.com",
-        "domain_suffix:generativelanguage.googleapis.com",
-        "domain_suffix:labstailwind.pa.googleapis.com",
-        "domain_suffix:proactivebackend-pa.googleapis.com",
-        "domain_suffix:robinfrontend-pa.googleapis.com"
-      ],
-      "added_count": 12,
-      "removed_count": 9
+      "added": [],
+      "removed": [],
+      "added_count": 0,
+      "removed_count": 0
     },
     "v2fly:category-ai-cn": {
       "baseline": true,
@@ -4925,93 +4877,24 @@
     },
     "v2fly:google": {
       "baseline": true,
-      "added": [
-        "domain:aicode.googleapis.com",
-        "domain:aida.googleapis.com",
-        "domain:aisandbox-pa.googleapis.com",
-        "domain:alkalimakersuiteapplets.pa.clients.google.com",
-        "domain:alkalimakersuiteapplets.pa.clients6.google.com",
-        "domain:geller-pa.googleapis.com",
-        "domain:generativelanguage.googleapis.com",
-        "domain:labstailwind.pa.googleapis.com",
-        "domain:proactivebackend-pa.googleapis.com",
-        "domain:robinfrontend-pa.googleapis.com",
-        "domain_suffix:ai.dev",
-        "domain_suffix:ai.google.dev"
-      ],
-      "removed": [
-        "domain:ai.google.dev",
-        "domain_suffix:aicode.googleapis.com",
-        "domain_suffix:aida.googleapis.com",
-        "domain_suffix:aisandbox-pa.googleapis.com",
-        "domain_suffix:geller-pa.googleapis.com",
-        "domain_suffix:generativelanguage.googleapis.com",
-        "domain_suffix:labstailwind.pa.googleapis.com",
-        "domain_suffix:proactivebackend-pa.googleapis.com",
-        "domain_suffix:robinfrontend-pa.googleapis.com"
-      ],
-      "added_count": 12,
-      "removed_count": 9
+      "added": [],
+      "removed": [],
+      "added_count": 0,
+      "removed_count": 0
     },
     "v2fly:google-deepmind": {
       "baseline": true,
-      "added": [
-        "domain:aicode.googleapis.com",
-        "domain:aida.googleapis.com",
-        "domain:aisandbox-pa.googleapis.com",
-        "domain:alkalimakersuiteapplets.pa.clients.google.com",
-        "domain:alkalimakersuiteapplets.pa.clients6.google.com",
-        "domain:geller-pa.googleapis.com",
-        "domain:generativelanguage.googleapis.com",
-        "domain:labstailwind.pa.googleapis.com",
-        "domain:proactivebackend-pa.googleapis.com",
-        "domain:robinfrontend-pa.googleapis.com",
-        "domain_suffix:ai.dev",
-        "domain_suffix:ai.google.dev"
-      ],
-      "removed": [
-        "domain:ai.google.dev",
-        "domain_suffix:aicode.googleapis.com",
-        "domain_suffix:aida.googleapis.com",
-        "domain_suffix:aisandbox-pa.googleapis.com",
-        "domain_suffix:geller-pa.googleapis.com",
-        "domain_suffix:generativelanguage.googleapis.com",
-        "domain_suffix:labstailwind.pa.googleapis.com",
-        "domain_suffix:proactivebackend-pa.googleapis.com",
-        "domain_suffix:robinfrontend-pa.googleapis.com"
-      ],
-      "added_count": 12,
-      "removed_count": 9
+      "added": [],
+      "removed": [],
+      "added_count": 0,
+      "removed_count": 0
     },
     "v2fly:google-gemini": {
       "baseline": true,
-      "added": [
-        "domain:aicode.googleapis.com",
-        "domain:aida.googleapis.com",
-        "domain:aisandbox-pa.googleapis.com",
-        "domain:alkalimakersuiteapplets.pa.clients.google.com",
-        "domain:alkalimakersuiteapplets.pa.clients6.google.com",
-        "domain:geller-pa.googleapis.com",
-        "domain:generativelanguage.googleapis.com",
-        "domain:labstailwind.pa.googleapis.com",
-        "domain:proactivebackend-pa.googleapis.com",
-        "domain:robinfrontend-pa.googleapis.com",
-        "domain_suffix:ai.dev",
-        "domain_suffix:ai.google.dev"
-      ],
-      "removed": [
-        "domain:ai.google.dev",
-        "domain_suffix:aicode.googleapis.com",
-        "domain_suffix:aida.googleapis.com",
-        "domain_suffix:aisandbox-pa.googleapis.com",
-        "domain_suffix:geller-pa.googleapis.com",
-        "domain_suffix:generativelanguage.googleapis.com",
-        "domain_suffix:labstailwind.pa.googleapis.com",
-        "domain_suffix:proactivebackend-pa.googleapis.com",
-        "domain_suffix:robinfrontend-pa.googleapis.com"
-      ],
-      "added_count": 12,
-      "removed_count": 9
+      "added": [],
+      "removed": [],
+      "added_count": 0,
+      "removed_count": 0
     },
     "v2fly:google-play": {
       "baseline": true,
@@ -5372,18 +5255,10 @@
     },
     "Meta:MetaCubeX": {
       "baseline": true,
-      "added": [
-        "2a03:2887:ff05::/48",
-        "2a03:2887:ff06::/47",
-        "2a03:2887:ff40::/46"
-      ],
-      "removed": [
-        "2a03:2887:ff04::/46",
-        "2a03:2887:ff41::/48",
-        "2a03:2887:ff42::/47"
-      ],
-      "added_count": 3,
-      "removed_count": 3
+      "added": [],
+      "removed": [],
+      "added_count": 0,
+      "removed_count": 0
     },
     "Meta:Loyalsoldier": {
       "baseline": true,
@@ -5402,14 +5277,50 @@
     "WhatsApp:cdn-dns": {
       "baseline": true,
       "added": [
+        "157.240.254.60/32",
+        "2a03:2880:f325:120:face:b00c:0:167/128",
+        "2a03:2880:f34d:120:face:b00c:0:167/128",
+        "2a03:2880:f366:120:face:b00c:0:167/128",
+        "2a03:2880:f367:120:face:b00c:0:167/128",
+        "2a03:2880:f374:120:face:b00c:0:167/128",
+        "2a03:2880:f381:120:face:b00c:0:167/128",
+        "2a03:2880:f381:121:face:b00c:0:7260/128",
+        "2a03:2880:f381:195:face:b00c:0:4619/128",
+        "2a03:2880:f381:196:face:b00c:0:69e0/128",
+        "2a03:2880:f381:1:face:b00c:0:25de/128",
+        "2a03:2880:f381:80:face:b00c:0:3/128",
+        "2a03:2880:f381:8d:face:b00c:0:2/128",
+        "2a03:2880:f389:120:face:b00c:0:167/128",
+        "2a03:2880:f392:121:face:b00c:0:7260/128",
+        "2a03:2880:f392:196:face:b00c:0:69e0/128",
+        "2a03:2880:f392:80:face:b00c:0:3/128",
+        "31.13.69.60/32",
+        "57.144.105.32/32",
+        "57.144.141.32/32",
+        "57.144.197.32/32",
+        "57.144.215.32/32",
+        "57.144.225.32/32",
+        "57.144.35.32/32",
+        "57.144.85.32/32",
+        "57.145.2.1/32",
+        "57.145.2.128/32",
+        "57.145.2.141/32",
+        "57.145.27.32/32",
+        "57.145.3.149/32",
+        "57.145.3.150/32",
+        "57.145.3.32/31",
+        "57.145.31.32/32",
+        "57.145.36.128/32",
+        "57.145.37.150/32",
+        "57.145.37.32/31"
+      ],
+      "removed": [
         "157.240.254.202/32",
         "157.240.254.60/31",
         "157.240.254.7/32",
         "2a03:2880:f082:108:face:b00c:0:3/128",
         "2a03:2880:f082:1ca:face:b00c:0:69e0/128",
-        "2a03:2880:f23b:c7:face:b00c:0:167/128",
         "2a03:2880:f275:1c6:face:b00c:0:7260/128",
-        "2a03:2880:f322:120:face:b00c:0:167/128",
         "2a03:2880:f32a:120:face:b00c:0:167/128",
         "2a03:2880:f36b:120:face:b00c:0:167/128",
         "2a03:2880:f38a:120:face:b00c:0:167/128",
@@ -5421,62 +5332,25 @@
         "2a03:2880:f38a:8d:face:b00c:0:2/128",
         "57.144.143.32/32",
         "57.144.155.32/32",
+        "57.144.169.32/32",
+        "57.144.199.32/32",
         "57.144.20.141/32",
         "57.144.205.33/32",
         "57.144.227.32/32",
-        "57.144.239.32/32",
         "57.144.61.32/32",
         "57.144.63.32/32",
-        "57.145.19.32/32",
+        "57.145.17.32/32",
         "57.145.20.1/32",
         "57.145.20.128/32",
         "57.145.20.141/32",
         "57.145.21.149/32",
         "57.145.21.150/32",
         "57.145.21.32/31",
-        "57.145.25.32/32",
-        "57.145.29.32/32"
+        "57.145.29.32/32",
+        "57.145.37.32/32"
       ],
-      "removed": [
-        "157.240.254.60/32",
-        "163.70.131.60/32",
-        "163.70.151.60/32",
-        "2a03:2880:f333:120:face:b00c:0:167/128",
-        "2a03:2880:f346:120:face:b00c:0:167/128",
-        "2a03:2880:f354:120:face:b00c:0:167/128",
-        "2a03:2880:f367:120:face:b00c:0:167/128",
-        "2a03:2880:f36c:120:face:b00c:0:167/128",
-        "2a03:2880:f36c:121:face:b00c:0:7260/128",
-        "2a03:2880:f36c:195:face:b00c:0:4619/128",
-        "2a03:2880:f36c:196:face:b00c:0:69e0/128",
-        "2a03:2880:f36c:1:face:b00c:0:25de/128",
-        "2a03:2880:f36c:80:face:b00c:0:3/128",
-        "2a03:2880:f36c:8d:face:b00c:0:2/128",
-        "2a03:2880:f37f:120:face:b00c:0:167/128",
-        "2a03:2880:f38c:121:face:b00c:0:7260/128",
-        "2a03:2880:f38c:196:face:b00c:0:69e0/128",
-        "2a03:2880:f38c:80:face:b00c:0:3/128",
-        "2a03:2880:f38f:120:face:b00c:0:167/128",
-        "57.144.159.32/32",
-        "57.144.205.32/32",
-        "57.144.207.32/32",
-        "57.144.215.32/32",
-        "57.144.216.1/32",
-        "57.144.216.128/32",
-        "57.144.216.141/32",
-        "57.144.217.149/32",
-        "57.144.217.150/32",
-        "57.144.217.32/31",
-        "57.144.35.32/32",
-        "57.144.85.32/32",
-        "57.145.24.128/32",
-        "57.145.25.150/32",
-        "57.145.25.32/31",
-        "57.145.27.32/32",
-        "57.145.31.32/32"
-      ],
-      "added_count": 34,
-      "removed_count": 36
+      "added_count": 36,
+      "removed_count": 33
     },
     "telegram:official-cidr": {
       "baseline": true,
@@ -5514,13 +5388,13 @@
       "removed_count": 0
     }
   },
-  "compared_to": "2026-12-24T00:29:59.382284+00:00",
+  "compared_to": "2026-12-25T00:21:24.418276+00:00",
   "trend": {
     "runs": 7,
     "metrics": {
       "domains": {
-        "average": 4489.9,
-        "delta": 1
+        "average": 4491.1,
+        "delta": 0
       },
       "ipv4": {
         "average": 1145.0,
