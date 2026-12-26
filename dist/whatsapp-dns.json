@@ -21,7 +21,7 @@
     "account-fallback.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.37.32"
+          "57.144.221.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -29,7 +29,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f392:120:face:b00c:0:167"
+          "2a03:2880:f36e:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -39,7 +39,7 @@
     "account.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -47,7 +47,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -57,7 +57,7 @@
     "acs-fallback.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.37.32"
+          "57.144.221.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -65,7 +65,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f392:120:face:b00c:0:167"
+          "2a03:2880:f36e:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -75,7 +75,7 @@
     "acs.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -83,7 +83,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -107,7 +107,7 @@
     "api-fallback.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.37.32"
+          "57.144.221.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -115,7 +115,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f392:120:face:b00c:0:167"
+          "2a03:2880:f36e:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -125,7 +125,7 @@
     "api.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -133,7 +133,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -157,7 +157,7 @@
     "b-fallback.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.37.32"
+          "57.144.221.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -165,7 +165,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f392:120:face:b00c:0:167"
+          "2a03:2880:f36e:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -193,7 +193,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 21281
+        "ttl": 21600
       },
       "AAAA": {
         "ips": [
@@ -201,13 +201,13 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 18163
+        "ttl": 21600
       }
     },
     "b.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -215,7 +215,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -267,7 +267,7 @@
     "blog-fallback.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.37.32"
+          "57.144.221.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -275,7 +275,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f392:120:face:b00c:0:167"
+          "2a03:2880:f36e:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -285,7 +285,7 @@
     "blog.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -293,7 +293,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -367,7 +367,7 @@
     "business.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.2.141"
+          "57.144.26.141"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -375,7 +375,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:8d:face:b00c:0:2"
+          "2a03:2880:f30b:8d:face:b00c:0:2"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -389,7 +389,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 21183
+        "ttl": 18718
       },
       "AAAA": {
         "ips": [
@@ -403,11 +403,11 @@
     "c.whatsapp.net": {
       "A": {
         "ips": [
-          "3.33.221.48"
+          "15.197.210.208"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1144
+        "ttl": 1287
       },
       "AAAA": {
         "ips": [],
@@ -419,7 +419,7 @@
     "c0.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.3.149"
+          "57.144.27.149"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -427,7 +427,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:195:face:b00c:0:4619"
+          "2a03:2880:f30b:195:face:b00c:0:4619"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -437,11 +437,11 @@
     "c3.whatsapp.net": {
       "A": {
         "ips": [
-          "3.33.252.61"
+          "15.197.206.217"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1800
+        "ttl": 625
       },
       "AAAA": {
         "ips": [],
@@ -453,7 +453,7 @@
     "call-fallback.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.37.32"
+          "57.144.221.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -461,7 +461,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f392:120:face:b00c:0:167"
+          "2a03:2880:f36e:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -471,7 +471,7 @@
     "call.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -479,7 +479,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -503,7 +503,7 @@
     "chat-fallback.cdn.whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.37.33"
+          "57.144.221.33"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -511,7 +511,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f392:121:face:b00c:0:7260"
+          "2a03:2880:f36e:121:face:b00c:0:7260"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -521,7 +521,7 @@
     "chat-fallback.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.37.32"
+          "57.144.221.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -529,7 +529,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f392:120:face:b00c:0:167"
+          "2a03:2880:f36e:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -539,7 +539,7 @@
     "chat.cdn.whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.3.33"
+          "57.144.27.33"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -547,7 +547,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:121:face:b00c:0:7260"
+          "2a03:2880:f30b:121:face:b00c:0:7260"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -557,7 +557,7 @@
     "chat.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -565,7 +565,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -579,7 +579,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 939
       },
       "AAAA": {
         "ips": [
@@ -607,7 +607,7 @@
     "crashlogs.whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -615,7 +615,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -681,7 +681,7 @@
     "dev-web-fallback.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.37.32"
+          "57.144.221.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -689,7 +689,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f392:120:face:b00c:0:167"
+          "2a03:2880:f36e:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -699,7 +699,7 @@
     "dev-web.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -707,7 +707,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -717,7 +717,7 @@
     "dit.whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -725,7 +725,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -741,7 +741,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 54
+        "ttl": 45
       },
       "AAAA": {
         "ips": [],
@@ -785,7 +785,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1068
+        "ttl": 1338
       },
       "AAAA": {
         "ips": [],
@@ -797,11 +797,11 @@
     "e10.whatsapp.net": {
       "A": {
         "ips": [
-          "3.33.252.61"
+          "3.33.221.48"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 368
+        "ttl": 1612
       },
       "AAAA": {
         "ips": [],
@@ -813,11 +813,11 @@
     "e11.whatsapp.net": {
       "A": {
         "ips": [
-          "15.197.210.208"
+          "3.33.221.48"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1415
+        "ttl": 927
       },
       "AAAA": {
         "ips": [],
@@ -829,11 +829,11 @@
     "e12.whatsapp.net": {
       "A": {
         "ips": [
-          "3.33.221.48"
+          "3.33.252.61"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 196
+        "ttl": 1259
       },
       "AAAA": {
         "ips": [],
@@ -845,11 +845,11 @@
     "e13.whatsapp.net": {
       "A": {
         "ips": [
-          "3.33.221.48"
+          "3.33.252.61"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1799
+        "ttl": 697
       },
       "AAAA": {
         "ips": [],
@@ -861,11 +861,11 @@
     "e14.whatsapp.net": {
       "A": {
         "ips": [
-          "3.33.252.61"
+          "15.197.210.208"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 674
+        "ttl": 189
       },
       "AAAA": {
         "ips": [],
@@ -877,11 +877,11 @@
     "e15.whatsapp.net": {
       "A": {
         "ips": [
-          "3.33.221.48"
+          "3.33.252.61"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1248
+        "ttl": 1160
       },
       "AAAA": {
         "ips": [],
@@ -893,11 +893,11 @@
     "e16.whatsapp.net": {
       "A": {
         "ips": [
-          "3.33.252.61"
+          "3.33.221.48"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1233
+        "ttl": 453
       },
       "AAAA": {
         "ips": [],
@@ -909,11 +909,11 @@
     "e2.whatsapp.net": {
       "A": {
         "ips": [
-          "3.33.221.48"
+          "15.197.206.217"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1001
+        "ttl": 1011
       },
       "AAAA": {
         "ips": [],
@@ -925,11 +925,11 @@
     "e3.whatsapp.net": {
       "A": {
         "ips": [
-          "15.197.206.217"
+          "15.197.210.208"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 45
+        "ttl": 692
       },
       "AAAA": {
         "ips": [],
@@ -941,11 +941,11 @@
     "e4.whatsapp.net": {
       "A": {
         "ips": [
-          "3.33.252.61"
+          "3.33.221.48"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 556
+        "ttl": 1393
       },
       "AAAA": {
         "ips": [],
@@ -957,11 +957,11 @@
     "e5.whatsapp.net": {
       "A": {
         "ips": [
-          "15.197.206.217"
+          "3.33.221.48"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 837
+        "ttl": 558
       },
       "AAAA": {
         "ips": [],
@@ -973,11 +973,11 @@
     "e6.whatsapp.net": {
       "A": {
         "ips": [
-          "15.197.210.208"
+          "15.197.206.217"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 811
+        "ttl": 963
       },
       "AAAA": {
         "ips": [],
@@ -1003,11 +1003,11 @@
     "e7.whatsapp.net": {
       "A": {
         "ips": [
-          "3.33.221.48"
+          "15.197.210.208"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 603
+        "ttl": 681
       },
       "AAAA": {
         "ips": [],
@@ -1019,11 +1019,11 @@
     "e8.whatsapp.net": {
       "A": {
         "ips": [
-          "3.33.221.48"
+          "15.197.206.217"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1396
+        "ttl": 258
       },
       "AAAA": {
         "ips": [],
@@ -1035,11 +1035,11 @@
     "e9.whatsapp.net": {
       "A": {
         "ips": [
-          "3.33.252.61"
+          "3.33.221.48"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1744
+        "ttl": 399
       },
       "AAAA": {
         "ips": [],
@@ -1083,7 +1083,7 @@
     "external.whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -1091,7 +1091,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -1101,7 +1101,7 @@
     "facebook.com": {
       "A": {
         "ips": [
-          "57.145.2.1"
+          "57.144.26.1"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -1109,7 +1109,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:1:face:b00c:0:25de"
+          "2a03:2880:f30b:1:face:b00c:0:25de"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -1203,7 +1203,7 @@
     "faq-fallback.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.37.32"
+          "57.144.221.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -1211,7 +1211,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f392:120:face:b00c:0:167"
+          "2a03:2880:f36e:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -1221,7 +1221,7 @@
     "faq.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -1229,7 +1229,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -1309,7 +1309,7 @@
     "fbcdn.net": {
       "A": {
         "ips": [
-          "57.145.2.1"
+          "57.144.26.1"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -1317,7 +1317,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:1:face:b00c:0:25de"
+          "2a03:2880:f30b:1:face:b00c:0:25de"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -1411,7 +1411,7 @@
     "fbsbx.com": {
       "A": {
         "ips": [
-          "57.145.2.1"
+          "57.144.26.1"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -1419,7 +1419,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:1:face:b00c:0:25de"
+          "2a03:2880:f30b:1:face:b00c:0:25de"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -1925,7 +1925,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 750
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [],
@@ -2283,7 +2283,7 @@
     "ftl-fallback.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.37.32"
+          "57.144.221.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -2291,7 +2291,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f392:120:face:b00c:0:167"
+          "2a03:2880:f36e:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -2301,7 +2301,7 @@
     "ftl.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -2309,7 +2309,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -2417,15 +2417,15 @@
     "g-fallback.whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.37.33"
+          "57.144.221.33"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 24
+        "ttl": 60
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f392:121:face:b00c:0:7260"
+          "2a03:2880:f36e:121:face:b00c:0:7260"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -2435,19 +2435,19 @@
     "g.whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.3.33"
+          "57.144.217.33"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 33
+        "ttl": 54
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:121:face:b00c:0:7260"
+          "2a03:2880:f30b:121:face:b00c:0:7260"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 51
+        "ttl": 60
       }
     },
     "gamma.whatsapp.com": {
@@ -2467,15 +2467,15 @@
     "graph.facebook.com": {
       "A": {
         "ips": [
-          "57.145.2.141"
+          "57.144.26.141"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 38
+        "ttl": 60
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:8d:face:b00c:0:2"
+          "2a03:2880:f30b:8d:face:b00c:0:2"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -2485,7 +2485,7 @@
     "graph.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -2493,7 +2493,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -2503,7 +2503,7 @@
     "graph.whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -2511,7 +2511,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -2521,7 +2521,7 @@
     "kaios-fallback.whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.37.32"
+          "57.144.221.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -2529,7 +2529,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f392:120:face:b00c:0:167"
+          "2a03:2880:f36e:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -2539,7 +2539,7 @@
     "lerecords-fallback.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.36.128"
+          "57.144.220.128"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -2547,7 +2547,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f392:80:face:b00c:0:3"
+          "2a03:2880:f36e:80:face:b00c:0:3"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -2557,7 +2557,7 @@
     "lerecords.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.2.128"
+          "57.144.26.128"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -2565,7 +2565,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:80:face:b00c:0:3"
+          "2a03:2880:f30b:80:face:b00c:0:3"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -2575,7 +2575,7 @@
     "lerequest-fallback.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.37.150"
+          "57.144.221.150"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -2583,7 +2583,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f392:196:face:b00c:0:69e0"
+          "2a03:2880:f36e:196:face:b00c:0:69e0"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -2593,7 +2593,7 @@
     "lerequest-lookaside-fallback.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.37.150"
+          "57.144.221.150"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -2601,7 +2601,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f392:196:face:b00c:0:69e0"
+          "2a03:2880:f36e:196:face:b00c:0:69e0"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -2611,7 +2611,7 @@
     "lerequest-lookaside.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.3.150"
+          "57.144.27.150"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -2619,7 +2619,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:196:face:b00c:0:69e0"
+          "2a03:2880:f30b:196:face:b00c:0:69e0"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -2629,7 +2629,7 @@
     "lerequest.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.3.150"
+          "57.144.27.150"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -2637,7 +2637,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:196:face:b00c:0:69e0"
+          "2a03:2880:f30b:196:face:b00c:0:69e0"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -2647,7 +2647,7 @@
     "lookaside.fbsbx.com": {
       "A": {
         "ips": [
-          "57.145.2.128"
+          "57.144.26.128"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -2655,7 +2655,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:80:face:b00c:0:3"
+          "2a03:2880:f30b:80:face:b00c:0:3"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -2683,7 +2683,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6820
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [
@@ -2729,7 +2729,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1514
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -2737,7 +2737,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3422
+        "ttl": 1468
       }
     },
     "media-amt2-1.cdn.whatsapp.net": {
@@ -2761,7 +2761,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2957
+        "ttl": 373
       },
       "AAAA": {
         "ips": [
@@ -2769,7 +2769,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3120
+        "ttl": 1890
       }
     },
     "media-atl3-3.cdn.whatsapp.net": {
@@ -2793,7 +2793,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1980
+        "ttl": 3078
       },
       "AAAA": {
         "ips": [
@@ -2801,7 +2801,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 669
+        "ttl": 3600
       }
     },
     "media-bkk.cdn.whatsapp.net": {
@@ -2843,7 +2843,7 @@
     "media-blr.cdn.whatsapp.net": {
       "A": {
         "ips": [
-          "57.144.53.32"
+          "57.144.169.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -2851,7 +2851,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f317:120:face:b00c:0:167"
+          "2a03:2880:f354:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -2865,7 +2865,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3220
+        "ttl": 3328
       },
       "AAAA": {
         "ips": [
@@ -2879,7 +2879,7 @@
     "media-bog.cdn.whatsapp.net": {
       "A": {
         "ips": [
-          "57.144.85.32"
+          "57.145.29.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -2887,7 +2887,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f38e:120:face:b00c:0:167"
+          "2a03:2880:f321:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -2929,7 +2929,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 283
       },
       "AAAA": {
         "ips": [
@@ -2947,7 +2947,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3355
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -2965,7 +2965,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2701
+        "ttl": 2259
       },
       "AAAA": {
         "ips": [
@@ -2973,7 +2973,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2919
+        "ttl": 2945
       }
     },
     "media-bsb.cdn.whatsapp.net": {
@@ -3009,7 +3009,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2879
       }
     },
     "media-ccu.cdn.whatsapp.net": {
@@ -3023,7 +3023,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f322:120:face:b00c:0:167"
+          "2a03:2880:f347:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -3033,15 +3033,15 @@
     "media-cdg.cdn.whatsapp.net": {
       "A": {
         "ips": [
-          "57.144.215.32"
+          "57.144.255.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3386
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f34d:120:face:b00c:0:167"
+          "2a03:2880:f37f:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -3069,7 +3069,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3503
+        "ttl": 3594
       },
       "AAAA": {
         "ips": [
@@ -3077,7 +3077,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2434
+        "ttl": 3600
       }
     },
     "media-cgk2-2.cdn.whatsapp.net": {
@@ -3087,7 +3087,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2618
+        "ttl": 2501
       },
       "AAAA": {
         "ips": [
@@ -3095,7 +3095,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3056
+        "ttl": 3600
       }
     },
     "media-del1-1.cdn.whatsapp.net": {
@@ -3133,7 +3133,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2491
       },
       "AAAA": {
         "ips": [
@@ -3141,7 +3141,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3374
+        "ttl": 3600
       }
     },
     "media-den4-1.cdn.whatsapp.net": {
@@ -3165,7 +3165,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3220
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -3183,7 +3183,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1899
+        "ttl": 1076
       },
       "AAAA": {
         "ips": [
@@ -3191,7 +3191,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1886
+        "ttl": 853
       }
     },
     "media-doh1-1.cdn.whatsapp.net": {
@@ -3201,7 +3201,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3457
+        "ttl": 2911
       },
       "AAAA": {
         "ips": [
@@ -3209,7 +3209,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2895
+        "ttl": 3600
       }
     },
     "media-dub4-1.cdn.whatsapp.net": {
@@ -3219,7 +3219,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3221
+        "ttl": 2567
       },
       "AAAA": {
         "ips": [
@@ -3237,7 +3237,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2662
+        "ttl": 2913
       },
       "AAAA": {
         "ips": [
@@ -3265,11 +3265,11 @@
     "media-eze.cdn.whatsapp.net": {
       "A": {
         "ips": [
-          "57.144.103.32"
+          "57.144.207.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3050
       },
       "AAAA": {
         "ips": [
@@ -3305,7 +3305,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3523
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -3313,7 +3313,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1339
+        "ttl": 3600
       }
     },
     "media-fml2-1.cdn.whatsapp.net": {
@@ -3337,7 +3337,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1346
+        "ttl": 519
       },
       "AAAA": {
         "ips": [
@@ -3355,7 +3355,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2542
+        "ttl": 2220
       },
       "AAAA": {
         "ips": [
@@ -3363,7 +3363,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2754
+        "ttl": 3600
       }
     },
     "media-for2-2.cdn.whatsapp.net": {
@@ -3373,7 +3373,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3316
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -3381,13 +3381,13 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2212
+        "ttl": 3600
       }
     },
     "media-fra.cdn.whatsapp.net": {
       "A": {
         "ips": [
-          "57.144.35.32"
+          "57.144.249.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -3395,7 +3395,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f277:1cd:face:b00c:0:167"
+          "2a03:2880:f333:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -3409,7 +3409,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2403
+        "ttl": 241
       },
       "AAAA": {
         "ips": [
@@ -3417,7 +3417,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1846
+        "ttl": 3017
       }
     },
     "media-frt3-1.cdn.whatsapp.net": {
@@ -3469,7 +3469,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1764
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -3477,7 +3477,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3522
+        "ttl": 3600
       }
     },
     "media-gig4-2.cdn.whatsapp.net": {
@@ -3487,7 +3487,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2381
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -3505,7 +3505,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 5619
       },
       "AAAA": {
         "ips": [
@@ -3519,7 +3519,7 @@
     "media-gru.cdn.whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.31.32"
+          "57.144.233.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -3541,7 +3541,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1873
+        "ttl": 2322
       },
       "AAAA": {
         "ips": [
@@ -3549,7 +3549,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1767
       }
     },
     "media-gru2-2.cdn.whatsapp.net": {
@@ -3567,7 +3567,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3276
+        "ttl": 3600
       }
     },
     "media-gua.cdn.whatsapp.net": {
@@ -3599,7 +3599,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f23b:c7:face:b00c:0:167"
+          "2a03:2880:f23b:1cf:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -3613,7 +3613,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2906
+        "ttl": 1016
       },
       "AAAA": {
         "ips": [
@@ -3621,7 +3621,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1956
+        "ttl": 3600
       }
     },
     "media-hel3-1.cdn.whatsapp.net": {
@@ -3631,7 +3631,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 910
+        "ttl": 2183
       },
       "AAAA": {
         "ips": [
@@ -3639,17 +3639,17 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3433
       }
     },
     "media-hkg.cdn.whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.13.32"
+          "57.144.65.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2964
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -3705,11 +3705,11 @@
     "media-iad.cdn.whatsapp.net": {
       "A": {
         "ips": [
-          "57.144.75.32"
+          "57.145.3.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2489
       },
       "AAAA": {
         "ips": [
@@ -3727,7 +3727,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1714
+        "ttl": 3470
       },
       "AAAA": {
         "ips": [
@@ -3735,7 +3735,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2225
+        "ttl": 828
       }
     },
     "media-iad3-2.cdn.whatsapp.net": {
@@ -3745,7 +3745,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2136
+        "ttl": 2086
       },
       "AAAA": {
         "ips": [
@@ -3753,7 +3753,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1515
+        "ttl": 3600
       }
     },
     "media-itm1-1.cdn.whatsapp.net": {
@@ -3763,7 +3763,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3239
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -3803,7 +3803,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2859
       }
     },
     "media-kul2-2.cdn.whatsapp.net": {
@@ -3813,7 +3813,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3520
       },
       "AAAA": {
         "ips": [
@@ -3821,7 +3821,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3051
       }
     },
     "media-lax3-1.cdn.whatsapp.net": {
@@ -3831,7 +3831,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2149
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -3839,7 +3839,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1373
+        "ttl": 1819
       }
     },
     "media-lax3-2.cdn.whatsapp.net": {
@@ -3849,7 +3849,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2446
+        "ttl": 573
       },
       "AAAA": {
         "ips": [
@@ -3857,7 +3857,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 694
+        "ttl": 3600
       }
     },
     "media-lcy1-1.cdn.whatsapp.net": {
@@ -3895,7 +3895,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 718
+        "ttl": 1436
       },
       "AAAA": {
         "ips": [
@@ -3903,7 +3903,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1733
+        "ttl": 280
       }
     },
     "media-lhr3-1.cdn.whatsapp.net": {
@@ -3983,7 +3983,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 615
       },
       "AAAA": {
         "ips": [
@@ -4001,7 +4001,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3286
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -4009,7 +4009,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3597
+        "ttl": 3600
       }
     },
     "media-maa2-2.cdn.whatsapp.net": {
@@ -4033,7 +4033,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2517
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -4041,7 +4041,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2114
+        "ttl": 3600
       }
     },
     "media-man2-1.cdn.whatsapp.net": {
@@ -4051,7 +4051,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3105
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -4059,7 +4059,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3105
+        "ttl": 3600
       }
     },
     "media-mba.cdn.whatsapp.net": {
@@ -4087,7 +4087,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2996
+        "ttl": 1211
       },
       "AAAA": {
         "ips": [
@@ -4095,7 +4095,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2135
+        "ttl": 2076
       }
     },
     "media-mct1-2.cdn.whatsapp.net": {
@@ -4105,7 +4105,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3523
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -4113,7 +4113,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3387
+        "ttl": 2395
       }
     },
     "media-mia3-1.cdn.whatsapp.net": {
@@ -4123,7 +4123,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2530
+        "ttl": 3392
       },
       "AAAA": {
         "ips": [
@@ -4131,7 +4131,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2547
+        "ttl": 70
       }
     },
     "media-mia3-2.cdn.whatsapp.net": {
@@ -4141,7 +4141,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1391
+        "ttl": 1223
       },
       "AAAA": {
         "ips": [
@@ -4149,7 +4149,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2578
+        "ttl": 3600
       }
     },
     "media-mnl1-2.cdn.whatsapp.net": {
@@ -4159,7 +4159,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2822
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -4167,7 +4167,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2597
+        "ttl": 3600
       }
     },
     "media-mnl3-2.cdn.whatsapp.net": {
@@ -4177,7 +4177,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3103
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -4195,7 +4195,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2252
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -4203,7 +4203,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3256
+        "ttl": 3250
       }
     },
     "media-msp1-1.cdn.whatsapp.net": {
@@ -4213,7 +4213,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 607
       },
       "AAAA": {
         "ips": [
@@ -4221,7 +4221,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1844
+        "ttl": 3600
       }
     },
     "media-muc.cdn.whatsapp.net": {
@@ -4249,7 +4249,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2863
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -4257,13 +4257,13 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3236
+        "ttl": 3600
       }
     },
     "media-ord.cdn.whatsapp.net": {
       "A": {
         "ips": [
-          "157.240.254.60"
+          "57.144.205.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -4285,7 +4285,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2848
+        "ttl": 987
       },
       "AAAA": {
         "ips": [
@@ -4293,7 +4293,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3269
+        "ttl": 2424
       }
     },
     "media-ort.cdn.whatsapp.net": {
@@ -4363,7 +4363,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3592
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -4399,7 +4399,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3118
+        "ttl": 2605
       },
       "AAAA": {
         "ips": [
@@ -4407,7 +4407,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3457
+        "ttl": 1732
       }
     },
     "media-qro1-2.cdn.whatsapp.net": {
@@ -4417,7 +4417,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2975
+        "ttl": 2183
       },
       "AAAA": {
         "ips": [
@@ -4425,7 +4425,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2656
       }
     },
     "media-restricted.fstn1-1.fna.whatsapp.net": {
@@ -4449,7 +4449,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1655
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -4481,7 +4481,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1652
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -4499,7 +4499,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2051
+        "ttl": 19
       },
       "AAAA": {
         "ips": [
@@ -4507,7 +4507,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1976
+        "ttl": 3600
       }
     },
     "media-sjc3-1.cdn.whatsapp.net": {
@@ -4517,7 +4517,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1773
+        "ttl": 1836
       },
       "AAAA": {
         "ips": [
@@ -4525,7 +4525,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3271
+        "ttl": 291
       }
     },
     "media-sof1-1.cdn.whatsapp.net": {
@@ -4623,15 +4623,15 @@
     "media-tpe.cdn.whatsapp.net": {
       "A": {
         "ips": [
-          "57.144.93.32"
+          "31.13.87.51"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2132
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f325:120:face:b00c:0:167"
+          "2a03:2880:f217:c5:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -4663,7 +4663,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2440
+        "ttl": 2046
       },
       "AAAA": {
         "ips": [
@@ -4671,7 +4671,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3162
+        "ttl": 1609
       }
     },
     "media-waw1-1.cdn.whatsapp.net": {
@@ -4695,7 +4695,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2427
+        "ttl": 1337
       },
       "AAAA": {
         "ips": [
@@ -4703,7 +4703,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2664
+        "ttl": 2653
       }
     },
     "media-waw2-2.cdn.whatsapp.net": {
@@ -4713,7 +4713,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2922
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -4745,7 +4745,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2682
+        "ttl": 1863
       },
       "AAAA": {
         "ips": [
@@ -4753,7 +4753,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1506
+        "ttl": 261
       }
     },
     "media.faal1-1.fna.whatsapp.net": {
@@ -4819,7 +4819,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3337
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -4837,7 +4837,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3112
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -4869,7 +4869,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2237
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -4887,7 +4887,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3599
+        "ttl": 165
       },
       "AAAA": {
         "ips": [
@@ -4895,7 +4895,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3199
+        "ttl": 3600
       }
     },
     "media.facc2-1.fna.whatsapp.net": {
@@ -4993,7 +4993,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1922
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -5001,7 +5001,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3231
+        "ttl": 3600
       }
     },
     "media.fadb3-1.fna.whatsapp.net": {
@@ -5011,7 +5011,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2380
       },
       "AAAA": {
         "ips": [
@@ -5029,7 +5029,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 660
       },
       "AAAA": {
         "ips": [
@@ -5047,7 +5047,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3227
+        "ttl": 1944
       },
       "AAAA": {
         "ips": [],
@@ -5117,7 +5117,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1269
       },
       "AAAA": {
         "ips": [
@@ -5125,7 +5125,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2343
       }
     },
     "media.fads1-1.fna.whatsapp.net": {
@@ -5195,7 +5195,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2931
       },
       "AAAA": {
         "ips": [
@@ -5213,7 +5213,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2964
       },
       "AAAA": {
         "ips": [
@@ -5231,7 +5231,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3515
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -5267,7 +5267,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3190
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -5275,7 +5275,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2971
+        "ttl": 3600
       }
     },
     "media.faju7-1.fna.whatsapp.net": {
@@ -5285,7 +5285,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3077
       },
       "AAAA": {
         "ips": [
@@ -5345,7 +5345,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1159
       },
       "AAAA": {
         "ips": [
@@ -5387,7 +5387,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3231
+        "ttl": 2032
       }
     },
     "media.fala4-1.fna.whatsapp.net": {
@@ -5443,7 +5443,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3240
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -5525,7 +5525,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3017
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -5559,7 +5559,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 384
       },
       "AAAA": {
         "ips": [
@@ -5613,7 +5613,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3573
+        "ttl": 947
       },
       "AAAA": {
         "ips": [
@@ -5631,7 +5631,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3577
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -5639,7 +5639,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2068
+        "ttl": 3600
       }
     },
     "media.faru3-1.fna.whatsapp.net": {
@@ -5681,7 +5681,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2177
       },
       "AAAA": {
         "ips": [
@@ -5699,7 +5699,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3091
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -5731,7 +5731,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1438
       },
       "AAAA": {
         "ips": [
@@ -5767,7 +5767,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2683
       },
       "AAAA": {
         "ips": [
@@ -5793,7 +5793,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1731
+        "ttl": 3600
       }
     },
     "media.fath1-1.fna.whatsapp.net": {
@@ -5853,7 +5853,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3398
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -5861,7 +5861,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3398
+        "ttl": 3060
       }
     },
     "media.faua1-1.fna.whatsapp.net": {
@@ -6009,7 +6009,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2674
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [],
@@ -6053,7 +6053,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2493
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -6087,7 +6087,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1063
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -6095,7 +6095,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2145
+        "ttl": 3365
       }
     },
     "media.fbda2-1.fna.whatsapp.net": {
@@ -6105,7 +6105,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 645
       },
       "AAAA": {
         "ips": [],
@@ -6121,7 +6121,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3328
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -6139,7 +6139,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 877
       },
       "AAAA": {
         "ips": [
@@ -6157,7 +6157,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1210
       },
       "AAAA": {
         "ips": [
@@ -6257,7 +6257,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2901
       },
       "AAAA": {
         "ips": [
@@ -6321,7 +6321,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3353
+        "ttl": 2284
       },
       "AAAA": {
         "ips": [
@@ -6353,7 +6353,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2405
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -6361,7 +6361,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1532
+        "ttl": 476
       }
     },
     "media.fbel4-1.fna.whatsapp.net": {
@@ -6385,7 +6385,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3022
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -6393,7 +6393,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3022
+        "ttl": 3600
       }
     },
     "media.fbey11-1.fna.whatsapp.net": {
@@ -6403,7 +6403,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1725
+        "ttl": 2665
       },
       "AAAA": {
         "ips": [
@@ -6411,7 +6411,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1066
+        "ttl": 3600
       }
     },
     "media.fbey14-1.fna.whatsapp.net": {
@@ -6421,7 +6421,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1345
       },
       "AAAA": {
         "ips": [
@@ -6429,7 +6429,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1345
       }
     },
     "media.fbey17-1.fna.whatsapp.net": {
@@ -6447,7 +6447,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2372
       }
     },
     "media.fbey4-1.fna.whatsapp.net": {
@@ -6499,7 +6499,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1180
       },
       "AAAA": {
         "ips": [],
@@ -6523,7 +6523,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 992
+        "ttl": 3600
       }
     },
     "media.fbgf1-1.fna.whatsapp.net": {
@@ -6549,7 +6549,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1928
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -6691,7 +6691,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2366
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -6723,7 +6723,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2902
       },
       "AAAA": {
         "ips": [
@@ -6731,7 +6731,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3434
+        "ttl": 2902
       }
     },
     "media.fbhz5-1.fna.whatsapp.net": {
@@ -6741,7 +6741,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3328
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -6759,7 +6759,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3404
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [],
@@ -6789,7 +6789,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 328
       },
       "AAAA": {
         "ips": [],
@@ -6835,7 +6835,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3435
+        "ttl": 3429
       },
       "AAAA": {
         "ips": [
@@ -6843,7 +6843,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2998
       }
     },
     "media.fbkk1-4.fna.whatsapp.net": {
@@ -6885,7 +6885,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3273
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -6921,7 +6921,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1540
       },
       "AAAA": {
         "ips": [
@@ -6965,7 +6965,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2776
       }
     },
     "media.fbkk4-1.fna.whatsapp.net": {
@@ -6975,7 +6975,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1771
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -6983,7 +6983,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1544
       }
     },
     "media.fbkk4-2.fna.whatsapp.net": {
@@ -6993,7 +6993,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1611
       },
       "AAAA": {
         "ips": [
@@ -7001,7 +7001,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2787
+        "ttl": 3600
       }
     },
     "media.fbkk4-3.fna.whatsapp.net": {
@@ -7011,7 +7011,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 689
       },
       "AAAA": {
         "ips": [
@@ -7047,7 +7047,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3244
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -7065,7 +7065,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3233
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -7073,7 +7073,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3223
+        "ttl": 3600
       }
     },
     "media.fbkk6-1.fna.whatsapp.net": {
@@ -7099,7 +7099,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2955
+        "ttl": 1169
       },
       "AAAA": {
         "ips": [
@@ -7205,7 +7205,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2768
       },
       "AAAA": {
         "ips": [
@@ -7255,7 +7255,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2597
       },
       "AAAA": {
         "ips": [
@@ -7305,7 +7305,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2101
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -7313,7 +7313,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2527
+        "ttl": 3600
       }
     },
     "media.fbog15-1.fna.whatsapp.net": {
@@ -7385,7 +7385,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3087
       },
       "AAAA": {
         "ips": [
@@ -7393,7 +7393,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2924
+        "ttl": 3600
       }
     },
     "media.fbog9-1.fna.whatsapp.net": {
@@ -7411,7 +7411,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 360
       }
     },
     "media.fboi1-1.fna.whatsapp.net": {
@@ -7421,7 +7421,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3298
+        "ttl": 1785
       },
       "AAAA": {
         "ips": [],
@@ -7467,7 +7467,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3336
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -7475,7 +7475,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3336
+        "ttl": 3600
       }
     },
     "media.fbom3-1.fna.whatsapp.net": {
@@ -7485,7 +7485,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1959
       },
       "AAAA": {
         "ips": [
@@ -7549,7 +7549,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3081
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -7557,7 +7557,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2497
+        "ttl": 3600
       }
     },
     "media.fbsb6-1.fna.whatsapp.net": {
@@ -7567,7 +7567,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3445
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -7645,7 +7645,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3583
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -7821,7 +7821,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2679
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -7829,7 +7829,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2566
+        "ttl": 3600
       }
     },
     "media.fcag1-1.fna.whatsapp.net": {
@@ -7839,7 +7839,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3388
       },
       "AAAA": {
         "ips": [
@@ -7931,7 +7931,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1818
       },
       "AAAA": {
         "ips": [
@@ -7963,7 +7963,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 360
       },
       "AAAA": {
         "ips": [
@@ -8063,7 +8063,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 880
       },
       "AAAA": {
         "ips": [
@@ -8071,7 +8071,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1434
+        "ttl": 3600
       }
     },
     "media.fcfb2-1.fna.whatsapp.net": {
@@ -8089,7 +8089,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2657
+        "ttl": 3600
       }
     },
     "media.fcfc4-1.fna.whatsapp.net": {
@@ -8141,7 +8141,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1786
+        "ttl": 2889
       },
       "AAAA": {
         "ips": [
@@ -8149,7 +8149,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 865
+        "ttl": 3600
       }
     },
     "media.fcgh15-1.fna.whatsapp.net": {
@@ -8167,7 +8167,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2165
+        "ttl": 3600
       }
     },
     "media.fcgh22-1.fna.whatsapp.net": {
@@ -8177,7 +8177,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2920
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -8231,7 +8231,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3439
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -8239,7 +8239,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2488
+        "ttl": 3600
       }
     },
     "media.fcgh9-1.fna.whatsapp.net": {
@@ -8249,7 +8249,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2294
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -8303,7 +8303,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3531
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -8311,7 +8311,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1260
       }
     },
     "media.fcgk15-1.fna.whatsapp.net": {
@@ -8431,7 +8431,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3119
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -8457,7 +8457,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3065
+        "ttl": 3600
       }
     },
     "media.fcgp4-1.fna.whatsapp.net": {
@@ -8467,7 +8467,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 406
       },
       "AAAA": {
         "ips": [
@@ -8605,7 +8605,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3331
       },
       "AAAA": {
         "ips": [],
@@ -8699,7 +8699,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3221
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [],
@@ -8765,7 +8765,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2829
+        "ttl": 3600
       }
     },
     "media.fcmb8-1.fna.whatsapp.net": {
@@ -8825,7 +8825,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3583
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -8843,7 +8843,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2928
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -8851,7 +8851,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 227
+        "ttl": 3600
       }
     },
     "media.fcnq2-2.fna.whatsapp.net": {
@@ -8861,7 +8861,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3524
       },
       "AAAA": {
         "ips": [
@@ -8879,7 +8879,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3051
       },
       "AAAA": {
         "ips": [
@@ -8887,7 +8887,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3543
+        "ttl": 3051
       }
     },
     "media.fcok1-1.fna.whatsapp.net": {
@@ -8915,7 +8915,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2225
       },
       "AAAA": {
         "ips": [],
@@ -8949,7 +8949,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3185
+        "ttl": 2502
       },
       "AAAA": {
         "ips": [
@@ -8981,7 +8981,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3361
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -8999,7 +8999,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3096
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -9035,7 +9035,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2642
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -9053,7 +9053,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3428
       },
       "AAAA": {
         "ips": [
@@ -9155,7 +9155,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3032
       }
     },
     "media.fcpv7-1.fna.whatsapp.net": {
@@ -9165,7 +9165,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1425
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -9173,7 +9173,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2392
+        "ttl": 3600
       }
     },
     "media.fcra1-1.fna.whatsapp.net": {
@@ -9227,7 +9227,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2032
       }
     },
     "media.fcue1-1.fna.whatsapp.net": {
@@ -9237,7 +9237,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1694
+        "ttl": 2412
       },
       "AAAA": {
         "ips": [
@@ -9245,7 +9245,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2930
+        "ttl": 3600
       }
     },
     "media.fcue3-1.fna.whatsapp.net": {
@@ -9301,7 +9301,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2933
+        "ttl": 1284
       },
       "AAAA": {
         "ips": [
@@ -9309,7 +9309,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2934
+        "ttl": 3600
       }
     },
     "media.fcxo1-1.fna.whatsapp.net": {
@@ -9365,7 +9365,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3129
       },
       "AAAA": {
         "ips": [
@@ -9399,7 +9399,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3103
+        "ttl": 1058
       },
       "AAAA": {
         "ips": [
@@ -9485,7 +9485,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2452
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -9531,7 +9531,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2190
       },
       "AAAA": {
         "ips": [],
@@ -9579,7 +9579,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2746
+        "ttl": 3567
       },
       "AAAA": {
         "ips": [
@@ -9587,7 +9587,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2335
+        "ttl": 3600
       }
     },
     "media.fdel12-1.fna.whatsapp.net": {
@@ -9647,7 +9647,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2920
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -9665,7 +9665,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2051
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -9673,7 +9673,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2162
+        "ttl": 3600
       }
     },
     "media.fdel4-1.fna.whatsapp.net": {
@@ -9771,7 +9771,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2232
+        "ttl": 1480
       },
       "AAAA": {
         "ips": [
@@ -9901,7 +9901,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2427
       },
       "AAAA": {
         "ips": [
@@ -10007,7 +10007,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2919
       },
       "AAAA": {
         "ips": [
@@ -10015,7 +10015,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1433
+        "ttl": 3600
       }
     },
     "media.fdps4-1.fna.whatsapp.net": {
@@ -10043,7 +10043,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3497
       },
       "AAAA": {
         "ips": [
@@ -10051,7 +10051,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2468
+        "ttl": 3600
       }
     },
     "media.fdti1-1.fna.whatsapp.net": {
@@ -10061,7 +10061,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2075
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -10079,7 +10079,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3036
+        "ttl": 2823
       },
       "AAAA": {
         "ips": [
@@ -10385,7 +10385,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3360
+        "ttl": 54
       },
       "AAAA": {
         "ips": [
@@ -10393,7 +10393,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3192
       }
     },
     "media.feoh2-1.fna.whatsapp.net": {
@@ -10403,7 +10403,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2823
       },
       "AAAA": {
         "ips": [
@@ -10411,7 +10411,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2666
+        "ttl": 2935
       }
     },
     "media.feoh3-1.fna.whatsapp.net": {
@@ -10421,7 +10421,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1630
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -10429,7 +10429,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3518
+        "ttl": 3600
       }
     },
     "media.feoh4-2.fna.whatsapp.net": {
@@ -10507,7 +10507,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3400
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -10525,7 +10525,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1789
       },
       "AAAA": {
         "ips": [
@@ -10543,7 +10543,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2190
       },
       "AAAA": {
         "ips": [
@@ -10551,7 +10551,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2190
       }
     },
     "media.fevn1-1.fna.whatsapp.net": {
@@ -10561,7 +10561,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3232
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -10569,7 +10569,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1527
+        "ttl": 3600
       }
     },
     "media.fevn1-2.fna.whatsapp.net": {
@@ -10587,7 +10587,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2631
+        "ttl": 3600
       }
     },
     "media.fevn1-4.fna.whatsapp.net": {
@@ -10657,7 +10657,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3141
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -10699,7 +10699,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 192
       }
     },
     "media.ffco2-1.fna.whatsapp.net": {
@@ -10709,7 +10709,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1691
       },
       "AAAA": {
         "ips": [
@@ -10735,7 +10735,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1144
+        "ttl": 3600
       }
     },
     "media.ffec2-1.fna.whatsapp.net": {
@@ -10763,7 +10763,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2758
+        "ttl": 2440
       },
       "AAAA": {
         "ips": [
@@ -10771,7 +10771,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2956
+        "ttl": 3600
       }
     },
     "media.ffjr1-2.fna.whatsapp.net": {
@@ -10799,7 +10799,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3389
+        "ttl": 460
       },
       "AAAA": {
         "ips": [
@@ -10807,7 +10807,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3578
+        "ttl": 3600
       }
     },
     "media.ffln1-1.fna.whatsapp.net": {
@@ -10817,7 +10817,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3006
+        "ttl": 2098
       },
       "AAAA": {
         "ips": [
@@ -10853,7 +10853,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3289
+        "ttl": 2332
       },
       "AAAA": {
         "ips": [
@@ -10889,7 +10889,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 782
       },
       "AAAA": {
         "ips": [
@@ -10921,7 +10921,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2337
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -10939,7 +10939,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2939
       },
       "AAAA": {
         "ips": [
@@ -10947,7 +10947,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2939
       }
     },
     "media.ffor29-1.fna.whatsapp.net": {
@@ -11067,7 +11067,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2872
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -11085,7 +11085,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2183
       },
       "AAAA": {
         "ips": [
@@ -11135,7 +11135,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3036
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -11253,7 +11253,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2817
       },
       "AAAA": {
         "ips": [
@@ -11279,7 +11279,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2433
       }
     },
     "media.fgel4-1.fna.whatsapp.net": {
@@ -11297,7 +11297,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2560
+        "ttl": 3600
       }
     },
     "media.fgib1-1.fna.whatsapp.net": {
@@ -11307,7 +11307,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 217
       },
       "AAAA": {
         "ips": [],
@@ -11355,7 +11355,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2861
       },
       "AAAA": {
         "ips": [
@@ -11363,7 +11363,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2767
+        "ttl": 3600
       }
     },
     "media.fgla1-1.fna.whatsapp.net": {
@@ -11419,7 +11419,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2624
       },
       "AAAA": {
         "ips": [
@@ -11427,7 +11427,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3525
       }
     },
     "media.fgoa1-1.fna.whatsapp.net": {
@@ -11493,7 +11493,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2825
       }
     },
     "media.fgru8-1.fna.whatsapp.net": {
@@ -11511,7 +11511,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2402
+        "ttl": 3600
       }
     },
     "media.fgru9-1.fna.whatsapp.net": {
@@ -11521,7 +11521,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1757
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -11539,7 +11539,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2719
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -11547,7 +11547,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2312
+        "ttl": 3600
       }
     },
     "media.fgua2-1.fna.whatsapp.net": {
@@ -11603,7 +11603,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3474
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -11637,7 +11637,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3179
       },
       "AAAA": {
         "ips": [
@@ -11673,7 +11673,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2779
       },
       "AAAA": {
         "ips": [
@@ -11737,7 +11737,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1571
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -11745,7 +11745,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 877
+        "ttl": 3600
       }
     },
     "media.fgye10-2.fna.whatsapp.net": {
@@ -11755,7 +11755,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2353
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -11809,7 +11809,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3395
       },
       "AAAA": {
         "ips": [
@@ -11827,7 +11827,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2517
       },
       "AAAA": {
         "ips": [
@@ -11845,7 +11845,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2182
       },
       "AAAA": {
         "ips": [
@@ -11853,7 +11853,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1861
+        "ttl": 3600
       }
     },
     "media.fgyn8-1.fna.whatsapp.net": {
@@ -12049,7 +12049,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1816
+        "ttl": 3600
       }
     },
     "media.fhan5-6.fna.whatsapp.net": {
@@ -12085,7 +12085,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3074
       }
     },
     "media.fhea1-1.fna.whatsapp.net": {
@@ -12095,7 +12095,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3293
       },
       "AAAA": {
         "ips": [],
@@ -12161,7 +12161,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1731
+        "ttl": 3600
       }
     },
     "media.fhex2-1.fna.whatsapp.net": {
@@ -12187,7 +12187,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1370
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [],
@@ -12217,7 +12217,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2943
       },
       "AAAA": {
         "ips": [],
@@ -12233,7 +12233,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1206
       },
       "AAAA": {
         "ips": [],
@@ -12263,7 +12263,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3142
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -12317,7 +12317,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3221
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -12335,7 +12335,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1505
+        "ttl": 2057
       },
       "AAAA": {
         "ips": [],
@@ -12513,7 +12513,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2093
+        "ttl": 197
       },
       "AAAA": {
         "ips": [
@@ -12545,7 +12545,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3488
+        "ttl": 2925
       },
       "AAAA": {
         "ips": [],
@@ -12639,7 +12639,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1688
+        "ttl": 137
       },
       "AAAA": {
         "ips": [
@@ -12647,7 +12647,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1626
+        "ttl": 3600
       }
     },
     "media.fiom1-1.fna.whatsapp.net": {
@@ -12753,7 +12753,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2791
+        "ttl": 3355
       },
       "AAAA": {
         "ips": [
@@ -12797,7 +12797,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2877
       }
     },
     "media.fist6-1.fna.whatsapp.net": {
@@ -12807,7 +12807,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2720
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -12931,7 +12931,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1879
       },
       "AAAA": {
         "ips": [
@@ -12999,7 +12999,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1130
       },
       "AAAA": {
         "ips": [
@@ -13035,7 +13035,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2184
       },
       "AAAA": {
         "ips": [
@@ -13053,7 +13053,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3373
       },
       "AAAA": {
         "ips": [
@@ -13121,7 +13121,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2738
+        "ttl": 2830
       },
       "AAAA": {
         "ips": [
@@ -13129,7 +13129,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2296
+        "ttl": 3600
       }
     },
     "media.fjog1-1.fna.whatsapp.net": {
@@ -13139,7 +13139,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3221
+        "ttl": 3172
       },
       "AAAA": {
         "ips": [
@@ -13147,7 +13147,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3584
+        "ttl": 3600
       }
     },
     "media.fjog2-1.fna.whatsapp.net": {
@@ -13157,7 +13157,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3159
       },
       "AAAA": {
         "ips": [
@@ -13217,7 +13217,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3380
       },
       "AAAA": {
         "ips": [
@@ -13375,7 +13375,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3481
+        "ttl": 1955
       },
       "AAAA": {
         "ips": [],
@@ -13391,7 +13391,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3239
+        "ttl": 3037
       },
       "AAAA": {
         "ips": [
@@ -13399,7 +13399,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3566
+        "ttl": 3600
       }
     },
     "media.fkhi13-1.fna.whatsapp.net": {
@@ -13459,7 +13459,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3360
       },
       "AAAA": {
         "ips": [
@@ -13467,7 +13467,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2567
+        "ttl": 3360
       }
     },
     "media.fkik5-1.fna.whatsapp.net": {
@@ -13491,7 +13491,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3484
       },
       "AAAA": {
         "ips": [],
@@ -13653,7 +13653,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2245
       },
       "AAAA": {
         "ips": [
@@ -13721,7 +13721,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1600
       },
       "AAAA": {
         "ips": [
@@ -13753,7 +13753,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1717
       },
       "AAAA": {
         "ips": [
@@ -13785,7 +13785,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2899
       },
       "AAAA": {
         "ips": [
@@ -13803,7 +13803,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2543
       },
       "AAAA": {
         "ips": [
@@ -13811,7 +13811,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3526
+        "ttl": 3600
       }
     },
     "media.fkul19-2.fna.whatsapp.net": {
@@ -13821,7 +13821,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2802
       },
       "AAAA": {
         "ips": [
@@ -13899,7 +13899,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2203
       },
       "AAAA": {
         "ips": [
@@ -14011,7 +14011,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1288
       },
       "AAAA": {
         "ips": [],
@@ -14035,7 +14035,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3046
+        "ttl": 3600
       }
     },
     "media.flad3-1.fna.whatsapp.net": {
@@ -14225,7 +14225,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1395
       },
       "AAAA": {
         "ips": [
@@ -14261,7 +14261,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2514
       },
       "AAAA": {
         "ips": [
@@ -14279,7 +14279,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2694
       },
       "AAAA": {
         "ips": [
@@ -14287,7 +14287,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3131
       }
     },
     "media.flhe10-1.fna.whatsapp.net": {
@@ -14297,7 +14297,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3060
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -14305,7 +14305,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2367
       }
     },
     "media.flhe11-1.fna.whatsapp.net": {
@@ -14421,7 +14421,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2927
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -14439,7 +14439,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3335
       },
       "AAAA": {
         "ips": [
@@ -14507,7 +14507,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2727
       },
       "AAAA": {
         "ips": [
@@ -14543,7 +14543,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2527
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -14589,7 +14589,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2923
+        "ttl": 2756
       },
       "AAAA": {
         "ips": [],
@@ -14605,7 +14605,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3183
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [],
@@ -14765,7 +14765,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 797
       },
       "AAAA": {
         "ips": [
@@ -14801,7 +14801,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2801
       },
       "AAAA": {
         "ips": [
@@ -14809,7 +14809,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3188
       }
     },
     "media.fmaa3-1.fna.whatsapp.net": {
@@ -14851,7 +14851,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1384
       },
       "AAAA": {
         "ips": [],
@@ -14897,7 +14897,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1002
       },
       "AAAA": {
         "ips": [],
@@ -15025,7 +15025,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2325
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -15235,7 +15235,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2271
+        "ttl": 3337
       },
       "AAAA": {
         "ips": [
@@ -15253,7 +15253,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1751
       },
       "AAAA": {
         "ips": [
@@ -15367,7 +15367,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1285
       },
       "AAAA": {
         "ips": [
@@ -15403,7 +15403,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2168
       },
       "AAAA": {
         "ips": [
@@ -15421,7 +15421,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2889
       },
       "AAAA": {
         "ips": [],
@@ -15451,7 +15451,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3435
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -15459,7 +15459,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2330
+        "ttl": 1464
       }
     },
     "media.fmii4-1.fna.whatsapp.net": {
@@ -15469,7 +15469,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3232
+        "ttl": 1623
       },
       "AAAA": {
         "ips": [
@@ -15559,7 +15559,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2963
       },
       "AAAA": {
         "ips": [
@@ -15593,7 +15593,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3184
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -15619,7 +15619,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2814
+        "ttl": 3600
       }
     },
     "media.fmlm1-1.fna.whatsapp.net": {
@@ -15629,7 +15629,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3511
       },
       "AAAA": {
         "ips": [
@@ -15647,7 +15647,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3344
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -15655,7 +15655,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2357
+        "ttl": 3600
       }
     },
     "media.fmnl14-1.fna.whatsapp.net": {
@@ -15683,7 +15683,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 742
       },
       "AAAA": {
         "ips": [
@@ -15719,7 +15719,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3472
       },
       "AAAA": {
         "ips": [
@@ -15755,7 +15755,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3513
       },
       "AAAA": {
         "ips": [
@@ -15773,7 +15773,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1836
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -15791,7 +15791,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3582
       },
       "AAAA": {
         "ips": [],
@@ -15941,7 +15941,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3229
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -15967,7 +15967,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3021
+        "ttl": 3600
       }
     },
     "media.fmvf4-1.fna.whatsapp.net": {
@@ -15991,7 +15991,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2169
       },
       "AAAA": {
         "ips": [
@@ -16023,7 +16023,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3272
+        "ttl": 500
       },
       "AAAA": {
         "ips": [
@@ -16041,7 +16041,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2863
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -16049,7 +16049,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2775
       }
     },
     "media.fnap1-1.fna.whatsapp.net": {
@@ -16073,7 +16073,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3225
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -16091,7 +16091,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2186
       },
       "AAAA": {
         "ips": [
@@ -16099,7 +16099,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3230
+        "ttl": 3600
       }
     },
     "media.fndj1-1.fna.whatsapp.net": {
@@ -16109,7 +16109,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3225
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [],
@@ -16125,7 +16125,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 879
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -16171,7 +16171,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3243
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -16179,7 +16179,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2926
+        "ttl": 3600
       }
     },
     "media.fnkc1-1.fna.whatsapp.net": {
@@ -16189,7 +16189,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3532
       },
       "AAAA": {
         "ips": [
@@ -16197,7 +16197,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1957
+        "ttl": 3600
       }
     },
     "media.fnog1-1.fna.whatsapp.net": {
@@ -16253,7 +16253,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2859
       },
       "AAAA": {
         "ips": [],
@@ -16269,7 +16269,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2648
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -16301,7 +16301,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3220
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -16319,7 +16319,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1880
       },
       "AAAA": {
         "ips": [
@@ -16359,7 +16359,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 437
       }
     },
     "media.fods2-1.fna.whatsapp.net": {
@@ -16415,7 +16415,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3247
+        "ttl": 3330
       },
       "AAAA": {
         "ips": [
@@ -16423,7 +16423,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3101
+        "ttl": 3600
       }
     },
     "media.fopo1-1.fna.whatsapp.net": {
@@ -16465,7 +16465,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1834
       },
       "AAAA": {
         "ips": [
@@ -16569,7 +16569,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3027
+        "ttl": 771
       },
       "AAAA": {
         "ips": [
@@ -16587,7 +16587,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3219
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -16613,7 +16613,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3221
+        "ttl": 3600
       }
     },
     "media.fpac2-1.fna.whatsapp.net": {
@@ -16669,7 +16669,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 982
       },
       "AAAA": {
         "ips": [
@@ -16705,7 +16705,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 33
       },
       "AAAA": {
         "ips": [
@@ -16759,7 +16759,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2495
+        "ttl": 425
       },
       "AAAA": {
         "ips": [
@@ -16767,7 +16767,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3530
+        "ttl": 3600
       }
     },
     "media.fpew1-1.fna.whatsapp.net": {
@@ -16777,7 +16777,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2925
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -16795,7 +16795,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3520
       },
       "AAAA": {
         "ips": [
@@ -16813,7 +16813,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2548
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -16831,7 +16831,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1211
       },
       "AAAA": {
         "ips": [
@@ -16863,7 +16863,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2625
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -16935,7 +16935,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1704
+        "ttl": 3600
       }
     },
     "media.fplm3-1.fna.whatsapp.net": {
@@ -16945,7 +16945,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2681
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -17005,7 +17005,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1888
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -17013,7 +17013,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2278
+        "ttl": 3600
       }
     },
     "media.fpmw1-1.fna.whatsapp.net": {
@@ -17041,7 +17041,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2474
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -17049,7 +17049,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2199
+        "ttl": 3600
       }
     },
     "media.fpnh18-1.fna.whatsapp.net": {
@@ -17059,7 +17059,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 451
       },
       "AAAA": {
         "ips": [],
@@ -17157,7 +17157,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3347
       },
       "AAAA": {
         "ips": [
@@ -17235,7 +17235,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 876
       }
     },
     "media.fpoa3-1.fna.whatsapp.net": {
@@ -17267,7 +17267,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2429
       }
     },
     "media.fpoj1-1.fna.whatsapp.net": {
@@ -17277,7 +17277,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3302
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -17295,7 +17295,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2935
       },
       "AAAA": {
         "ips": [],
@@ -17325,7 +17325,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1634
+        "ttl": 2487
       },
       "AAAA": {
         "ips": [
@@ -17357,7 +17357,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2140
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [],
@@ -17397,7 +17397,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3328
+        "ttl": 3600
       }
     },
     "media.fppb3-1.fna.whatsapp.net": {
@@ -17471,7 +17471,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2424
       },
       "AAAA": {
         "ips": [
@@ -17497,7 +17497,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3568
+        "ttl": 1456
       }
     },
     "media.fprn4-1.fna.whatsapp.net": {
@@ -17523,7 +17523,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1420
       },
       "AAAA": {
         "ips": [
@@ -17531,7 +17531,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3325
+        "ttl": 1488
       }
     },
     "media.fpss3-1.fna.whatsapp.net": {
@@ -17555,7 +17555,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3337
+        "ttl": 2685
       },
       "AAAA": {
         "ips": [
@@ -17563,7 +17563,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3226
+        "ttl": 3600
       }
     },
     "media.fpuq2-1.fna.whatsapp.net": {
@@ -17591,7 +17591,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2666
       },
       "AAAA": {
         "ips": [],
@@ -17623,7 +17623,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1697
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -17659,7 +17659,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2096
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -17677,7 +17677,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2735
       },
       "AAAA": {
         "ips": [
@@ -17709,7 +17709,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2091
       },
       "AAAA": {
         "ips": [
@@ -17777,7 +17777,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2994
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -17795,7 +17795,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1882
       },
       "AAAA": {
         "ips": [
@@ -17803,7 +17803,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1882
       }
     },
     "media.frai2-2.fna.whatsapp.net": {
@@ -17829,7 +17829,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3309
+        "ttl": 3195
       },
       "AAAA": {
         "ips": [
@@ -17837,7 +17837,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1795
+        "ttl": 3600
       }
     },
     "media.frao1-2.fna.whatsapp.net": {
@@ -17847,7 +17847,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1756
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -17865,7 +17865,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2052
+        "ttl": 3018
       },
       "AAAA": {
         "ips": [
@@ -17873,7 +17873,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3406
+        "ttl": 3600
       }
     },
     "media.frao3-1.fna.whatsapp.net": {
@@ -17909,7 +17909,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2926
+        "ttl": 3600
       }
     },
     "media.frba3-2.fna.whatsapp.net": {
@@ -17919,7 +17919,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 527
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -17955,7 +17955,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3036
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -17963,7 +17963,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1975
+        "ttl": 3600
       }
     },
     "media.frec27-1.fna.whatsapp.net": {
@@ -18023,7 +18023,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 142
       },
       "AAAA": {
         "ips": [
@@ -18041,7 +18041,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3407
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [],
@@ -18117,7 +18117,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2150
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -18181,7 +18181,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1938
+        "ttl": 870
       },
       "AAAA": {
         "ips": [
@@ -18189,7 +18189,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3420
+        "ttl": 3600
       }
     },
     "media.frix8-1.fna.whatsapp.net": {
@@ -18217,7 +18217,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3417
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -18225,7 +18225,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3417
+        "ttl": 3600
       }
     },
     "media.frkv1-1.fna.whatsapp.net": {
@@ -18311,7 +18311,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3056
+        "ttl": 1067
       }
     },
     "media.fruh2-1.fna.whatsapp.net": {
@@ -18375,7 +18375,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2903
       },
       "AAAA": {
         "ips": [
@@ -18393,7 +18393,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 417
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -18401,7 +18401,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2754
+        "ttl": 3600
       }
     },
     "media.fsah2-1.fna.whatsapp.net": {
@@ -18429,7 +18429,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3403
+        "ttl": 515
       },
       "AAAA": {
         "ips": [
@@ -18437,7 +18437,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3330
+        "ttl": 3600
       }
     },
     "media.fsan1-2.fna.whatsapp.net": {
@@ -18455,7 +18455,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3355
+        "ttl": 3600
       }
     },
     "media.fsap5-1.fna.whatsapp.net": {
@@ -18465,7 +18465,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3582
+        "ttl": 3027
       },
       "AAAA": {
         "ips": [
@@ -18539,7 +18539,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1979
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -18605,7 +18605,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1987
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [],
@@ -18667,7 +18667,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2787
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -18685,7 +18685,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2079
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -18693,7 +18693,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 352
       }
     },
     "media.fsdu3-1.fna.whatsapp.net": {
@@ -18703,7 +18703,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3064
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -18711,7 +18711,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2300
+        "ttl": 3600
       }
     },
     "media.fsdu4-1.fna.whatsapp.net": {
@@ -18721,7 +18721,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3165
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -18811,7 +18811,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3484
+        "ttl": 3441
       },
       "AAAA": {
         "ips": [
@@ -18837,7 +18837,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3506
+        "ttl": 3600
       }
     },
     "media.fsig3-1.fna.whatsapp.net": {
@@ -18847,7 +18847,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3546
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -18855,7 +18855,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1624
+        "ttl": 3600
       }
     },
     "media.fsin1-1.fna.whatsapp.net": {
@@ -18907,7 +18907,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 785
       },
       "AAAA": {
         "ips": [
@@ -18957,7 +18957,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3461
+        "ttl": 3510
       },
       "AAAA": {
         "ips": [
@@ -18975,7 +18975,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2926
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -18993,7 +18993,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 531
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -19025,7 +19025,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1562
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -19033,7 +19033,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3190
+        "ttl": 3600
       }
     },
     "media.fskp2-1.fna.whatsapp.net": {
@@ -19061,7 +19061,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2672
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -19093,7 +19093,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3402
       },
       "AAAA": {
         "ips": [
@@ -19171,7 +19171,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2737
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -19179,7 +19179,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2834
+        "ttl": 3600
       }
     },
     "media.fsod8-1.fna.whatsapp.net": {
@@ -19221,7 +19221,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1859
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [],
@@ -19327,7 +19327,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1719
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -19335,7 +19335,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2181
+        "ttl": 3600
       }
     },
     "media.fssa15-1.fna.whatsapp.net": {
@@ -19363,7 +19363,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2958
       },
       "AAAA": {
         "ips": [
@@ -19427,7 +19427,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2729
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -19463,7 +19463,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3365
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -19471,7 +19471,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2325
+        "ttl": 3600
       }
     },
     "media.fstu1-1.fna.whatsapp.net": {
@@ -19629,7 +19629,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2214
       },
       "AAAA": {
         "ips": [
@@ -19637,7 +19637,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 83
       }
     },
     "media.fsub6-1.fna.whatsapp.net": {
@@ -19647,7 +19647,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3051
       },
       "AAAA": {
         "ips": [
@@ -19665,7 +19665,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2744
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -19769,7 +19769,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2190
       },
       "AAAA": {
         "ips": [
@@ -19787,7 +19787,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3210
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -19795,7 +19795,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2287
+        "ttl": 3600
       }
     },
     "media.ftak1-1.fna.whatsapp.net": {
@@ -19805,7 +19805,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3000
       },
       "AAAA": {
         "ips": [
@@ -19837,7 +19837,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2795
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [],
@@ -19867,7 +19867,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3058
       },
       "AAAA": {
         "ips": [
@@ -19917,7 +19917,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2734
       },
       "AAAA": {
         "ips": [
@@ -19953,7 +19953,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 282
       },
       "AAAA": {
         "ips": [
@@ -20023,7 +20023,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2460
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -20041,7 +20041,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2157
       },
       "AAAA": {
         "ips": [
@@ -20059,7 +20059,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2140
+        "ttl": 808
       },
       "AAAA": {
         "ips": [
@@ -20067,7 +20067,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2058
+        "ttl": 3600
       }
     },
     "media.ftlv1-1.fna.whatsapp.net": {
@@ -20109,7 +20109,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3082
       },
       "AAAA": {
         "ips": [
@@ -20135,7 +20135,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3531
+        "ttl": 3600
       }
     },
     "media.ftlv5-1.fna.whatsapp.net": {
@@ -20145,7 +20145,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 180
       },
       "AAAA": {
         "ips": [
@@ -20153,7 +20153,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3231
+        "ttl": 180
       }
     },
     "media.ftlv8-1.fna.whatsapp.net": {
@@ -20163,7 +20163,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3243
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -20201,7 +20201,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2437
+        "ttl": 3600
       }
     },
     "media.ftpa1-2.fna.whatsapp.net": {
@@ -20245,7 +20245,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3454
+        "ttl": 2823
       },
       "AAAA": {
         "ips": [
@@ -20253,7 +20253,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2965
+        "ttl": 3600
       }
     },
     "media.ftpe5-1.fna.whatsapp.net": {
@@ -20277,7 +20277,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 915
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -20295,7 +20295,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2683
       },
       "AAAA": {
         "ips": [
@@ -20313,7 +20313,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3238
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -20339,7 +20339,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3405
+        "ttl": 3600
       }
     },
     "media.ftrd2-1.fna.whatsapp.net": {
@@ -20403,7 +20403,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3237
       },
       "AAAA": {
         "ips": [
@@ -20599,7 +20599,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3426
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -20617,7 +20617,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3391
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -20661,7 +20661,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3460
       }
     },
     "media.fuio17-1.fna.whatsapp.net": {
@@ -20671,7 +20671,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2137
       },
       "AAAA": {
         "ips": [
@@ -20679,7 +20679,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3270
       }
     },
     "media.fuio2-1.fna.whatsapp.net": {
@@ -20689,7 +20689,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3240
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -20819,7 +20819,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3189
+        "ttl": 3600
       }
     },
     "media.furt1-1.fna.whatsapp.net": {
@@ -20847,7 +20847,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1596
       },
       "AAAA": {
         "ips": [
@@ -20979,7 +20979,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3371
+        "ttl": 3317
       },
       "AAAA": {
         "ips": [
@@ -20987,7 +20987,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2742
+        "ttl": 3600
       }
     },
     "media.fvix2-1.fna.whatsapp.net": {
@@ -21025,7 +21025,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3157
+        "ttl": 972
       },
       "AAAA": {
         "ips": [
@@ -21103,7 +21103,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3293
       },
       "AAAA": {
         "ips": [
@@ -21111,7 +21111,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1730
+        "ttl": 3600
       }
     },
     "media.fvns2-1.fna.whatsapp.net": {
@@ -21179,7 +21179,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2644
+        "ttl": 3600
       }
     },
     "media.fwaw3-2.fna.whatsapp.net": {
@@ -21249,7 +21249,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 925
       },
       "AAAA": {
         "ips": [
@@ -21301,7 +21301,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3435
       },
       "AAAA": {
         "ips": [
@@ -21319,7 +21319,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 565
       },
       "AAAA": {
         "ips": [],
@@ -21335,7 +21335,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3531
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -21367,7 +21367,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1565
       },
       "AAAA": {
         "ips": [
@@ -21375,7 +21375,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3386
       }
     },
     "media.fykz1-1.fna.whatsapp.net": {
@@ -21385,7 +21385,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2934
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -21393,7 +21393,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3599
+        "ttl": 662
       }
     },
     "media.fykz1-2.fna.whatsapp.net": {
@@ -21403,7 +21403,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1857
       },
       "AAAA": {
         "ips": [
@@ -21411,7 +21411,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 637
       }
     },
     "media.fymq1-1.fna.whatsapp.net": {
@@ -21421,7 +21421,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1471
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [
@@ -21457,7 +21457,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1513
+        "ttl": 1732
       },
       "AAAA": {
         "ips": [
@@ -21465,7 +21465,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1325
       }
     },
     "media.fyvr4-1.fna.whatsapp.net": {
@@ -21475,7 +21475,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1440
       },
       "AAAA": {
         "ips": [
@@ -21483,7 +21483,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2550
       }
     },
     "media.fyxd2-1.fna.whatsapp.net": {
@@ -21493,7 +21493,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1556
+        "ttl": 427
       },
       "AAAA": {
         "ips": [
@@ -21501,7 +21501,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2729
+        "ttl": 2543
       }
     },
     "media.fyyc3-1.fna.whatsapp.net": {
@@ -21511,7 +21511,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1072
       },
       "AAAA": {
         "ips": [
@@ -21519,7 +21519,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3370
       }
     },
     "media.fyyc6-1.fna.whatsapp.net": {
@@ -21529,7 +21529,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1591
       },
       "AAAA": {
         "ips": [
@@ -21537,7 +21537,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2430
       }
     },
     "media.fyyz1-2.fna.whatsapp.net": {
@@ -21579,7 +21579,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 738
       },
       "AAAA": {
         "ips": [
@@ -21587,7 +21587,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 738
       }
     },
     "media.fzmm1-1.fna.whatsapp.net": {
@@ -21740,7 +21740,7 @@
     "mmg-fna.whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -21748,7 +21748,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -21772,15 +21772,15 @@
     "mmg.whatsapp.net": {
       "A": {
         "ips": [
-          "57.144.231.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1
+        "ttl": 60
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23134,7 +23134,7 @@
     "mmx-ds-fallback.cdn.whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.37.32"
+          "57.144.221.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23142,7 +23142,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f392:120:face:b00c:0:167"
+          "2a03:2880:f36e:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23152,7 +23152,7 @@
     "mmx-ds.cdn.whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23160,7 +23160,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23170,25 +23170,25 @@
     "mmx-fb.cdn.whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 57
+        "ttl": 60
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 57
+        "ttl": 60
       }
     },
     "mmx.cdn.whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23204,7 +23204,7 @@
     "my-od-1.wa.me": {
       "A": {
         "ips": [
-          "57.145.3.149"
+          "57.144.27.149"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23212,7 +23212,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:195:face:b00c:0:4619"
+          "2a03:2880:f30b:195:face:b00c:0:4619"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23222,7 +23222,7 @@
     "my-od-1.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.3.149"
+          "57.144.27.149"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23230,7 +23230,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:195:face:b00c:0:4619"
+          "2a03:2880:f30b:195:face:b00c:0:4619"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23240,7 +23240,7 @@
     "my-od-1.whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.3.149"
+          "57.144.27.149"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23248,7 +23248,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:195:face:b00c:0:4619"
+          "2a03:2880:f30b:195:face:b00c:0:4619"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23258,7 +23258,7 @@
     "my-od-2.wa.me": {
       "A": {
         "ips": [
-          "57.145.3.149"
+          "57.144.27.149"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23266,7 +23266,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:195:face:b00c:0:4619"
+          "2a03:2880:f30b:195:face:b00c:0:4619"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23276,7 +23276,7 @@
     "my-od-2.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.3.149"
+          "57.144.27.149"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23284,7 +23284,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:195:face:b00c:0:4619"
+          "2a03:2880:f30b:195:face:b00c:0:4619"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23294,7 +23294,7 @@
     "my-od-3.wa.me": {
       "A": {
         "ips": [
-          "57.145.3.149"
+          "57.144.27.149"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23302,7 +23302,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:195:face:b00c:0:4619"
+          "2a03:2880:f30b:195:face:b00c:0:4619"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23312,7 +23312,7 @@
     "my-od-3.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.3.149"
+          "57.144.27.149"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23320,7 +23320,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:195:face:b00c:0:4619"
+          "2a03:2880:f30b:195:face:b00c:0:4619"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23330,7 +23330,7 @@
     "my-od-3.whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.3.149"
+          "57.144.27.149"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23338,7 +23338,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:195:face:b00c:0:4619"
+          "2a03:2880:f30b:195:face:b00c:0:4619"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23348,7 +23348,7 @@
     "my-od-4.wa.me": {
       "A": {
         "ips": [
-          "57.145.3.149"
+          "57.144.27.149"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23356,7 +23356,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:195:face:b00c:0:4619"
+          "2a03:2880:f30b:195:face:b00c:0:4619"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23366,7 +23366,7 @@
     "my-od-4.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.3.149"
+          "57.144.27.149"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23374,7 +23374,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:195:face:b00c:0:4619"
+          "2a03:2880:f30b:195:face:b00c:0:4619"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23384,7 +23384,7 @@
     "my-od-4.whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.3.149"
+          "57.144.27.149"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23392,7 +23392,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:195:face:b00c:0:4619"
+          "2a03:2880:f30b:195:face:b00c:0:4619"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23402,7 +23402,7 @@
     "my-od-5.wa.me": {
       "A": {
         "ips": [
-          "57.145.3.149"
+          "57.144.27.149"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23410,7 +23410,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:195:face:b00c:0:4619"
+          "2a03:2880:f30b:195:face:b00c:0:4619"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23420,7 +23420,7 @@
     "my-od-5.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.3.149"
+          "57.144.27.149"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23428,7 +23428,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:195:face:b00c:0:4619"
+          "2a03:2880:f30b:195:face:b00c:0:4619"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23438,7 +23438,7 @@
     "my-od-5.whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.3.149"
+          "57.144.27.149"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23446,7 +23446,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:195:face:b00c:0:4619"
+          "2a03:2880:f30b:195:face:b00c:0:4619"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23456,7 +23456,7 @@
     "my-od.wa.me": {
       "A": {
         "ips": [
-          "57.145.3.149"
+          "57.144.27.149"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23464,7 +23464,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:195:face:b00c:0:4619"
+          "2a03:2880:f30b:195:face:b00c:0:4619"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23474,7 +23474,7 @@
     "my-od.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.3.149"
+          "57.144.27.149"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23482,7 +23482,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:195:face:b00c:0:4619"
+          "2a03:2880:f30b:195:face:b00c:0:4619"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23560,7 +23560,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 226
       },
       "AAAA": {
         "ips": [
@@ -23628,7 +23628,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6829
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [
@@ -23674,7 +23674,7 @@
     "nw81530a9f1kxhogkgd-gm3dgmbvgq2timrx.snr.whatsapp.net": {
       "A": {
         "ips": [
-          "57.144.225.32"
+          "157.240.231.60"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23690,7 +23690,7 @@
     "nwd89975cf1kjx33lic-gi2tamjzgq3tsmd.snr.whatsapp.net": {
       "A": {
         "ips": [
-          "57.144.105.32"
+          "57.144.217.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23768,7 +23768,7 @@
     "pps-fallback.whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.37.32"
+          "57.144.221.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23776,17 +23776,17 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f392:120:face:b00c:0:167"
+          "2a03:2880:f36e:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 60
+        "ttl": 55
       }
     },
     "pps.whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23794,7 +23794,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23804,15 +23804,15 @@
     "privatestats.whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 60
+        "ttl": 54
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23882,7 +23882,7 @@
     "scontent-fallback.whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.37.32"
+          "57.144.221.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23890,7 +23890,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f392:120:face:b00c:0:167"
+          "2a03:2880:f36e:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23900,7 +23900,7 @@
     "scontent.whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23908,7 +23908,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -23978,7 +23978,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6828
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -24058,7 +24058,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 6604
       },
       "AAAA": {
         "ips": [],
@@ -24086,7 +24086,7 @@
     "sonar-fml.cdn.whatsapp.net": {
       "A": {
         "ips": [
-          "57.144.109.32"
+          "57.144.117.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -24182,7 +24182,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3109
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -24262,7 +24262,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 999
       },
       "AAAA": {
         "ips": [],
@@ -24294,7 +24294,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6871
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -24326,7 +24326,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 4924
       },
       "AAAA": {
         "ips": [],
@@ -24358,7 +24358,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 6654
       },
       "AAAA": {
         "ips": [],
@@ -24496,7 +24496,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 932
       },
       "AAAA": {
         "ips": [],
@@ -24508,11 +24508,11 @@
     "sonar-mia.cdn.whatsapp.net": {
       "A": {
         "ips": [
-          "57.144.197.32"
+          "57.144.23.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6139
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -24556,7 +24556,7 @@
     "sonar-mnl.cdn.whatsapp.net": {
       "A": {
         "ips": [
-          "57.144.185.32"
+          "163.70.131.60"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -24576,7 +24576,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 6518
       },
       "AAAA": {
         "ips": [],
@@ -24592,7 +24592,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 6357
       },
       "AAAA": {
         "ips": [],
@@ -24656,7 +24656,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 4594
       },
       "AAAA": {
         "ips": [],
@@ -24688,7 +24688,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6843
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -24732,7 +24732,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6046
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -24926,7 +24926,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6819
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -24942,7 +24942,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6883
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -25078,7 +25078,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 6323
       },
       "AAAA": {
         "ips": [],
@@ -25204,7 +25204,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 5624
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -25236,7 +25236,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 4527
       },
       "AAAA": {
         "ips": [],
@@ -25344,7 +25344,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7152
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -25592,7 +25592,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 4439
       },
       "AAAA": {
         "ips": [],
@@ -25684,7 +25684,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 6329
       },
       "AAAA": {
         "ips": [],
@@ -25730,7 +25730,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7124
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -25762,7 +25762,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 6066
       },
       "AAAA": {
         "ips": [],
@@ -25794,7 +25794,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 953
       },
       "AAAA": {
         "ips": [],
@@ -25824,7 +25824,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 5652
       },
       "AAAA": {
         "ips": [],
@@ -25962,7 +25962,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 7097
       },
       "AAAA": {
         "ips": [],
@@ -25978,7 +25978,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6599
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -26040,7 +26040,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 5569
       },
       "AAAA": {
         "ips": [],
@@ -26072,7 +26072,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 6667
       },
       "AAAA": {
         "ips": [],
@@ -26180,7 +26180,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 5911
       },
       "AAAA": {
         "ips": [],
@@ -26272,7 +26272,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 6539
       },
       "AAAA": {
         "ips": [],
@@ -26364,7 +26364,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6552
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -26410,7 +26410,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 4484
       },
       "AAAA": {
         "ips": [],
@@ -26426,7 +26426,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 5488
       },
       "AAAA": {
         "ips": [],
@@ -26550,7 +26550,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 4789
       },
       "AAAA": {
         "ips": [],
@@ -26654,7 +26654,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6523
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -26670,7 +26670,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6837
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -26808,7 +26808,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 3884
       },
       "AAAA": {
         "ips": [],
@@ -26872,7 +26872,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 5799
       },
       "AAAA": {
         "ips": [],
@@ -27058,7 +27058,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 1592
       },
       "AAAA": {
         "ips": [],
@@ -27106,7 +27106,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6823
+        "ttl": 6501
       },
       "AAAA": {
         "ips": [],
@@ -27122,7 +27122,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6818
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -27212,7 +27212,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 4783
       },
       "AAAA": {
         "ips": [],
@@ -27228,7 +27228,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 6673
       },
       "AAAA": {
         "ips": [],
@@ -27260,7 +27260,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 5570
       },
       "AAAA": {
         "ips": [],
@@ -27276,7 +27276,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 3780
       },
       "AAAA": {
         "ips": [],
@@ -27368,7 +27368,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6830
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -27500,7 +27500,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 7003
       },
       "AAAA": {
         "ips": [],
@@ -27532,7 +27532,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6837
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -27564,7 +27564,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 7062
       },
       "AAAA": {
         "ips": [],
@@ -27596,7 +27596,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 2906
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -27628,7 +27628,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 3974
       },
       "AAAA": {
         "ips": [],
@@ -27644,7 +27644,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 3751
       },
       "AAAA": {
         "ips": [],
@@ -27674,7 +27674,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 3190
       },
       "AAAA": {
         "ips": [],
@@ -27718,7 +27718,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 4622
       },
       "AAAA": {
         "ips": [],
@@ -27734,7 +27734,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 5962
       },
       "AAAA": {
         "ips": [],
@@ -27796,7 +27796,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 953
       },
       "AAAA": {
         "ips": [],
@@ -27962,7 +27962,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 3716
       },
       "AAAA": {
         "ips": [],
@@ -28042,7 +28042,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 6497
       },
       "AAAA": {
         "ips": [],
@@ -28058,7 +28058,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 920
       },
       "AAAA": {
         "ips": [],
@@ -28106,7 +28106,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7093
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -28138,7 +28138,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 940
       },
       "AAAA": {
         "ips": [],
@@ -28426,7 +28426,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 5158
+        "ttl": 3198
       },
       "AAAA": {
         "ips": [],
@@ -28552,7 +28552,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 6977
       },
       "AAAA": {
         "ips": [],
@@ -29042,7 +29042,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 8
       },
       "AAAA": {
         "ips": [],
@@ -29122,7 +29122,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6839
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -29154,7 +29154,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 6468
       },
       "AAAA": {
         "ips": [],
@@ -29294,7 +29294,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 4565
       },
       "AAAA": {
         "ips": [],
@@ -29540,7 +29540,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 3450
       },
       "AAAA": {
         "ips": [],
@@ -29556,7 +29556,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 5323
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -29726,7 +29726,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 5893
       },
       "AAAA": {
         "ips": [],
@@ -29772,7 +29772,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 5601
       },
       "AAAA": {
         "ips": [],
@@ -29850,7 +29850,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7170
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -29954,7 +29954,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6839
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -30018,7 +30018,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 7141
       },
       "AAAA": {
         "ips": [],
@@ -30144,7 +30144,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 3105
       },
       "AAAA": {
         "ips": [],
@@ -30222,7 +30222,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6819
+        "ttl": 7149
       },
       "AAAA": {
         "ips": [],
@@ -30254,7 +30254,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 3334
       },
       "AAAA": {
         "ips": [],
@@ -30302,7 +30302,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7170
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -30444,7 +30444,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6836
+        "ttl": 4483
       },
       "AAAA": {
         "ips": [],
@@ -30604,7 +30604,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6933
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -30684,7 +30684,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6402
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -30760,7 +30760,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6870
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -30944,7 +30944,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 5834
       },
       "AAAA": {
         "ips": [],
@@ -30990,7 +30990,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 5923
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -31206,7 +31206,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 6274
       },
       "AAAA": {
         "ips": [],
@@ -31222,7 +31222,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 6240
       },
       "AAAA": {
         "ips": [],
@@ -31302,7 +31302,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 6379
       },
       "AAAA": {
         "ips": [],
@@ -31332,7 +31332,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 5905
       },
       "AAAA": {
         "ips": [],
@@ -31392,7 +31392,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 6941
       },
       "AAAA": {
         "ips": [],
@@ -31532,7 +31532,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 5841
       },
       "AAAA": {
         "ips": [],
@@ -31594,7 +31594,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 5520
       },
       "AAAA": {
         "ips": [],
@@ -31690,7 +31690,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 5183
       },
       "AAAA": {
         "ips": [],
@@ -31706,7 +31706,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 2641
       },
       "AAAA": {
         "ips": [],
@@ -31738,7 +31738,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 6915
       },
       "AAAA": {
         "ips": [],
@@ -31858,7 +31858,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6625
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -31888,7 +31888,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 5030
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -31934,7 +31934,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6870
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -31980,7 +31980,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6994
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -32118,7 +32118,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 1799
       },
       "AAAA": {
         "ips": [],
@@ -32162,7 +32162,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 7154
       },
       "AAAA": {
         "ips": [],
@@ -32194,7 +32194,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 6770
       },
       "AAAA": {
         "ips": [],
@@ -32210,7 +32210,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 5784
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -32226,7 +32226,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 2515
       },
       "AAAA": {
         "ips": [],
@@ -32352,7 +32352,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 4049
       },
       "AAAA": {
         "ips": [],
@@ -32400,7 +32400,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 4760
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -32462,7 +32462,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 4347
       },
       "AAAA": {
         "ips": [],
@@ -32508,7 +32508,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6550
+        "ttl": 2187
       },
       "AAAA": {
         "ips": [],
@@ -32524,7 +32524,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 5030
       },
       "AAAA": {
         "ips": [],
@@ -32540,7 +32540,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 6996
       },
       "AAAA": {
         "ips": [],
@@ -32556,7 +32556,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 3278
       },
       "AAAA": {
         "ips": [],
@@ -32818,7 +32818,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 3783
       },
       "AAAA": {
         "ips": [],
@@ -32850,7 +32850,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 6893
       },
       "AAAA": {
         "ips": [],
@@ -32882,7 +32882,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6976
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -32944,7 +32944,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6177
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -33144,7 +33144,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 6703
       },
       "AAAA": {
         "ips": [],
@@ -33160,7 +33160,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 7169
       },
       "AAAA": {
         "ips": [],
@@ -33236,7 +33236,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 6375
       },
       "AAAA": {
         "ips": [],
@@ -33252,7 +33252,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 1896
       },
       "AAAA": {
         "ips": [],
@@ -33284,7 +33284,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 6305
       },
       "AAAA": {
         "ips": [],
@@ -33346,7 +33346,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6597
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -33378,7 +33378,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 5886
       },
       "AAAA": {
         "ips": [],
@@ -33440,7 +33440,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 4710
       },
       "AAAA": {
         "ips": [],
@@ -33484,7 +33484,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7152
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -33500,7 +33500,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 4122
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -33576,7 +33576,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 5369
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -33716,7 +33716,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 6265
       },
       "AAAA": {
         "ips": [],
@@ -33796,7 +33796,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 4639
       },
       "AAAA": {
         "ips": [],
@@ -34014,7 +34014,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 3937
       },
       "AAAA": {
         "ips": [],
@@ -34030,7 +34030,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6497
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -34076,7 +34076,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6868
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -34246,7 +34246,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 934
       },
       "AAAA": {
         "ips": [],
@@ -34262,7 +34262,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 1317
       },
       "AAAA": {
         "ips": [],
@@ -34466,7 +34466,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6828
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -34482,7 +34482,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 2024
       },
       "AAAA": {
         "ips": [],
@@ -34498,7 +34498,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 7200
+        "ttl": 6749
       },
       "AAAA": {
         "ips": [],
@@ -34526,7 +34526,7 @@
     "static-fallback.whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.37.32"
+          "57.144.221.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -34534,25 +34534,25 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f392:120:face:b00c:0:167"
+          "2a03:2880:f36e:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 60
+        "ttl": 57
       }
     },
     "static.whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 9
+        "ttl": 60
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -34590,7 +34590,7 @@
     "test-web-fallback.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.37.32"
+          "57.144.221.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -34598,7 +34598,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f392:120:face:b00c:0:167"
+          "2a03:2880:f36e:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -34608,7 +34608,7 @@
     "test-web.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -34616,7 +34616,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -34732,7 +34732,7 @@
     "v-fallback.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.37.32"
+          "57.144.221.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -34740,7 +34740,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f392:120:face:b00c:0:167"
+          "2a03:2880:f36e:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -34750,7 +34750,7 @@
     "v-k-fallback.whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.37.32"
+          "57.144.221.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -34758,25 +34758,25 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f392:120:face:b00c:0:167"
+          "2a03:2880:f36e:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 60
+        "ttl": 51
       }
     },
     "v-k.whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 60
+        "ttl": 51
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -34786,33 +34786,33 @@
     "v.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 60
+        "ttl": 56
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 60
+        "ttl": 56
       }
     },
     "v.whatsapp.net": {
       "A": {
         "ips": [
-          "57.144.23.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 58
+        "ttl": 60
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -34924,11 +34924,11 @@
     "w257381631-ge2tsnbugy4tsmrx.snr.whatsapp.net": {
       "A": {
         "ips": [
-          "31.13.69.60"
+          "57.144.31.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 6840
+        "ttl": 7200
       },
       "AAAA": {
         "ips": [],
@@ -34996,7 +34996,7 @@
     "w4e3801a91-guydgmjsgi4dcnb.snr.whatsapp.net": {
       "A": {
         "ips": [
-          "57.144.179.32"
+          "57.144.69.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -35082,7 +35082,7 @@
     "wa.me": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -35090,7 +35090,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -35100,7 +35100,7 @@
     "wa9842a181-ha4tonzvha4dmob.snr.whatsapp.net": {
       "A": {
         "ips": [
-          "157.240.227.60"
+          "179.60.195.51"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -35130,19 +35130,19 @@
     "web-fallback.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.37.32"
+          "57.144.221.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 60
+        "ttl": 51
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f392:120:face:b00c:0:167"
+          "2a03:2880:f36e:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 60
+        "ttl": 51
       }
     },
     "web-t.whatsapp.com": {
@@ -35162,25 +35162,25 @@
     "web.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.217.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 60
+        "ttl": 48
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f36c:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 58
+        "ttl": 48
       }
     },
     "webtp.whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -35188,7 +35188,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -35612,7 +35612,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3358
       },
       "AAAA": {
         "ips": [],
@@ -35730,7 +35730,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 1485
       },
       "AAAA": {
         "ips": [],
@@ -35790,7 +35790,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3369
       },
       "AAAA": {
         "ips": [],
@@ -35820,7 +35820,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3131
       },
       "AAAA": {
         "ips": [],
@@ -35836,7 +35836,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 304
       },
       "AAAA": {
         "ips": [],
@@ -35866,7 +35866,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 52
       },
       "AAAA": {
         "ips": [],
@@ -35896,7 +35896,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 2020
       },
       "AAAA": {
         "ips": [],
@@ -35974,7 +35974,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 1659
+        "ttl": 3600
       },
       "AAAA": {
         "ips": [],
@@ -36004,7 +36004,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3367
       },
       "AAAA": {
         "ips": [],
@@ -36020,7 +36020,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 606
       },
       "AAAA": {
         "ips": [],
@@ -36036,7 +36036,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3600
+        "ttl": 3409
       },
       "AAAA": {
         "ips": [],
@@ -36066,7 +36066,7 @@
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 3562
+        "ttl": 3141
       },
       "AAAA": {
         "ips": [],
@@ -36092,7 +36092,7 @@
     "whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -36100,7 +36100,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -36110,7 +36110,7 @@
     "whatsapp.fbsbx.com": {
       "A": {
         "ips": [
-          "57.145.2.141"
+          "57.144.26.141"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -36118,7 +36118,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:8d:face:b00c:0:2"
+          "2a03:2880:f30b:8d:face:b00c:0:2"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -36128,7 +36128,7 @@
     "whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -36136,7 +36136,7 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -36160,37 +36160,37 @@
     "www-cdn.whatsapp.net": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
+        ],
+        "resolver": "https://dns.google/resolve",
+        "status": 0,
+        "ttl": 56
+      },
+      "AAAA": {
+        "ips": [
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
         "ttl": 60
-      },
-      "AAAA": {
-        "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
-        ],
-        "resolver": "https://dns.google/resolve",
-        "status": 0,
-        "ttl": 55
       }
     },
     "www-fallback.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.37.32"
+          "57.144.221.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 60
+        "ttl": 51
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f392:120:face:b00c:0:167"
+          "2a03:2880:f36e:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 60
+        "ttl": 51
       }
     },
     "www.packages.whatsapp.biz": {
@@ -36238,7 +36238,7 @@
     "www.whatsapp.com": {
       "A": {
         "ips": [
-          "57.145.3.32"
+          "57.144.27.32"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
@@ -36246,11 +36246,11 @@
       },
       "AAAA": {
         "ips": [
-          "2a03:2880:f381:120:face:b00c:0:167"
+          "2a03:2880:f30b:120:face:b00c:0:167"
         ],
         "resolver": "https://dns.google/resolve",
         "status": 0,
-        "ttl": 60
+        "ttl": 57
       }
     },
     "www.xl.whatsapp.com": {
@@ -36283,13 +36283,13 @@
     }
   },
   "summary": {
-    "checked_at": "2026-12-26T00:13:03.575020+00:00",
+    "checked_at": "2026-12-26T23:46:01.583607+00:00",
     "failed_questions": 0,
     "fallback_answers": 0,
     "hosts": 2269,
-    "ips": 1885,
-    "ipv4": 1180,
-    "ipv6": 705,
+    "ips": 1888,
+    "ipv4": 1181,
+    "ipv6": 707,
     "questions": 4538,
     "resolved_hosts": 1460,
     "resolver": "https://dns.google/resolve",
