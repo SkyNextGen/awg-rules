@@ -1,8 +1,8 @@
 # AWG Rules — NDMS / DNS-маршруты AWG Manager
 # Источник: тот же проверенный набор, что routing.srs.
-# Сборка UTC: 2026-12-26T23:45:24.777594+00:00
+# Сборка UTC: 2026-12-29T03:02:56.191450+00:00
 # Один домен или CIDR на строку. Все домены включают поддомены; * не нужен.
-# Домены: 4491; IPv4: 1145; IPv6: 791.
+# Домены: 4506; IPv4: 1145; IPv6: 791.
 # Точных правил, преобразованных в суффиксы: 90.
 # Исключены правила с протоколами/портами: 4; keyword/regexp не исполняются.
 # Сети Meta общие для компании, не только для WhatsApp.
@@ -3699,6 +3699,7 @@ stcroixmosquito.com
 stcroixmosquitoproject.com
 stealth.si
 steamstat.info
+stel.com
 stepfun.com
 stingrayengine.com
 strana.news
@@ -4335,11 +4336,16 @@ youtube.co.hu
 youtube.co.id
 youtube.co.il
 youtube.co.in
+youtube.co.it
 youtube.co.jp
 youtube.co.ke
 youtube.co.kr
 youtube.co.ma
+youtube.co.me
+youtube.co.ni
+youtube.co.nl
 youtube.co.nz
+youtube.co.rs
 youtube.co.th
 youtube.co.tz
 youtube.co.ug
@@ -4357,6 +4363,7 @@ youtube.com.bo
 youtube.com.br
 youtube.com.by
 youtube.com.co
+youtube.com.cy
 youtube.com.do
 youtube.com.ec
 youtube.com.ee
@@ -4370,6 +4377,7 @@ youtube.com.hn
 youtube.com.hr
 youtube.com.jm
 youtube.com.jo
+youtube.com.kh
 youtube.com.kw
 youtube.com.lb
 youtube.com.lv
@@ -4402,6 +4410,7 @@ youtube.cr
 youtube.cz
 youtube.de
 youtube.dk
+youtube.ec
 youtube.ee
 youtube.es
 youtube.fi
@@ -4410,8 +4419,10 @@ youtube.ge
 youtube.gr
 youtube.gt
 youtube.hk
+youtube.hn
 youtube.hr
 youtube.hu
+youtube.id
 youtube.ie
 youtube.in
 youtube.iq
@@ -4422,6 +4433,7 @@ youtube.jp
 youtube.kr
 youtube.kz
 youtube.la
+youtube.li
 youtube.lk
 youtube.lt
 youtube.lu
@@ -4463,6 +4475,7 @@ youtube.ua
 youtube.ug
 youtube.uy
 youtube.vn
+youtubebrandcast.com
 youtubeeducation.com
 youtubefanfest.com
 youtubegaming.com
@@ -4474,6 +4487,8 @@ youtubego.id
 youtubego.in
 youtubekids.com
 youtubemobilesupport.com
+youtubemusic.com
+youtubetv.com
 ysagin.top
 yt.be
 ytimg.com
