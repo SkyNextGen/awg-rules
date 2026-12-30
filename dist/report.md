@@ -2,11 +2,11 @@
 
 ## 🧭 Общая информация
 
-> 🕒 **Сборка:** 29.12.2026, 06:02 МСК  
+> 🕒 **Сборка:** 30.12.2026, 04:23 МСК  
 > 📦 **Репозиторий:** SkyNextGen/awg-rules  
 > 📄 **Файлы:** `dist/routing.json`, `dist/routing.srs` и `dist/routing.txt`  
 > 🗓 **Расписание:** ежедневно, 04:30 МСК; также вручную и после изменения кода/настроек  
-> 🔄 **Сравнение со сборкой:** 27.12.2026, 02:45 МСК
+> 🔄 **Сравнение со сборкой:** 29.12.2026, 06:02 МСК
 
 ---
 
@@ -14,11 +14,11 @@
 
 | Показатель | Всего | Добавлено / удалено |
 |---|---:|---|
-| Доменные правила | 4508 | +15 / -0 |
+| Доменные правила | 4519 | +12 / -0 |
 | IPv4-префиксы | 1145 | +0 / -0 |
 | IPv6-префиксы | 791 | +0 / -0 |
 
-Другие доменные условия (keyword/regexp): **8**. Они также учитываются в списке изменений.
+Другие доменные условия (keyword/regexp): **9**. Они также учитываются в списке изменений.
 
 **Обрезка SRS:** НЕТ. Проверены допустимые размеры, сети и обратное преобразование JSON → SRS → JSON.
 
@@ -30,12 +30,12 @@
 
 ### 📄 NDMS / routing.txt
 
-Домены: **4506**, IPv4: **1145**, IPv6: **791**.
-Точные домены становятся суффиксами: **90** исходных правил. Исключены правила с протоколами/портами: **4**; keyword/regexp: **8**. Оба формата собраны из одного снимка источников.
+Домены: **4517**, IPv4: **1145**, IPv6: **791**.
+Точные домены становятся суффиксами: **90** исходных правил. Исключены правила с протоколами/портами: **4**; keyword/regexp: **9**. Оба формата собраны из одного снимка источников.
 
 ### 💬 WhatsApp / свежий DNS CDN
 
-Проверено имён: **2269**; с публичными адресами: **1460**. Наблюдалось IP: **1885** (IPv4: 1180, IPv6: 705).
+Проверено имён: **2269**; с публичными адресами: **1460**. Наблюдалось IP: **1882** (IPv4: 1178, IPv6: 704).
 
 Пропущено запросов: **0**; ответов резервного Cloudflare: **0**. 
 
@@ -73,7 +73,7 @@ Google Public DNS и резервный Cloudflare через DoH использ
 | Meta:MetaCubeX | 125 | +0 / -0 |
 | Meta:geofeed | 353 | +0 / -0 |
 | Meta:geofeed-corp | 153 | +0 / -0 |
-| WhatsApp:cdn-dns | 1881 | +34 / -37 |
+| WhatsApp:cdn-dns | 1879 | +30 / -32 |
 | WhatsApp:cdn-hosts | 2269 | +0 / -0 |
 | custom-domains.txt | 91 | +0 / -0 |
 | custom-ip-cidrs.txt | 23 | +0 / -0 |
@@ -82,17 +82,17 @@ Google Public DNS и резервный Cloudflare через DoH использ
 | v2fly:anthropic | 21 | +0 / -0 |
 | v2fly:autodesk | 558 | +0 / -0 |
 | v2fly:canva | 6 | +0 / -0 |
-| v2fly:category-ai-!cn | 256 | +2 / -0 |
-| v2fly:category-ai-chat-!cn | 256 | +2 / -0 |
-| v2fly:category-ai-cn | 140 | +0 / -0 |
+| v2fly:category-ai-!cn | 257 | +1 / -0 |
+| v2fly:category-ai-chat-!cn | 257 | +1 / -0 |
+| v2fly:category-ai-cn | 147 | +7 / -0 |
 | v2fly:category-ai-ru | 14 | +0 / -0 |
 | v2fly:deepseek | 2 | +0 / -0 |
 | v2fly:discord | 28 | +0 / -0 |
-| v2fly:doubao | 33 | +0 / -0 |
+| v2fly:doubao | 34 | +1 / -0 |
 | v2fly:facebook | 397 | +0 / -0 |
-| v2fly:google | 1156 | +22 / -5 |
-| v2fly:google-deepmind | 63 | +2 / -0 |
-| v2fly:google-gemini | 63 | +2 / -0 |
+| v2fly:google | 1157 | +1 / -0 |
+| v2fly:google-deepmind | 64 | +1 / -0 |
+| v2fly:google-gemini | 64 | +1 / -0 |
 | v2fly:google-play | 10 | +0 / -0 |
 | v2fly:googlefcm | 12 | +0 / -0 |
 | v2fly:hdrezka | 16 | +0 / -0 |
@@ -101,7 +101,7 @@ Google Public DNS и резервный Cloudflare через DoH использ
 | v2fly:kinopub | 19 | +0 / -0 |
 | v2fly:mega | 7 | +0 / -0 |
 | v2fly:meta | 559 | +0 / -0 |
-| v2fly:microsoft | 765 | +0 / -0 |
+| v2fly:microsoft | 747 | +5 / -23 |
 | v2fly:microsoft-dev | 80 | +0 / -0 |
 | v2fly:netflix | 28 | +0 / -0 |
 | v2fly:nexusmods | 2 | +0 / -0 |
@@ -117,16 +117,16 @@ Google Public DNS и резервный Cloudflare через DoH использ
 | v2fly:sony | 120 | +0 / -0 |
 | v2fly:soundcloud | 3 | +0 / -0 |
 | v2fly:spotify | 28 | +0 / -0 |
-| v2fly:telegram | 22 | +1 / -0 |
+| v2fly:telegram | 22 | +0 / -0 |
 | v2fly:threads | 2 | +0 / -0 |
-| v2fly:tiktok | 40 | +0 / -0 |
+| v2fly:tiktok | 44 | +4 / -0 |
 | v2fly:tmdb | 4 | +0 / -0 |
-| v2fly:twitter | 25 | +1 / -0 |
+| v2fly:twitter | 26 | +1 / -0 |
 | v2fly:ubisoft | 31 | +0 / -0 |
 | v2fly:unity | 11 | +0 / -0 |
 | v2fly:wbgames | 6 | +0 / -0 |
 | v2fly:whatsapp | 11 | +0 / -0 |
-| v2fly:youtube | 194 | +20 / -5 |
+| v2fly:youtube | 194 | +0 / -0 |
 
 Записи разных источников могут пересекаться, поэтому сумма строк этой таблицы не равна итоговому числу правил. Для нового формата источников первый запуск сохраняет базу сравнения.
 
@@ -136,62 +136,59 @@ Google Public DNS и резервный Cloudflare через DoH использ
 
 | Показатель | Среднее | Δ к прошлой |
 |---|---:|---:|
-| Домены | 4494.7 | +15 |
+| Домены | 4498.6 | +11 |
 | IPv4 | 1145.0 | +0 |
 | IPv6 | 791.0 | +0 |
 
 | Сборка (МСК) | Домены | IPv4 | IPv6 |
 |---|---:|---:|---:|
-| 22.12.2026, 05:13 МСК | 4492 | 1145 | 791 |
 | 23.12.2026, 03:34 МСК | 4492 | 1145 | 791 |
 | 24.12.2026, 03:29 МСК | 4492 | 1145 | 791 |
 | 25.12.2026, 03:21 МСК | 4493 | 1145 | 791 |
 | 26.12.2026, 03:12 МСК | 4493 | 1145 | 791 |
 | 27.12.2026, 02:45 МСК | 4493 | 1145 | 791 |
 | 29.12.2026, 06:02 МСК | 4508 | 1145 | 791 |
+| 30.12.2026, 04:23 МСК | 4519 | 1145 | 791 |
 
 ## 🌐 BGP и fallback
 
 | ASN | Источник | Префиксов до общего объединения | Получено (МСК) |
 |---|---|---:|---|
-| AS11807 | RIPEstat | 4 | 29.12.2026, 06:03 МСК |
-| AS32934 | RIPEstat | 36 | 29.12.2026, 06:03 МСК |
-| AS44907 | RIPEstat | 2 | 29.12.2026, 06:03 МСК |
-| AS54115 | RIPEstat | 3 | 29.12.2026, 06:03 МСК |
-| AS59930 | RIPEstat | 3 | 29.12.2026, 06:03 МСК |
-| AS62014 | RIPEstat | 4 | 29.12.2026, 06:03 МСК |
-| AS62041 | RIPEstat | 6 | 29.12.2026, 06:03 МСК |
-| AS63293 | RIPEstat | 86 | 29.12.2026, 06:03 МСК |
-| AS211157 | RIPEstat | 3 | 29.12.2026, 06:03 МСК |
+| AS11807 | RIPEstat | 4 | 30.12.2026, 04:23 МСК |
+| AS32934 | RIPEstat | 36 | 30.12.2026, 04:23 МСК |
+| AS44907 | RIPEstat | 2 | 30.12.2026, 04:23 МСК |
+| AS54115 | RIPEstat | 3 | 30.12.2026, 04:23 МСК |
+| AS59930 | RIPEstat | 3 | 30.12.2026, 04:23 МСК |
+| AS62014 | RIPEstat | 4 | 30.12.2026, 04:23 МСК |
+| AS62041 | RIPEstat | 6 | 30.12.2026, 04:23 МСК |
+| AS63293 | RIPEstat | 86 | 30.12.2026, 04:23 МСК |
+| AS211157 | RIPEstat | 3 | 30.12.2026, 04:23 МСК |
 
 ## 🔐 SHA256
 
-- `routing.json`: `ad0d135ffb4cf222a4efe51eb54aeaed04254b1309277b22ad011c9f383c13f7`
-- `routing.srs`: `183904015a105b9fab7e9fa1321b7ff4ab50038e75f456354cec37787bc8aaf7`
-- `routing.txt`: `2c4c67d312018c04f3f6efb5211f486c02c19fd55f2209731353eb0f5d13e043`
+- `routing.json`: `d50ae1eaf979d052e9cd029fdba6e92dde51aade67b63b7ad53d1a55c8dfc68c`
+- `routing.srs`: `3f9c59bf6fe4d89f94266070fabd35f15c8f69eb25aef02f846e17e932e19158`
+- `routing.txt`: `0953d8f34eede37be3144865f957fa2b1fbecf23c63c59d0f1beaab6c8165d83`
 
 <details>
 <summary>🔄 Изменения — первые 20 записей в каждой группе</summary>
 
 ### domains
 
-**➕ Добавлено: 15**
+**➕ Добавлено: 12**
 
-- `domain_suffix:stel.com`
-- `domain_suffix:youtube.co.it`
-- `domain_suffix:youtube.co.me`
-- `domain_suffix:youtube.co.ni`
-- `domain_suffix:youtube.co.nl`
-- `domain_suffix:youtube.co.rs`
-- `domain_suffix:youtube.com.cy`
-- `domain_suffix:youtube.com.kh`
-- `domain_suffix:youtube.ec`
-- `domain_suffix:youtube.hn`
-- `domain_suffix:youtube.id`
-- `domain_suffix:youtube.li`
-- `domain_suffix:youtubebrandcast.com`
-- `domain_suffix:youtubemusic.com`
-- `domain_suffix:youtubetv.com`
+- `domain_regex:^productionresultssa\d+\.blob\.core\.windows\.net$`
+- `domain_suffix:azurecr.io`
+- `domain_suffix:chat.baidu.com`
+- `domain_suffix:doubao.link`
+- `domain_suffix:google.ai`
+- `domain_suffix:int-azure-api.net`
+- `domain_suffix:minimax.cn`
+- `domain_suffix:modelscope.cn`
+- `domain_suffix:qianwenaiapi.com`
+- `domain_suffix:siliconflow.cn`
+- `domain_suffix:windows-ppe.net`
+- `domain_suffix:yiyan.baidu.com`
 
 **➖ Удалено: 0**
 
@@ -449,9 +446,32 @@ Google Public DNS и резервный Cloudflare через DoH использ
 
 ### WhatsApp:cdn-dns
 
-**➕ Добавлено: 34**
+**➕ Добавлено: 30**
 
-- `2a03:2880:f23b:c7:face:b00c:0:167/128`
+- `2a03:2880:f337:120:face:b00c:0:167/128`
+- `2a03:2880:f354:120:face:b00c:0:167/128`
+- `2a03:2880:f36c:120:face:b00c:0:167/128`
+- `2a03:2880:f36c:121:face:b00c:0:7260/128`
+- `2a03:2880:f36c:195:face:b00c:0:4619/128`
+- `2a03:2880:f36c:196:face:b00c:0:69e0/128`
+- `2a03:2880:f36c:1:face:b00c:0:25de/128`
+- `2a03:2880:f36c:80:face:b00c:0:3/128`
+- `2a03:2880:f36c:8d:face:b00c:0:2/128`
+- `2a03:2880:f386:120:face:b00c:0:167/128`
+- `2a03:2880:f38c:121:face:b00c:0:7260/128`
+- `2a03:2880:f38c:196:face:b00c:0:69e0/128`
+- `2a03:2880:f38c:80:face:b00c:0:3/128`
+- `57.144.1.32/32`
+- `57.144.215.32/32`
+- `57.144.216.1/32`
+- `57.144.216.128/32`
+- `57.144.216.141/32`
+- `57.144.217.149/32`
+- `57.144.217.150/32`
+- … ещё 10; полный список в `dist/report.json`.
+
+**➖ Удалено: 32**
+
 - `2a03:2880:f31a:120:face:b00c:0:167/128`
 - `2a03:2880:f31d:121:face:b00c:0:7260/128`
 - `2a03:2880:f31d:195:face:b00c:0:4619/128`
@@ -459,43 +479,20 @@ Google Public DNS и резервный Cloudflare через DoH использ
 - `2a03:2880:f31d:1:face:b00c:0:25de/128`
 - `2a03:2880:f31d:80:face:b00c:0:3/128`
 - `2a03:2880:f31d:8d:face:b00c:0:2/128`
-- `2a03:2880:f322:120:face:b00c:0:167/128`
-- `2a03:2880:f32a:120:face:b00c:0:167/128`
 - `2a03:2880:f35a:120:face:b00c:0:167/128`
 - `2a03:2880:f35a:121:face:b00c:0:7260/128`
 - `2a03:2880:f35a:196:face:b00c:0:69e0/128`
 - `2a03:2880:f35a:80:face:b00c:0:3/128`
 - `2a03:2880:f381:120:face:b00c:0:167/128`
-- `2a03:2880:f38e:120:face:b00c:0:167/128`
+- `2a03:2880:f389:120:face:b00c:0:167/128`
 - `2a03:2880:f38f:120:face:b00c:0:167/128`
 - `57.144.103.32/32`
+- `57.144.117.32/32`
 - `57.144.17.32/32`
 - `57.144.180.128/32`
-- … ещё 14; полный список в `dist/report.json`.
-
-**➖ Удалено: 37**
-
-- `163.70.131.60/32`
-- `2a03:2880:f30b:120:face:b00c:0:167/128`
-- `2a03:2880:f30b:121:face:b00c:0:7260/128`
-- `2a03:2880:f30b:195:face:b00c:0:4619/128`
-- `2a03:2880:f30b:196:face:b00c:0:69e0/128`
-- `2a03:2880:f30b:1:face:b00c:0:25de/128`
-- `2a03:2880:f30b:80:face:b00c:0:3/128`
-- `2a03:2880:f30b:8d:face:b00c:0:2/128`
-- `2a03:2880:f321:120:face:b00c:0:167/128`
-- `2a03:2880:f333:120:face:b00c:0:167/128`
-- `2a03:2880:f347:120:face:b00c:0:167/128`
-- `2a03:2880:f354:120:face:b00c:0:167/128`
-- `2a03:2880:f367:120:face:b00c:0:167/128`
-- `2a03:2880:f36c:120:face:b00c:0:167/128`
-- `2a03:2880:f36e:120:face:b00c:0:167/128`
-- `2a03:2880:f36e:121:face:b00c:0:7260/128`
-- `2a03:2880:f36e:196:face:b00c:0:69e0/128`
-- `2a03:2880:f36e:80:face:b00c:0:3/128`
-- `2a03:2880:f374:120:face:b00c:0:167/128`
-- `2a03:2880:f386:120:face:b00c:0:167/128`
-- … ещё 17; полный список в `dist/report.json`.
+- `57.144.181.150/32`
+- `57.144.181.32/31`
+- … ещё 12; полный список в `dist/report.json`.
 
 ### WhatsApp:cdn-hosts
 
@@ -579,10 +576,9 @@ Google Public DNS и резервный Cloudflare через DoH использ
 
 ### v2fly:category-ai-!cn
 
-**➕ Добавлено: 2**
+**➕ Добавлено: 1**
 
-- `domain:stitch.googleapis.com`
-- `domain_suffix:stitch.google.com`
+- `domain_suffix:google.ai`
 
 **➖ Удалено: 0**
 
@@ -590,10 +586,9 @@ Google Public DNS и резервный Cloudflare через DoH использ
 
 ### v2fly:category-ai-chat-!cn
 
-**➕ Добавлено: 2**
+**➕ Добавлено: 1**
 
-- `domain:stitch.googleapis.com`
-- `domain_suffix:stitch.google.com`
+- `domain_suffix:google.ai`
 
 **➖ Удалено: 0**
 
@@ -601,9 +596,15 @@ Google Public DNS и резервный Cloudflare через DoH использ
 
 ### v2fly:category-ai-cn
 
-**➕ Добавлено: 0**
+**➕ Добавлено: 7**
 
-- —
+- `domain_suffix:chat.baidu.com`
+- `domain_suffix:doubao.link`
+- `domain_suffix:minimax.cn`
+- `domain_suffix:modelscope.cn`
+- `domain_suffix:qianwenaiapi.com`
+- `domain_suffix:siliconflow.cn`
+- `domain_suffix:yiyan.baidu.com`
 
 **➖ Удалено: 0**
 
@@ -641,9 +642,9 @@ Google Public DNS и резервный Cloudflare через DoH использ
 
 ### v2fly:doubao
 
-**➕ Добавлено: 0**
+**➕ Добавлено: 1**
 
-- —
+- `domain_suffix:doubao.link`
 
 **➖ Удалено: 0**
 
@@ -661,44 +662,19 @@ Google Public DNS и резервный Cloudflare через DoH использ
 
 ### v2fly:google
 
-**➕ Добавлено: 22**
+**➕ Добавлено: 1**
 
-- `domain:jnn-pa.googleapis.com`
-- `domain:stitch.googleapis.com`
-- `domain:wide-youtube.l.google.com`
-- `domain:youtube-ui.l.google.com`
-- `domain:youtube.googleapis.com`
-- `domain:youtubeembeddedplayer.googleapis.com`
-- `domain:youtubei.googleapis.com`
-- `domain_suffix:stitch.google.com`
-- `domain_suffix:youtube.co.it`
-- `domain_suffix:youtube.co.me`
-- `domain_suffix:youtube.co.ni`
-- `domain_suffix:youtube.co.nl`
-- `domain_suffix:youtube.co.rs`
-- `domain_suffix:youtube.com.cy`
-- `domain_suffix:youtube.com.kh`
-- `domain_suffix:youtube.ec`
-- `domain_suffix:youtube.hn`
-- `domain_suffix:youtube.id`
-- `domain_suffix:youtube.li`
-- `domain_suffix:youtubebrandcast.com`
-- … ещё 2; полный список в `dist/report.json`.
+- `domain_suffix:google.ai`
 
-**➖ Удалено: 5**
+**➖ Удалено: 0**
 
-- `domain_suffix:wide-youtube.l.google.com`
-- `domain_suffix:youtube-ui.l.google.com`
-- `domain_suffix:youtube.googleapis.com`
-- `domain_suffix:youtubeembeddedplayer.googleapis.com`
-- `domain_suffix:youtubei.googleapis.com`
+- —
 
 ### v2fly:google-deepmind
 
-**➕ Добавлено: 2**
+**➕ Добавлено: 1**
 
-- `domain:stitch.googleapis.com`
-- `domain_suffix:stitch.google.com`
+- `domain_suffix:google.ai`
 
 **➖ Удалено: 0**
 
@@ -706,10 +682,9 @@ Google Public DNS и резервный Cloudflare через DoH использ
 
 ### v2fly:google-gemini
 
-**➕ Добавлено: 2**
+**➕ Добавлено: 1**
 
-- `domain:stitch.googleapis.com`
-- `domain_suffix:stitch.google.com`
+- `domain_suffix:google.ai`
 
 **➖ Удалено: 0**
 
@@ -797,13 +772,37 @@ Google Public DNS и резервный Cloudflare через DoH использ
 
 ### v2fly:microsoft
 
-**➕ Добавлено: 0**
+**➕ Добавлено: 5**
 
-- —
+- `domain_regex:^productionresultssa\d+\.blob\.core\.windows\.net$`
+- `domain_suffix:applicationinsights.azure.com`
+- `domain_suffix:azurecr.io`
+- `domain_suffix:int-azure-api.net`
+- `domain_suffix:windows-ppe.net`
 
-**➖ Удалено: 0**
+**➖ Удалено: 23**
 
-- —
+- `domain:dc.applicationinsights.azure.com`
+- `domain:live.applicationinsights.azure.com`
+- `domain:productionresultssa0.blob.core.windows.net`
+- `domain:productionresultssa1.blob.core.windows.net`
+- `domain:productionresultssa10.blob.core.windows.net`
+- `domain:productionresultssa11.blob.core.windows.net`
+- `domain:productionresultssa12.blob.core.windows.net`
+- `domain:productionresultssa13.blob.core.windows.net`
+- `domain:productionresultssa14.blob.core.windows.net`
+- `domain:productionresultssa15.blob.core.windows.net`
+- `domain:productionresultssa16.blob.core.windows.net`
+- `domain:productionresultssa17.blob.core.windows.net`
+- `domain:productionresultssa18.blob.core.windows.net`
+- `domain:productionresultssa19.blob.core.windows.net`
+- `domain:productionresultssa2.blob.core.windows.net`
+- `domain:productionresultssa3.blob.core.windows.net`
+- `domain:productionresultssa4.blob.core.windows.net`
+- `domain:productionresultssa5.blob.core.windows.net`
+- `domain:productionresultssa6.blob.core.windows.net`
+- `domain:productionresultssa7.blob.core.windows.net`
+- … ещё 3; полный список в `dist/report.json`.
 
 ### v2fly:microsoft-dev
 
@@ -957,9 +956,9 @@ Google Public DNS и резервный Cloudflare через DoH использ
 
 ### v2fly:telegram
 
-**➕ Добавлено: 1**
+**➕ Добавлено: 0**
 
-- `domain_suffix:stel.com`
+- —
 
 **➖ Удалено: 0**
 
@@ -977,9 +976,12 @@ Google Public DNS и резервный Cloudflare через DoH использ
 
 ### v2fly:tiktok
 
-**➕ Добавлено: 0**
+**➕ Добавлено: 4**
 
-- —
+- `domain_suffix:ads-api.tiktok.com`
+- `domain_suffix:ads-sg.tiktok.com`
+- `domain_suffix:ads.tiktok.com`
+- `domain_suffix:analytics-sg.tiktok.com`
 
 **➖ Удалено: 0**
 
@@ -999,7 +1001,7 @@ Google Public DNS и резервный Cloudflare через DoH использ
 
 **➕ Добавлено: 1**
 
-- `domain:o30969.ingest.us.sentry.io`
+- `domain:ads-api.twitter.com`
 
 **➖ Удалено: 0**
 
@@ -1047,36 +1049,13 @@ Google Public DNS и резервный Cloudflare через DoH использ
 
 ### v2fly:youtube
 
-**➕ Добавлено: 20**
+**➕ Добавлено: 0**
 
-- `domain:jnn-pa.googleapis.com`
-- `domain:wide-youtube.l.google.com`
-- `domain:youtube-ui.l.google.com`
-- `domain:youtube.googleapis.com`
-- `domain:youtubeembeddedplayer.googleapis.com`
-- `domain:youtubei.googleapis.com`
-- `domain_suffix:youtube.co.it`
-- `domain_suffix:youtube.co.me`
-- `domain_suffix:youtube.co.ni`
-- `domain_suffix:youtube.co.nl`
-- `domain_suffix:youtube.co.rs`
-- `domain_suffix:youtube.com.cy`
-- `domain_suffix:youtube.com.kh`
-- `domain_suffix:youtube.ec`
-- `domain_suffix:youtube.hn`
-- `domain_suffix:youtube.id`
-- `domain_suffix:youtube.li`
-- `domain_suffix:youtubebrandcast.com`
-- `domain_suffix:youtubemusic.com`
-- `domain_suffix:youtubetv.com`
+- —
 
-**➖ Удалено: 5**
+**➖ Удалено: 0**
 
-- `domain_suffix:wide-youtube.l.google.com`
-- `domain_suffix:youtube-ui.l.google.com`
-- `domain_suffix:youtube.googleapis.com`
-- `domain_suffix:youtubeembeddedplayer.googleapis.com`
-- `domain_suffix:youtubei.googleapis.com`
+- —
 
 </details>
 
