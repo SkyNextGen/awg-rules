@@ -1,8 +1,8 @@
 # AWG Rules — NDMS / DNS-маршруты AWG Manager
 # Источник: тот же проверенный набор, что routing.srs.
-# Сборка UTC: 2026-12-30T01:23:12.455561+00:00
+# Сборка UTC: 2026-12-31T01:07:52.704279+00:00
 # Один домен или CIDR на строку. Все домены включают поддомены; * не нужен.
-# Домены: 4517; IPv4: 1145; IPv6: 791.
+# Домены: 4520; IPv4: 1145; IPv6: 791.
 # Точных правил, преобразованных в суффиксы: 90.
 # Исключены правила с протоколами/портами: 4; keyword/regexp не исполняются.
 # Сети Meta общие для компании, не только для WhatsApp.
@@ -96,6 +96,7 @@ adobe.com
 adobe.io
 adobe.net
 ads-twitter.com
+adsbygoogle.com
 adsense.com
 adsensecustomsearchads.com
 adsenseformobileapps.com
@@ -1957,6 +1958,7 @@ googlefiber.com
 googlefiber.net
 googlefinland.com
 googleflights-cn.net
+googlegroups.com
 googlemail.com
 googlemaps.com
 googleoptimize-cn.com
@@ -4231,6 +4233,7 @@ womenwill.id
 womenwill.in
 womenwill.mx
 wonderzine.com
+workbuddy.ai
 workbuddy.cn
 workbuddy.host
 workplace.com
